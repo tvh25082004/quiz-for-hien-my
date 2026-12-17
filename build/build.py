@@ -33,13 +33,15 @@ def load():
                 continue
             p, q, a, w1, w2, w3, e = r
             theory.append(dict(t=t, p=p, q=q, o=[a, w1, w2, w3], e=e, _src=f"t{t}#{i}"))
-    rows = json.loads((SRC / "p.json").read_text(encoding="utf-8"))
-    for i, r in enumerate(rows, 1):
-        if len(r) != 8:
-            errs.append(f"p#{i}: need 8 fields, got {len(r)}")
-            continue
-        t, p, q, a, w1, w2, w3, e = r
-        problems.append(dict(t=t, p=p, q=q, o=[a, w1, w2, w3], e=e, _src=f"p#{i}"))
+    # p14.json = Part 2 cho Topic 1-4 (bài tập tình huống); p.json = Part 2 cho Topic 5-8 (bài tính)
+    for fname, prefix in (("p14.json", "p14"), ("p.json", "p")):
+        rows = json.loads((SRC / fname).read_text(encoding="utf-8"))
+        for i, r in enumerate(rows, 1):
+            if len(r) != 8:
+                errs.append(f"{prefix}#{i}: need 8 fields, got {len(r)}")
+                continue
+            t, p, q, a, w1, w2, w3, e = r
+            problems.append(dict(t=t, p=p, q=q, o=[a, w1, w2, w3], e=e, _src=f"{prefix}#{i}"))
     return theory, problems, errs
 
 

@@ -63,6 +63,19 @@ details summary{cursor:pointer;font-weight:600}
 .hint{color:var(--muted);font-size:13px}
 .hist{font-size:13px;color:var(--muted)}
 .kbd{border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:12px}
+.exam{border:2px solid var(--pri2)}
+.exbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:20px;color:var(--pri)}
+.timer.low{color:var(--bad)}
+.palwrap{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.pal{width:36px;height:36px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:inherit;font-size:13px;cursor:pointer;padding:0}
+.pal.a{background:var(--pri2);color:#fff;border-color:var(--pri2)}
+.pal.f{box-shadow:inset 0 0 0 2px var(--warn);border-color:var(--warn)}
+.pal.c{outline:3px solid var(--pri);outline-offset:1px}
+.opt.sel{border-color:var(--pri2);background:rgba(68,87,200,.1)}
+.opt.sel .l{background:var(--pri2);color:#fff}
+.opt.sel.ok{border-color:var(--ok);background:var(--okbg)}
+.grade{font-size:56px;font-weight:800;color:var(--pri);line-height:1.1}
 </style>
 </head>
 <body>
@@ -87,13 +100,14 @@ const TOPICS = {
 };
 const PARTS = {
  theory:{name:"Part 1 – Lý thuyết (Theory)",desc:"Trắc nghiệm khái niệm, so sánh, tình huống – toàn bộ 8 Topic"},
- problems:{name:"Part 2 – Bài tập (Problems)",desc:"Trắc nghiệm tính toán: NPV, IRR, PI, payback, thuế, WACC, CAPM, chuyển giá…"}
+ problems:{name:"Part 2 – Bài tập (Problems)",desc:"Topic 1–4: bài tập tình huống (phân loại FDI, ODA/FPI, lý thuyết FDI, tác động, tính BOP/thương mại). Topic 5–8: bài tính NPV, IRR, thuế, WACC, CAPM, chuyển giá…"}
 };
 const app = document.getElementById('app');
 const homeBtn = document.getElementById('homeBtn');
 const KEY = 'hhm_quiz_history_v1';
-let S = null; // session state
-let cfg = {part:'theory', topics:new Set(), count:'all', order:'random'};
+let S = null; // session state (luyện tập)
+let X = null, timer = null; // thi thử
+let cfg = {part:'theory', topics:new Set(), count:'all', order:'random', ex:{seed:'1', n1:40, n2:20, min:60}};
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -103,21 +117,33 @@ function pool(part){return DATA[part]}
 function topicsOf(part){const m={};pool(part).forEach(q=>m[q.t]=(m[q.t]||0)+1);return m}
 
 function home(){
-  S=null;homeBtn.style.display='none';
+  S=null;X=null;clearInterval(timer);homeBtn.style.display='none';
   const tp=topicsOf(cfg.part);
   if(!cfg.topics.size||![...cfg.topics].every(t=>tp[t]))cfg.topics=new Set(Object.keys(tp).map(Number));
   const total=pool(cfg.part).filter(q=>cfg.topics.has(q.t)).length;
   const h=hist();
+  const E=cfg.ex,opt=(arr,cur,f)=>arr.map(v=>`<option value="${v}" ${String(cur)===String(v)?'selected':''}>${f?f(v):v}</option>`).join('');
   app.innerHTML=`
+  <div class="card exam">
+    <h3 style="margin-top:0">📝 Thi thử – Part 1 + Part 2</h3>
+    <p class="hint" style="margin-top:0">Làm như một bài thi thật: <b>không hiện đáp án khi đang làm</b>, có đồng hồ đếm ngược, được đổi đáp án và đánh dấu câu cần xem lại. Bấm <b>Nộp bài</b> (hoặc hết giờ) mới chấm điểm thang 10 và xem giải thích. Câu hỏi lấy cân đối theo từng Topic; mỗi "Đề số" luôn giống nhau mỗi lần mở. Cấu trúc (số câu, thời gian) là do mình đặt, chỉnh được bên dưới.</p>
+    <div class="row">
+      <label>Đề: <select id="exSeed">${opt(['1','2','3','4','5','0'],E.seed,v=>v==='0'?'Ngẫu nhiên':'Đề số '+v)}</select></label>
+      <label>Part 1: <select id="exN1">${opt([20,30,40,50,60],E.n1)}</select> câu</label>
+      <label>Part 2: <select id="exN2">${opt([10,15,20,25,30],E.n2)}</select> câu</label>
+      <label>Thời gian: <select id="exMin">${opt([30,45,60,75,90,120],E.min)}</select> phút</label>
+    </div>
+    <div class="row" style="margin-top:12px"><button class="btn" id="exStart">Bắt đầu thi thử</button></div>
+  </div>
   <div class="card">
-    <h3 style="margin-top:0">1. Chọn phần thi</h3>
+    <h3 style="margin-top:0">Luyện tập – 1. Chọn phần</h3>
     <div class="parts">
       ${Object.keys(PARTS).map(k=>`<button class="part ${cfg.part===k?'sel':''}" data-part="${k}"><b>${PARTS[k].name}</b><span>${PARTS[k].desc}<br><b>${pool(k).length} câu</b></span></button>`).join('')}
     </div>
     <h3>2. Chọn Topic</h3>
     <div class="topics">
       ${Object.keys(tp).map(t=>`<label><input type="checkbox" data-topic="${t}" ${cfg.topics.has(+t)?'checked':''}><span>${esc(TOPICS[t])} <span class="hint">(${tp[t]} câu)</span></span></label>`).join('')}
-      <div style="margin-top:6px"><button class="link" id="allT">Chọn tất cả</button> · <button class="link" id="noT">Bỏ chọn</button></div>
+      <div style="margin-top:6px"><button class="link" id="allT">Chọn tất cả</button> · <button class="link" id="t14">Chỉ Topic 1–4</button> · <button class="link" id="t58">Chỉ Topic 5–8</button> · <button class="link" id="noT">Bỏ chọn</button></div>
     </div>
     <h3>3. Tuỳ chọn</h3>
     <div class="row">
@@ -133,6 +159,14 @@ function home(){
   app.querySelectorAll('[data-topic]').forEach(c=>c.onchange=()=>{c.checked?cfg.topics.add(+c.dataset.topic):cfg.topics.delete(+c.dataset.topic);home()});
   document.getElementById('allT').onclick=()=>{cfg.topics=new Set(Object.keys(tp).map(Number));home()};
   document.getElementById('noT').onclick=()=>{cfg.topics=new Set();home()};
+  const only=(a,b)=>()=>{cfg.topics=new Set(Object.keys(tp).map(Number).filter(t=>t>=a&&t<=b));home()};
+  document.getElementById('t14').onclick=only(1,4);
+  document.getElementById('t58').onclick=only(5,8);
+  document.getElementById('exSeed').onchange=e=>cfg.ex.seed=e.target.value;
+  document.getElementById('exN1').onchange=e=>cfg.ex.n1=+e.target.value;
+  document.getElementById('exN2').onchange=e=>cfg.ex.n2=+e.target.value;
+  document.getElementById('exMin').onchange=e=>cfg.ex.min=+e.target.value;
+  document.getElementById('exStart').onclick=startExam;
   document.getElementById('cnt').onchange=e=>cfg.count=e.target.value;
   document.getElementById('ord').onchange=e=>cfg.order=e.target.value;
   document.getElementById('start').onclick=start;
@@ -145,6 +179,7 @@ function start(){
   begin(list,PARTS[cfg.part].name);
 }
 function begin(list,label){
+  X=null;clearInterval(timer);
   S={label,list:list.map(q=>{const idx=shuffle([0,1,2,3]);return{q,opts:idx.map(i=>q.o[i]),correct:idx.indexOf(0)}}),i:0,score:0,ans:[]};
   homeBtn.style.display='';
   render();
@@ -218,8 +253,131 @@ function result(){
   document.getElementById('goHome').onclick=home;
   window.scrollTo({top:0});
 }
-homeBtn.onclick=()=>{if(!S||S.ans.length===0||confirm('Thoát bài đang làm và về trang chủ?'))home()};
+
+/* ---------- THI THỬ ---------- */
+function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+function shufR(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function stratified(pl,n,r){
+  n=Math.min(n,pl.length);
+  const by={};pl.forEach(q=>(by[q.t]=by[q.t]||[]).push(q));
+  const ts=Object.keys(by),raw=ts.map(t=>by[t].length*n/pl.length),base=raw.map(Math.floor);
+  let left=n-base.reduce((a,b)=>a+b,0);
+  const ord=raw.map((x,i)=>[x-Math.floor(x),i]).sort((a,b)=>b[0]-a[0]);
+  for(let k=0;left>0;k++,left--)base[ord[k%ord.length][1]]++;
+  let out=[];ts.forEach((t,i)=>{out=out.concat(shufR(by[t],r).slice(0,base[i]))});
+  return shufR(out,r);
+}
+function startExam(){
+  const e=cfg.ex,seed=e.seed==='0'?Math.floor(Math.random()*2147483647):+e.seed,r=rng(seed*7919+13);
+  const l1=stratified(DATA.theory,e.n1,r),l2=stratified(DATA.problems,e.n2,r);
+  const mk=(q,part)=>{const idx=shufR([0,1,2,3],r);return{q,part,opts:idx.map(i=>q.o[i]),correct:idx.indexOf(0)}};
+  const list=[...l1.map(q=>mk(q,1)),...l2.map(q=>mk(q,2))];
+  S=null;
+  X={list,ans:list.map(()=>null),cur:0,flag:new Set(),n1:l1.length,start:Date.now(),end:Date.now()+e.min*60000,min:e.min,done:false,
+     label:'Thi thử – '+(e.seed==='0'?'đề ngẫu nhiên':'Đề số '+e.seed)};
+  homeBtn.style.display='';
+  clearInterval(timer);timer=setInterval(tick,1000);
+  renderExam();
+}
+function fmt(ms){ms=Math.max(0,ms);const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),c=s%60;return(h?h+':':'')+String(m).padStart(2,'0')+':'+String(c).padStart(2,'0')}
+function tick(){
+  if(!X||X.done){clearInterval(timer);return}
+  const left=X.end-Date.now(),el=document.getElementById('tm');
+  if(el){el.textContent=fmt(left);el.classList.toggle('low',left<5*60000)}
+  if(left<=0){alert('Hết giờ! Bài thi được nộp tự động.');submitExam()}
+}
+function palette(from,to){
+  let h='';for(let i=from;i<to;i++){const c=['pal'];if(X.ans[i]!==null)c.push('a');if(X.flag.has(i))c.push('f');if(i===X.cur)c.push('c');h+=`<button class="${c.join(' ')}" data-i="${i}">${i+1}</button>`}
+  return h;
+}
+function renderExam(){
+  const it=X.list[X.cur],n=X.list.length,L=['A','B','C','D'],done=X.ans.filter(a=>a!==null).length;
+  app.innerHTML=`
+  <div class="card exam" id="exq">
+    <div class="exbar"><span class="tag">${esc(X.label)}</span><span>Đã làm <b>${done}/${n}</b></span><span class="timer" id="tm">${fmt(X.end-Date.now())}</span><button class="btn" id="submit">Nộp bài</button></div>
+    <h3 style="margin-bottom:2px">Part 1 – Lý thuyết (câu 1–${X.n1})</h3>
+    <div class="palwrap">${palette(0,X.n1)}</div>
+    <h3 style="margin:6px 0 2px">Part 2 – Bài tập (câu ${X.n1+1}–${n})</h3>
+    <div class="palwrap">${palette(X.n1,n)}</div>
+    <div class="hint">Ô xanh = đã chọn · viền vàng = đã đánh dấu xem lại · viền xanh đậm bên ngoài = câu đang xem</div>
+  </div>
+  <div class="card">
+    <div class="meta"><span class="tag">Part ${it.part}</span><span class="tag pg">Topic ${it.q.t}</span><span style="margin-left:auto">Câu ${X.cur+1}/${n}</span></div>
+    <div class="q">${esc(it.q.q)}</div>
+    <div class="opts">${it.opts.map((o,k)=>`<button class="opt ${X.ans[X.cur]===k?'sel':''}" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+    <div class="nav"><button class="btn sec" id="prev" ${X.cur===0?'disabled':''}>← Câu trước</button>
+      <button class="btn sec" id="flag">${X.flag.has(X.cur)?'⚑ Bỏ đánh dấu':'⚐ Đánh dấu xem lại'}</button>
+      <button class="btn" id="nxt" ${X.cur===n-1?'disabled':''}>Câu sau →</button></div>
+    <p class="hint">Phím tắt: <span class="kbd">A</span>–<span class="kbd">D</span> chọn · <span class="kbd">←</span> <span class="kbd">→</span> chuyển câu. Chưa có đáp án đúng cho tới khi nộp bài.</p>
+  </div>`;
+  app.querySelectorAll('.pal').forEach(b=>b.onclick=()=>{X.cur=+b.dataset.i;renderExam()});
+  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pickEx(+b.dataset.k));
+  document.getElementById('prev').onclick=()=>goEx(-1);
+  document.getElementById('nxt').onclick=()=>goEx(1);
+  document.getElementById('flag').onclick=()=>{X.flag.has(X.cur)?X.flag.delete(X.cur):X.flag.add(X.cur);renderExam()};
+  document.getElementById('submit').onclick=()=>{
+    const un=X.ans.filter(a=>a===null).length,fl=X.flag.size;
+    if(confirm((un?`Còn ${un} câu chưa trả lời. `:'')+(fl?`Có ${fl} câu đang đánh dấu. `:'')+'Nộp bài và chấm điểm?'))submitExam()};
+  window.scrollTo({top:0});
+}
+function pickEx(k){X.ans[X.cur]=k;const y=window.scrollY;renderExam();window.scrollTo({top:y})}
+function goEx(d){const j=X.cur+d;if(j>=0&&j<X.list.length){X.cur=j;renderExam()}}
+function submitExam(){
+  if(!X||X.done)return;
+  X.done=true;clearInterval(timer);X.used=Math.min(Date.now(),X.end)-X.start;resultExam();
+}
+function resultExam(){
+  const n=X.list.length,ok=X.list.map((it,i)=>X.ans[i]===it.correct);
+  const sc=ok.filter(Boolean).length,blank=X.ans.filter(a=>a===null).length;
+  const g=(sc*10/n),gs=g.toFixed(2).replace(/\.?0+$/,'');
+  const part=p=>{const idx=X.list.map((it,i)=>[it,i]).filter(([it])=>it.part===p);return{c:idx.filter(([,i])=>ok[i]).length,n:idx.length}};
+  const p1=part(1),p2=part(2);
+  const by={};X.list.forEach((it,i)=>{const k=it.part+'-'+it.q.t;by[k]=by[k]||{part:it.part,t:it.q.t,c:0,n:0};by[k].n++;if(ok[i])by[k].c++});
+  const rows=Object.values(by).sort((a,b)=>a.part-b.part||a.t-b.t);
+  const wrong=X.list.map((it,i)=>({it,i})).filter(x=>!ok[x.i]);
+  const right=X.list.map((it,i)=>({it,i})).filter(x=>ok[x.i]);
+  saveHist({date:new Date().toLocaleString('vi-VN'),part:X.label+' (Part1+2)',score:sc,total:n});
+  const msg=g>=8.5?'Xuất sắc! 🎉':g>=7?'Khá tốt 👍':g>=5?'Đạt, nhưng cần ôn lại các phần sai 📖':'Chưa đạt – xem lại slide và thử lại 💪';
+  const det=({it,i})=>`<details><summary>Câu ${i+1} (Part ${it.part}, Topic ${it.q.t}) – ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
+    <p style="white-space:pre-line"><b>Đề:</b> ${esc(it.q.q)}</p>
+    <p><b>Bạn chọn:</b> ${X.ans[i]===null?'<i>(không trả lời)</i>':esc(it.opts[X.ans[i]])}</p>
+    <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
+    <p style="white-space:pre-line">${esc(it.q.e)}</p><p class="hint">Slide ${esc(it.q.p)}</p></details>`;
+  app.innerHTML=`
+  <div class="card" style="text-align:center">
+    <div class="hint">${esc(X.label)} · thời gian làm: ${fmt(X.used)} / ${X.min}:00</div>
+    <div class="grade">${gs}<span style="font-size:24px">/10</span></div>
+    <div style="font-size:18px;font-weight:700">${sc}/${n} câu đúng (${Math.round(sc*100/n)}%)${blank?` · ${blank} câu bỏ trống`:''}</div>
+    <p>${msg}</p>
+    <div class="row" style="justify-content:center">
+      ${wrong.length?`<button class="btn" id="redo">Luyện lại ${wrong.length} câu sai/bỏ trống</button>`:''}
+      <button class="btn sec" id="again">${cfg.ex.seed==='0'?'Thi đề ngẫu nhiên khác':'Thi lại đề này'}</button>
+      <button class="btn sec" id="goHome">Về trang chủ</button>
+    </div>
+  </div>
+  <div class="card"><h3 style="margin-top:0">Kết quả theo Part / Topic</h3>
+    <table><tr><th>Phần</th><th>Đúng</th><th>%</th></tr>
+    <tr><td><b>Part 1 – Lý thuyết</b></td><td><b>${p1.c}/${p1.n}</b></td><td>${p1.n?Math.round(p1.c*100/p1.n):0}%</td></tr>
+    <tr><td><b>Part 2 – Bài tập</b></td><td><b>${p2.c}/${p2.n}</b></td><td>${p2.n?Math.round(p2.c*100/p2.n):0}%</td></tr>
+    ${rows.map(r=>`<tr><td>&nbsp;&nbsp;Part ${r.part} · ${esc(TOPICS[r.t])}</td><td>${r.c}/${r.n}</td><td>${Math.round(r.c*100/r.n)}%</td></tr>`).join('')}
+    </table></div>
+  ${wrong.length?`<div class="card"><h3 style="margin-top:0">Câu sai / bỏ trống (${wrong.length})</h3>${wrong.map(det).join('')}</div>`:''}
+  ${right.length?`<div class="card"><details><summary>Xem lại ${right.length} câu đúng</summary>${right.map(det).join('')}</details></div>`:''}`;
+  const r=document.getElementById('redo');
+  if(r)r.onclick=()=>begin(shuffle(wrong.map(x=>x.it.q)),X.label+' (luyện lại câu sai)');
+  document.getElementById('again').onclick=startExam;
+  document.getElementById('goHome').onclick=home;
+  window.scrollTo({top:0});
+}
+homeBtn.onclick=()=>{
+  if(X&&!X.done){if(confirm('Thoát bài thi thử đang làm? Bài sẽ KHÔNG được chấm.'))home();return}
+  if(!S||S.ans.length===0||confirm('Thoát bài đang làm và về trang chủ?'))home()};
 document.addEventListener('keydown',e=>{
+  if(X&&!X.done&&document.getElementById('exq')){
+    const k='abcd'.indexOf(e.key.toLowerCase());
+    if(k>=0&&e.key.length===1)pickEx(k);
+    else if(e.key==='ArrowRight')goEx(1);else if(e.key==='ArrowLeft')goEx(-1);
+    return}
   if(!S||!document.getElementById('fb'))return;
   const k='abcd'.indexOf(e.key.toLowerCase());
   if(k>=0&&e.key.length===1&&S.ans[S.i]===undefined){choose(k)}
