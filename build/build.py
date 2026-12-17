@@ -107,7 +107,13 @@ def main():
     strip = lambda L: [{k: v for k, v in x.items() if k != "_src"} for x in L]
     data = {"theory": strip(theory), "problems": strip(problems)}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = (ROOT / "build" / "template.html").read_text(encoding="utf-8").replace("/*__DATA__*/", js)
+    import base64
+    bg = base64.b64encode((SRC / "bg.jpg").read_bytes()).decode()  # ảnh nền trang chủ (nhúng vào HTML)
+    html = (ROOT / "build" / "template.html").read_text(encoding="utf-8").replace("/*__DATA__*/", js).replace("/*__BG__*/", bg)
+    import hashlib
+    build_id = hashlib.sha1(html.encode("utf-8")).hexdigest()[:10]  # đổi khi nội dung đổi
+    html = html.replace("/*__BUILD__*/", build_id)
+    (ROOT / "version.json").write_text(json.dumps({"v": build_id}) + "\n", encoding="utf-8")
     OUT.write_text(html, encoding="utf-8")
     (ROOT / "index.html").write_text(html, encoding="utf-8")
     print(f"Wrote {OUT.name} ({OUT.stat().st_size/1024:.0f} KB)")

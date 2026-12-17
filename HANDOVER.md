@@ -19,6 +19,8 @@ Web quiz (single shareable HTML) from the 246-page PDF "Slide - International In
 - Output works: `HaHienMy_Quiz_International_Investment.html` (also copied to `index.html`), 223 KB, no external resources, works offline.
 - 421 questions: Part 1 = 329 (Topic1 27, T2 58, T3 42, T4 29, T5 49, T6 58, T7 44, T8 22); Part 2 = 92 (T1 8, T2 12, T3 14, T4 11 from `p14.json`; T5 19, T6 13, T7 10, T8 5 from `p.json`).
 - Mock exam (home screen card 'Thi thử'): Part 1 + Part 2 stratified by topic, seeded (Đề 1-5 fixed, or random), countdown timer, free navigation + flag, no feedback until submit (or time out), grade /10, per part/topic table, review of wrong/blank. Tested in Playwright over http (determinism, scoring 30/60 -> 5/10, redo-wrong).
+- Background: Hiền My's photo (`src/bg.jpg`, 900px JPEG, embedded as base64 in the HTML by build.py via `--bgimg` CSS variable) is the page background on every screen with a soft pastel overlay (dark-mode variant too); home also has a photo hero banner. NOTE: the repo is public, so the photo is public too.
+- Update notice: the HTML embeds `BUILD_ID`; build writes `version.json` ({"v": hash}); the page polls `version.json` (every 60 s and on tab focus, http/https only) and shows a yellow banner asking Hiền My to reload when the ids differ. Tested with a faked newer version (banner shown; hidden when equal).
 - Deployed: GitHub https://github.com/tvh25082004/quiz-for-hien-my (public, PDF excluded by .gitignore), Vercel https://quiz-for-hien-my.vercel.app (project quiz-for-hien-my, account tvh25082004).
 - Build script checks: 7/8-field format, 4 unique options, page numbers, coverage. Result: all 228 content pages (246 minus 18 cover/thank-you/section-title pages) covered; no errors.
 - Answer-length bias fixed: correct option was longest in 306/373 questions, now ~174/421 (~41%; p14 only ~22% after `fix5.json`).
@@ -46,6 +48,7 @@ Web quiz (single shareable HTML) from the 246-page PDF "Slide - International In
 - Added `src/p14.json` (45 Part 2 questions for T1-4), `src/fix5.json`; `build/build.py` loads p14.json; `build/template.html` got the mock exam, 'Chỉ Topic 1-4 / 5-8' presets and new Part 2 description; README updated; `.gitignore`, `.vercelignore` added earlier.
 
 ## Commands
+- shadcn skill (React/Tailwind) was evaluated and NOT applied: the quiz is a single vanilla HTML file. Installed at `~/.claude/skills/shadcn` with `disable-model-invocation: true`, so it only loads when the user types `/shadcn`.
 - Deploy: `git add -A && git commit && git push` then `vercel --prod --yes` (run from the project folder).
 - Rebuild: `cd /Users/tranvanhuy/Desktop/quiz && python3 -I build/build.py`
 - Validate only: `python3 -I build/build.py --check`

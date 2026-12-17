@@ -76,9 +76,27 @@ details summary{cursor:pointer;font-weight:600}
 .opt.sel .l{background:var(--pri2);color:#fff}
 .opt.sel.ok{border-color:var(--ok);background:var(--okbg)}
 .grade{font-size:56px;font-weight:800;color:var(--pri);line-height:1.1}
+.hero{height:300px;border-radius:20px;margin-bottom:14px;position:relative;overflow:hidden;box-shadow:var(--shadow);border:3px solid rgba(255,255,255,.85);background:linear-gradient(180deg,rgba(255,230,240,.10),rgba(255,230,240,.0) 55%,rgba(60,50,110,.45)),var(--bgimg) center 33%/cover no-repeat}
+.hero span{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;color:#fff;font-weight:700;font-size:18px;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+@media(max-width:600px){.hero{height:260px}}
+/* Nền trang chủ: ảnh + lớp phủ pastel dịu */
+:root{--bgimg:url(data:image/jpeg;base64,/*__BG__*/)}
+body{background:linear-gradient(135deg,rgba(255,236,242,.84),rgba(230,239,255,.86)),var(--bgimg) center 38%/cover fixed no-repeat}
+body header.top{background:rgba(255,255,255,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.7);border-radius:16px;padding:12px 16px}
+body .card{background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:rgba(255,255,255,.7)}
+body .part{background:rgba(255,255,255,.7)}
+@media (prefers-color-scheme:dark){
+ body{background:linear-gradient(135deg,rgba(30,24,48,.88),rgba(15,24,50,.9)),var(--bgimg) center 38%/cover fixed no-repeat}
+ body header.top{background:rgba(24,32,56,.78);border-color:rgba(255,255,255,.12)}
+ body .card{background:rgba(24,32,56,.82);border-color:rgba(255,255,255,.12)}
+ body .part{background:rgba(24,32,56,.7)}
+}
+#upd{display:none;position:fixed;top:0;left:0;right:0;z-index:99;background:#ffe08a;color:#3d2c00;padding:10px 14px;text-align:center;font-weight:600;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+#upd button{margin-left:10px;font:inherit;font-weight:700;border:0;border-radius:8px;padding:5px 12px;background:#2b3a8c;color:#fff;cursor:pointer}
 </style>
 </head>
 <body>
+<div id="upd">🔔 Đã có bản quiz mới! Hiền My ơi, hãy tải lại trang để xem bản mới nhất nhé. <button onclick="location.reload()">Tải lại trang</button></div>
 <div class="wrap">
   <header class="top">
     <div><h1>📘 International Investment – Quiz</h1><small>Quiz của <b>Hà Hiền My</b> · Banking Academy of Vietnam</small></div>
@@ -88,6 +106,16 @@ details summary{cursor:pointer;font-weight:600}
 </div>
 <script>
 const DATA = /*__DATA__*/;
+const BUILD_ID = "/*__BUILD__*/";
+// Báo người đang mở bản cũ: so BUILD_ID với version.json mới nhất trên server (chỉ chạy khi mở qua http/https)
+function checkUpdate(){
+  if(location.protocol.indexOf('http')!==0)return;
+  fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{
+    if(j&&j.v&&j.v!==BUILD_ID)document.getElementById('upd').style.display='block';
+  }).catch(()=>{});
+}
+checkUpdate();setInterval(checkUpdate,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});
 const TOPICS = {
  1:"Topic 1 – Introduction to International Investment",
  2:"Topic 2 – Overview of FDI (classification, MNC)",
@@ -117,13 +145,14 @@ function pool(part){return DATA[part]}
 function topicsOf(part){const m={};pool(part).forEach(q=>m[q.t]=(m[q.t]||0)+1);return m}
 
 function home(){
-  S=null;X=null;clearInterval(timer);homeBtn.style.display='none';
+  S=null;X=null;clearInterval(timer);homeBtn.style.display='none';document.body.classList.add('home');
   const tp=topicsOf(cfg.part);
   if(!cfg.topics.size||![...cfg.topics].every(t=>tp[t]))cfg.topics=new Set(Object.keys(tp).map(Number));
   const total=pool(cfg.part).filter(q=>cfg.topics.has(q.t)).length;
   const h=hist();
   const E=cfg.ex,opt=(arr,cur,f)=>arr.map(v=>`<option value="${v}" ${String(cur)===String(v)?'selected':''}>${f?f(v):v}</option>`).join('');
   app.innerHTML=`
+  <div class="hero"><span>Chúc Hà Hiền My ôn thi thật tốt ✨</span></div>
   <div class="card exam">
     <h3 style="margin-top:0">📝 Thi thử – Part 1 + Part 2</h3>
     <p class="hint" style="margin-top:0">Làm như một bài thi thật: <b>không hiện đáp án khi đang làm</b>, có đồng hồ đếm ngược, được đổi đáp án và đánh dấu câu cần xem lại. Bấm <b>Nộp bài</b> (hoặc hết giờ) mới chấm điểm thang 10 và xem giải thích. Câu hỏi lấy cân đối theo từng Topic; mỗi "Đề số" luôn giống nhau mỗi lần mở. Cấu trúc (số câu, thời gian) là do mình đặt, chỉnh được bên dưới.</p>
@@ -179,7 +208,7 @@ function start(){
   begin(list,PARTS[cfg.part].name);
 }
 function begin(list,label){
-  X=null;clearInterval(timer);
+  X=null;clearInterval(timer);document.body.classList.remove('home');
   S={label,list:list.map(q=>{const idx=shuffle([0,1,2,3]);return{q,opts:idx.map(i=>q.o[i]),correct:idx.indexOf(0)}}),i:0,score:0,ans:[]};
   homeBtn.style.display='';
   render();
@@ -272,7 +301,7 @@ function startExam(){
   const l1=stratified(DATA.theory,e.n1,r),l2=stratified(DATA.problems,e.n2,r);
   const mk=(q,part)=>{const idx=shufR([0,1,2,3],r);return{q,part,opts:idx.map(i=>q.o[i]),correct:idx.indexOf(0)}};
   const list=[...l1.map(q=>mk(q,1)),...l2.map(q=>mk(q,2))];
-  S=null;
+  S=null;document.body.classList.remove('home');
   X={list,ans:list.map(()=>null),cur:0,flag:new Set(),n1:l1.length,start:Date.now(),end:Date.now()+e.min*60000,min:e.min,done:false,
      label:'Thi thử – '+(e.seed==='0'?'đề ngẫu nhiên':'Đề số '+e.seed)};
   homeBtn.style.display='';
