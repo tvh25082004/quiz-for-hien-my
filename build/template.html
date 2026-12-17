@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz International Investment – Hà Hiền My</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#1c2340;--muted:#5d6788;--line:#dfe4f1;--pri:#2b3a8c;--pri2:#4457c8;--ok:#14803c;--okbg:#e4f6ea;--bad:#b3261e;--badbg:#fdeaea;--warn:#8a5a00;--warnbg:#fff4d6;--shadow:0 6px 24px rgba(30,40,90,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1426;--card:#182038;--ink:#e8ecfa;--muted:#9aa5c9;--line:#2a3558;--pri:#8fa2ff;--pri2:#7387f0;--ok:#5ad08a;--okbg:#12301f;--bad:#ff8a80;--badbg:#3a1a1a;--warn:#ffd27a;--warnbg:#3a2f12;--shadow:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:18px 14px 60px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+header.top h1{font-size:20px;margin:0;color:var(--pri)}
+header.top small{color:var(--muted);display:block;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.parts{grid-template-columns:1fr}}
+.part{border:2px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;background:var(--card);text-align:left;color:inherit;font:inherit}
+.part:hover{border-color:var(--pri2)}
+.part.sel{border-color:var(--pri2);background:rgba(68,87,200,.08)}
+.part b{display:block;font-size:17px}
+.part span{color:var(--muted);font-size:14px}
+h3{margin:14px 0 8px;font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.topics label{display:flex;gap:10px;align-items:flex-start;padding:7px 8px;border-radius:8px;cursor:pointer}
+.topics label:hover{background:rgba(68,87,200,.07)}
+.topics input{margin-top:5px;accent-color:var(--pri2)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button.btn{font:inherit;font-weight:600;border:0;border-radius:12px;padding:11px 20px;cursor:pointer;background:var(--pri2);color:#fff}
+button.btn:hover{filter:brightness(1.08)}
+button.btn.sec{background:transparent;color:var(--pri);border:1.5px solid var(--pri2)}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+.link{background:none;border:0;color:var(--pri);cursor:pointer;font:inherit;text-decoration:underline;padding:0}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 12px}
+.bar i{display:block;height:100%;background:var(--pri2);transition:width .25s}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:8px}
+.tag{background:rgba(68,87,200,.12);color:var(--pri);padding:2px 10px;border-radius:99px;font-weight:600}
+.tag.pg{background:rgba(128,128,128,.14);color:var(--muted)}
+.q{font-size:18px;font-weight:600;margin:6px 0 14px;white-space:pre-line}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;text-align:left;width:100%;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer;align-items:flex-start}
+.opt:hover:not(:disabled){border-color:var(--pri2)}
+.opt .l{flex:0 0 28px;height:28px;border-radius:50%;background:rgba(68,87,200,.12);color:var(--pri);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px;margin-top:1px}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .l{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.bad .l{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.opt.dim{opacity:.6}
+.fb{margin-top:14px;padding:14px;border-radius:12px;white-space:pre-line}
+.fb.ok{background:var(--okbg);border:1px solid var(--ok)}
+.fb.bad{background:var(--badbg);border:1px solid var(--bad)}
+.fb h4{margin:0 0 6px;font-size:16px}
+.fb.ok h4{color:var(--ok)}.fb.bad h4{color:var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px;align-items:center}
+.score{font-size:48px;font-weight:800;color:var(--pri);line-height:1.1}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted);font-weight:600}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:var(--card)}
+details summary{cursor:pointer;font-weight:600}
+.hint{color:var(--muted);font-size:13px}
+.hist{font-size:13px;color:var(--muted)}
+.kbd{border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><h1>📘 International Investment – Quiz</h1><small>Quiz của <b>Hà Hiền My</b> · Banking Academy of Vietnam</small></div>
+    <button class="link" id="homeBtn" style="display:none">Về trang chủ</button>
+  </header>
+  <main id="app"></main>
+</div>
+<script>
+const DATA = /*__DATA__*/;
+const TOPICS = {
+ 1:"Topic 1 – Introduction to International Investment",
+ 2:"Topic 2 – Overview of FDI (classification, MNC)",
+ 3:"Topic 3 – Theories of FDI",
+ 4:"Topic 4 – The Effects of Foreign Investment",
+ 5:"Topic 5 – International Capital Budgeting",
+ 6:"Topic 6 – International Taxation",
+ 7:"Topic 7 – International Cost of Capital & Capital Structure",
+ 8:"Topic 8 – Transfer Pricing"
+};
+const PARTS = {
+ theory:{name:"Part 1 – Lý thuyết (Theory)",desc:"Trắc nghiệm khái niệm, so sánh, tình huống – toàn bộ 8 Topic"},
+ problems:{name:"Part 2 – Bài tập (Problems)",desc:"Trắc nghiệm tính toán: NPV, IRR, PI, payback, thuế, WACC, CAPM, chuyển giá…"}
+};
+const app = document.getElementById('app');
+const homeBtn = document.getElementById('homeBtn');
+const KEY = 'hhm_quiz_history_v1';
+let S = null; // session state
+let cfg = {part:'theory', topics:new Set(), count:'all', order:'random'};
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function hist(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
+function saveHist(r){try{const h=hist();h.unshift(r);localStorage.setItem(KEY,JSON.stringify(h.slice(0,8)))}catch(e){}}
+function pool(part){return DATA[part]}
+function topicsOf(part){const m={};pool(part).forEach(q=>m[q.t]=(m[q.t]||0)+1);return m}
+
+function home(){
+  S=null;homeBtn.style.display='none';
+  const tp=topicsOf(cfg.part);
+  if(!cfg.topics.size||![...cfg.topics].every(t=>tp[t]))cfg.topics=new Set(Object.keys(tp).map(Number));
+  const total=pool(cfg.part).filter(q=>cfg.topics.has(q.t)).length;
+  const h=hist();
+  app.innerHTML=`
+  <div class="card">
+    <h3 style="margin-top:0">1. Chọn phần thi</h3>
+    <div class="parts">
+      ${Object.keys(PARTS).map(k=>`<button class="part ${cfg.part===k?'sel':''}" data-part="${k}"><b>${PARTS[k].name}</b><span>${PARTS[k].desc}<br><b>${pool(k).length} câu</b></span></button>`).join('')}
+    </div>
+    <h3>2. Chọn Topic</h3>
+    <div class="topics">
+      ${Object.keys(tp).map(t=>`<label><input type="checkbox" data-topic="${t}" ${cfg.topics.has(+t)?'checked':''}><span>${esc(TOPICS[t])} <span class="hint">(${tp[t]} câu)</span></span></label>`).join('')}
+      <div style="margin-top:6px"><button class="link" id="allT">Chọn tất cả</button> · <button class="link" id="noT">Bỏ chọn</button></div>
+    </div>
+    <h3>3. Tuỳ chọn</h3>
+    <div class="row">
+      <label>Số câu: <select id="cnt">${['all',10,20,30,50,100].map(v=>`<option value="${v}" ${String(cfg.count)===String(v)?'selected':''}>${v==='all'?'Tất cả':v}</option>`).join('')}</select></label>
+      <label>Thứ tự: <select id="ord"><option value="random" ${cfg.order==='random'?'selected':''}>Trộn ngẫu nhiên</option><option value="seq" ${cfg.order==='seq'?'selected':''}>Theo thứ tự slide</option></select></label>
+    </div>
+    <p class="hint">Đáp án và giải thích (tiếng Việt) chỉ hiện <b>sau khi bạn chọn</b>. Thứ tự A–D được xáo trộn mỗi lần làm.</p>
+    <div class="row"><button class="btn" id="start" ${total?'':'disabled'}>Bắt đầu (${total} câu có sẵn)</button></div>
+  </div>
+  ${h.length?`<div class="card"><h3 style="margin-top:0">Kết quả gần đây (trên máy này)</h3>${h.map(r=>`<div class="hist">${esc(r.date)} · ${esc(r.part)} · <b>${r.score}/${r.total}</b> (${Math.round(r.score*100/r.total)}%)</div>`).join('')}</div>`:''}
+  `;
+  app.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>{cfg.part=b.dataset.part;cfg.topics=new Set();home()});
+  app.querySelectorAll('[data-topic]').forEach(c=>c.onchange=()=>{c.checked?cfg.topics.add(+c.dataset.topic):cfg.topics.delete(+c.dataset.topic);home()});
+  document.getElementById('allT').onclick=()=>{cfg.topics=new Set(Object.keys(tp).map(Number));home()};
+  document.getElementById('noT').onclick=()=>{cfg.topics=new Set();home()};
+  document.getElementById('cnt').onchange=e=>cfg.count=e.target.value;
+  document.getElementById('ord').onchange=e=>cfg.order=e.target.value;
+  document.getElementById('start').onclick=start;
+}
+
+function start(){
+  let list=pool(cfg.part).filter(q=>cfg.topics.has(q.t));
+  if(cfg.order==='random')list=shuffle(list);
+  if(cfg.count!=='all')list=list.slice(0,+cfg.count);
+  begin(list,PARTS[cfg.part].name);
+}
+function begin(list,label){
+  S={label,list:list.map(q=>{const idx=shuffle([0,1,2,3]);return{q,opts:idx.map(i=>q.o[i]),correct:idx.indexOf(0)}}),i:0,score:0,ans:[]};
+  homeBtn.style.display='';
+  render();
+}
+function render(){
+  const it=S.list[S.i],n=S.list.length,done=S.ans[S.i]!==undefined;
+  const L=['A','B','C','D'];
+  app.innerHTML=`
+  <div class="card">
+    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Topic ${it.q.t}</span><span class="tag pg">Slide ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Đúng: ${S.score}</span></div>
+    <div class="bar"><i style="width:${(S.i+(done?1:0))*100/n}%"></i></div>
+    <div class="q">${esc(it.q.q)}</div>
+    <div class="opts">
+      ${it.opts.map((o,k)=>`<button class="opt" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(o)}</span></button>`).join('')}
+    </div>
+    <div id="fb"></div>
+    <div class="nav"><span class="hint">Phím tắt: <span class="kbd">A</span>–<span class="kbd">D</span> chọn · <span class="kbd">Enter</span> câu tiếp</span><button class="btn" id="next" style="visibility:hidden">${S.i+1<n?'Câu tiếp →':'Xem kết quả'}</button></div>
+  </div>`;
+  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>choose(+b.dataset.k));
+  document.getElementById('next').onclick=next;
+  if(done)reveal(S.ans[S.i],true);
+  window.scrollTo({top:0});
+}
+function choose(k){
+  if(S.ans[S.i]!==undefined)return;
+  S.ans[S.i]=k;
+  if(k===S.list[S.i].correct)S.score++;
+  reveal(k,false);
+}
+function reveal(k,silent){
+  const it=S.list[S.i],ok=k===it.correct;
+  app.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true;if(j===it.correct)b.classList.add('ok');else if(j===k)b.classList.add('bad');else b.classList.add('dim')});
+  document.getElementById('fb').innerHTML=`<div class="fb ${ok?'ok':'bad'}"><h4>${ok?'✅ Chính xác!':'❌ Chưa đúng – đáp án đúng là '+['A','B','C','D'][it.correct]}</h4>${esc(it.q.e)}</div>`;
+  document.getElementById('next').style.visibility='visible';
+  document.getElementById('next').focus({preventScroll:true});
+}
+function next(){
+  if(S.ans[S.i]===undefined)return;
+  if(S.i+1<S.list.length){S.i++;render()}else result();
+}
+function result(){
+  const n=S.list.length,pct=Math.round(S.score*100/n);
+  saveHist({date:new Date().toLocaleString('vi-VN'),part:S.label,score:S.score,total:n});
+  const by={};S.list.forEach((it,i)=>{const t=it.q.t;by[t]=by[t]||{c:0,n:0};by[t].n++;if(S.ans[i]===it.correct)by[t].c++});
+  const wrong=S.list.map((it,i)=>({it,i})).filter(x=>S.ans[x.i]!==x.it.correct);
+  const msg=pct>=90?'Xuất sắc! 🎉':pct>=70?'Khá tốt, ôn thêm vài chỗ nhé 👍':pct>=50?'Cần ôn lại các phần sai bên dưới 📖':'Hãy xem lại slide và thử lại 💪';
+  app.innerHTML=`
+  <div class="card" style="text-align:center">
+    <div class="hint">${esc(S.label)}</div>
+    <div class="score">${S.score}/${n}</div><div style="font-size:20px;font-weight:700">${pct}%</div>
+    <p>${msg}</p>
+    <div class="row" style="justify-content:center">
+      ${wrong.length?`<button class="btn" id="redo">Làm lại ${wrong.length} câu sai</button>`:''}
+      <button class="btn sec" id="again">Làm lại từ đầu</button>
+      <button class="btn sec" id="goHome">Về trang chủ</button>
+    </div>
+  </div>
+  <div class="card"><h3 style="margin-top:0">Theo Topic</h3>
+    <table><tr><th>Topic</th><th>Đúng</th><th>%</th></tr>
+    ${Object.keys(by).map(t=>`<tr><td>${esc(TOPICS[t])}</td><td>${by[t].c}/${by[t].n}</td><td>${Math.round(by[t].c*100/by[t].n)}%</td></tr>`).join('')}
+    </table></div>
+  ${wrong.length?`<div class="card"><h3 style="margin-top:0">Các câu làm sai (${wrong.length})</h3>
+    ${wrong.map(({it,i})=>`<details><summary>${esc(it.q.q)}</summary>
+      <p><b>Bạn chọn:</b> ${esc(it.opts[S.ans[i]])}</p>
+      <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
+      <p style="white-space:pre-line">${esc(it.q.e)}</p><p class="hint">Slide ${esc(it.q.p)}</p></details>`).join('')}
+  </div>`:''}`;
+  const r=document.getElementById('redo');
+  if(r)r.onclick=()=>begin(shuffle(wrong.map(x=>x.it.q)),S.label+' (làm lại câu sai)');
+  document.getElementById('again').onclick=()=>begin(shuffle(S.list.map(x=>x.q)),S.label);
+  document.getElementById('goHome').onclick=home;
+  window.scrollTo({top:0});
+}
+homeBtn.onclick=()=>{if(!S||S.ans.length===0||confirm('Thoát bài đang làm và về trang chủ?'))home()};
+document.addEventListener('keydown',e=>{
+  if(!S||!document.getElementById('fb'))return;
+  const k='abcd'.indexOf(e.key.toLowerCase());
+  if(k>=0&&e.key.length===1&&S.ans[S.i]===undefined){choose(k)}
+  else if(e.key==='Enter'&&S.ans[S.i]!==undefined){e.preventDefault();next()}
+});
+home();
+</script>
+</body>
+</html>
