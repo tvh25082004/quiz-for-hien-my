@@ -15,7 +15,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:10p
 header.top h1{font-size:20px;margin:0;color:var(--pri)}
 header.top small{color:var(--muted);display:block;font-size:13px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
-.parts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 @media(max-width:600px){.parts{grid-template-columns:1fr}}
 .part{border:2px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;background:var(--card);text-align:left;color:inherit;font:inherit}
 .part:hover{border-color:var(--pri2)}
@@ -83,6 +83,14 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
 header.top{background:rgba(255,253,250,.8);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
 .card{background:rgba(255,253,250,.93)}
 .opts.tf{grid-template-columns:1fr 1fr}
+/* Part 2B – short answer */
+.q.sa{font-weight:600}
+textarea{width:100%;min-height:130px;font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);resize:vertical;margin-top:4px}
+textarea:focus{outline:2px solid var(--pri2);outline-offset:1px}
+.model{white-space:pre-line;border:1px solid var(--line);border-left:4px solid var(--ok);background:var(--okbg);border-radius:12px;padding:12px 14px;margin:12px 0}
+.rubric label{display:flex;gap:10px;align-items:flex-start;padding:7px 8px;border-radius:8px;cursor:pointer}
+.rubric input{margin-top:5px;accent-color:var(--ok);flex:none;width:16px;height:16px}
+.pts{font-weight:800;color:var(--pri)}
 /* Ảnh ghép 3D */
 .hero3d{display:grid;grid-template-columns:1fr minmax(0,360px);gap:24px;align-items:center;background:linear-gradient(150deg,#fffaf3,#eef1f8 60%,#f3eef6);border:1px solid var(--line);border-radius:24px;padding:26px;margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden}
 .hero3d[hidden]{display:none}
@@ -156,7 +164,8 @@ const TOPICS = {
 };
 const PARTS = {
  theory:{name:"Part 1 – Trắc nghiệm (Multiple choice)",desc:"4 lựa chọn A–D: lý thuyết, công thức và bài tính của cả 5 chương"},
- short:{name:"Part 2 – True / False",desc:"Câu hỏi ngắn: chọn True hoặc False, rồi xem câu giải thích mẫu"}
+ short:{name:"Part 2A – Agree / Disagree",desc:"Đọc nhận định / tình huống, chọn Agree hoặc Disagree rồi xem giải thích"},
+ essay:{name:"Part 2B – Short answer (1 điểm)",desc:"Tình huống công ty, ngân hàng: nêu rủi ro và cách phòng ngừa, so với đáp án mẫu"}
 };
 const app = document.getElementById('app');
 const homeBtn = document.getElementById('homeBtn');
@@ -170,14 +179,27 @@ function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor
 function hist(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
 function saveHist(r){try{const h=hist();h.unshift(r);localStorage.setItem(KEY,JSON.stringify(h.slice(0,8)))}catch(e){}}
 function pool(part){return DATA[part]}
-// Part 1: xáo trộn A–D; Part 2: luôn là True / False
+// Part 1: xáo trộn A–D; Part 2A: Agree / Disagree; Part 2B: tự viết
 function prep(q,rnd){
-  if(q.v!==undefined)return{q,opts:['True','False'],correct:q.v?0:1};
+  if(q.m!==undefined)return{q};
+  if(q.v!==undefined)return{q,opts:['Agree','Disagree'],correct:q.v?0:1};
   const idx=rnd([0,1,2,3]);return{q,opts:idx.map(i=>q.o[i]),correct:idx.indexOf(0)};
 }
-const letters=it=>it.q.v!==undefined?['T','F']:['A','B','C','D'];
+const letters=it=>it.q.m!==undefined?[]:it.q.v!==undefined?['A','D']:['A','B','C','D'];
 function keyIndex(it,key){if(key.length!==1)return-1;const k=letters(it).join('').toLowerCase().indexOf(key.toLowerCase());return k}
-function explain(q){return (q.a?`<p style="margin:0 0 8px"><b>Short answer:</b> ${q.v?'True':'False'}. ${esc(q.a)}</p>`:'')+esc(q.e)}
+function explain(q){return (q.a?`<p style="margin:0 0 8px"><b>${q.v?'Agree':'Disagree'}.</b> ${esc(q.a)}</p>`:'')+esc(q.e)}
+// ---- Short answer: tự chấm theo 4 ý, mỗi ý 0,25 điểm
+const num=x=>x.toFixed(2).replace(/\.?0+$/,'').replace('.',',');
+const points=t=>(t||[]).filter(Boolean).length*0.25;
+function modelHtml(q,ticks){
+  return `<div class="model"><b>Đáp án mẫu (Model answer)</b>\n${esc(q.m)}</div>
+  <div class="rubric"><b>Tự chấm: tích những ý bạn đã viết được (mỗi ý 0,25 điểm)</b>${q.k.map((k,j)=>`<label><input type="checkbox" data-r="${j}" ${ticks[j]?'checked':''}><span>${esc(k)}</span></label>`).join('')}
+  <p>Điểm câu này: <span class="pts" id="pts">${num(points(ticks))}</span> / 1</p></div>
+  <div class="fb ok"><h4>Giải thích</h4>${esc(q.e)}</div>`;
+}
+function bindRubric(ticks,after){
+  app.querySelectorAll('[data-r]').forEach(c=>c.onchange=()=>{ticks[+c.dataset.r]=c.checked;document.getElementById('pts').textContent=num(points(ticks));after()});
+}
 function topicsOf(part){const m={};pool(part).forEach(q=>m[q.t]=(m[q.t]||0)+1);return m}
 
 function home(){
@@ -190,11 +212,12 @@ function home(){
   app.innerHTML=`
   <div class="card exam">
     <h3 style="margin-top:0">📝 Thi thử – Part 1 + Part 2</h3>
+    <p style="margin:0 0 8px"><b>Thang 10:</b> Part 1 + Part 2A = 9 điểm (máy chấm) · Part 2B = 1 câu short answer 1 điểm (tự chấm theo đáp án mẫu).</p>
     <p class="hint" style="margin-top:0">Làm như một bài thi thật: <b>không hiện đáp án khi đang làm</b>, có đồng hồ đếm ngược, được đổi đáp án và đánh dấu câu cần xem lại. Bấm <b>Nộp bài</b> (hoặc hết giờ) mới chấm điểm thang 10 và xem giải thích. Câu hỏi lấy cân đối theo từng chương; mỗi "Đề số" luôn giống nhau mỗi lần mở. Cấu trúc (số câu, thời gian) là do mình đặt, chỉnh được bên dưới.</p>
     <div class="row">
       <label>Đề: <select id="exSeed">${opt(['1','2','3','4','5','0'],E.seed,v=>v==='0'?'Ngẫu nhiên':'Đề số '+v)}</select></label>
       <label>Part 1: <select id="exN1">${opt([20,30,40,50,60],E.n1)}</select> câu</label>
-      <label>Part 2 (T/F): <select id="exN2">${opt([10,15,20,25,30],E.n2)}</select> câu</label>
+      <label>Part 2A (Agree/Disagree): <select id="exN2">${opt([10,15,20,25,30],E.n2)}</select> câu</label>
       <label>Thời gian: <select id="exMin">${opt([30,45,60,75,90,120],E.min)}</select> phút</label>
     </div>
     <div class="row" style="margin-top:12px"><button class="btn" id="exStart">Bắt đầu thi thử</button></div>
@@ -214,7 +237,7 @@ function home(){
       <label>Số câu: <select id="cnt">${['all',10,20,30,50,100].map(v=>`<option value="${v}" ${String(cfg.count)===String(v)?'selected':''}>${v==='all'?'Tất cả':v}</option>`).join('')}</select></label>
       <label>Thứ tự: <select id="ord"><option value="random" ${cfg.order==='random'?'selected':''}>Trộn ngẫu nhiên</option><option value="seq" ${cfg.order==='seq'?'selected':''}>Theo thứ tự chương</option></select></label>
     </div>
-    <p class="hint">Đáp án và giải thích (tiếng Việt) chỉ hiện <b>sau khi bạn chọn</b>. Thứ tự A–D (Part 1) được xáo trộn mỗi lần làm.</p>
+    <p class="hint">Đáp án và giải thích (tiếng Việt) chỉ hiện <b>sau khi bạn chọn</b> (Part 2B: sau khi bấm "Xem đáp án mẫu"). Thứ tự A–D (Part 1) được xáo trộn mỗi lần làm.</p>
     <div class="row"><button class="btn" id="start" ${total?'':'disabled'}>Bắt đầu (${total} câu có sẵn)</button></div>
   </div>
   ${h.length?`<div class="card"><h3 style="margin-top:0">Kết quả gần đây (trên máy này)</h3>${h.map(r=>`<div class="hist">${esc(r.date)} · ${esc(r.part)} · <b>${r.score}/${r.total}</b> (${Math.round(r.score*100/r.total)}%)</div>`).join('')}</div>`:''}
@@ -245,7 +268,52 @@ function begin(list,label){
   homeBtn.style.display='';
   render();
 }
+function renderEssay(){
+  const it=S.list[S.i],n=S.list.length,a=S.ans[S.i]||(S.ans[S.i]={text:'',shown:false,ticks:[]});
+  app.innerHTML=`
+  <div class="card">
+    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Chapter ${it.q.t}</span><span class="tag pg">Slide ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Điểm: <b id="total">${num(S.score)}</b></span></div>
+    <div class="bar"><i style="width:${(S.i+(a.shown?1:0))*100/n}%"></i></div>
+    <div class="q sa">${esc(it.q.q)}</div>
+    <textarea id="txt" placeholder="Viết câu trả lời của bạn (Risk → Hedge → Result)…">${esc(a.text)}</textarea>
+    <div id="fb">${a.shown?modelHtml(it.q,a.ticks):''}</div>
+    <div class="nav"><button class="btn sec" id="show" ${a.shown?'hidden':''}>Xem đáp án mẫu</button><button class="btn" id="next" style="margin-left:auto;visibility:${a.shown?'visible':'hidden'}">${S.i+1<n?'Câu tiếp →':'Xem kết quả'}</button></div>
+  </div>`;
+  const score=()=>{S.score=S.ans.reduce((s,x)=>s+(x?points(x.ticks):0),0);document.getElementById('total').textContent=num(S.score)};
+  document.getElementById('txt').oninput=e=>a.text=e.target.value;
+  document.getElementById('show').onclick=()=>{a.shown=true;renderEssay()};
+  document.getElementById('next').onclick=next;
+  bindRubric(a.ticks,score);
+  if(!a.shown)window.scrollTo({top:0});
+}
+function resultEssay(){
+  const n=S.list.length,sc=Math.round(S.score*100)/100,pct=Math.round(sc*100/n);
+  saveHist({date:new Date().toLocaleString('vi-VN'),part:S.label,score:sc,total:n});
+  const weak=S.list.filter((it,i)=>points(S.ans[i].ticks)<1);
+  app.innerHTML=`
+  <div class="card" style="text-align:center">
+    <div class="hint">${esc(S.label)} (tự chấm)</div>
+    <div class="score">${num(sc)}/${n}</div><div style="font-size:20px;font-weight:700">${pct}%</div>
+    <div class="row" style="justify-content:center;margin-top:12px">
+      ${weak.length?`<button class="btn" id="redo">Làm lại ${weak.length} câu chưa đủ ý</button>`:''}
+      <button class="btn sec" id="again">Làm lại từ đầu</button>
+      <button class="btn sec" id="goHome">Về trang chủ</button>
+    </div>
+  </div>
+  <div class="card"><h3 style="margin-top:0">Xem lại</h3>
+    ${S.list.map((it,i)=>`<details><summary>${num(points(S.ans[i].ticks))}/1 · ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
+      <p><b>Đề:</b> ${esc(it.q.q)}</p>
+      <p style="white-space:pre-line"><b>Bạn viết:</b> ${S.ans[i].text.trim()?esc(S.ans[i].text):'<i>(chưa viết)</i>'}</p>
+      <div class="model"><b>Đáp án mẫu</b>\n${esc(it.q.m)}</div><p>${esc(it.q.e)}</p><p class="hint">Chapter ${it.q.t} · slide ${esc(it.q.p)}</p></details>`).join('')}
+  </div>`;
+  const r=document.getElementById('redo');
+  if(r)r.onclick=()=>begin(shuffle(weak.map(x=>x.q)),S.label+' (làm lại)');
+  document.getElementById('again').onclick=()=>begin(shuffle(S.list.map(x=>x.q)),S.label);
+  document.getElementById('goHome').onclick=home;
+  window.scrollTo({top:0});
+}
 function render(){
+  if(S.list[S.i].q.m!==undefined)return renderEssay();
   const it=S.list[S.i],n=S.list.length,done=S.ans[S.i]!==undefined;
   const L=letters(it);
   app.innerHTML=`
@@ -278,8 +346,9 @@ function reveal(k,silent){
   document.getElementById('next').focus({preventScroll:true});
 }
 function next(){
-  if(S.ans[S.i]===undefined)return;
-  if(S.i+1<S.list.length){S.i++;render()}else result();
+  const a=S.ans[S.i],essay=S.list[S.i].q.m!==undefined;
+  if(a===undefined||(essay&&!a.shown))return;
+  if(S.i+1<S.list.length){S.i++;render()}else essay?resultEssay():result();
 }
 function result(){
   const n=S.list.length,pct=Math.round(S.score*100/n);
@@ -328,13 +397,14 @@ function stratified(pl,n,r){
   let out=[];ts.forEach((t,i)=>{out=out.concat(shufR(by[t],r).slice(0,base[i]))});
   return shufR(out,r);
 }
+const essayOf=()=>X.list.findIndex(it=>it.part===3);
 function startExam(){
   const e=cfg.ex,seed=e.seed==='0'?Math.floor(Math.random()*2147483647):+e.seed,r=rng(seed*7919+13);
   const l1=stratified(DATA.theory,e.n1,r),l2=stratified(DATA.short,e.n2,r);
   const mk=(q,part)=>Object.assign(prep(q,a=>shufR(a,r)),{part});
-  const list=[...l1.map(q=>mk(q,1)),...l2.map(q=>mk(q,2))];
+  const list=[...l1.map(q=>mk(q,1)),...l2.map(q=>mk(q,2)),mk(DATA.essay[Math.floor(r()*DATA.essay.length)],3)];
   S=null;showHero(false);
-  X={list,ans:list.map(()=>null),cur:0,flag:new Set(),n1:l1.length,start:Date.now(),end:Date.now()+e.min*60000,min:e.min,done:false,
+  X={list,ans:list.map(()=>null),ticks:[],cur:0,flag:new Set(),n1:l1.length,start:Date.now(),end:Date.now()+e.min*60000,min:e.min,done:false,
      label:'Thi thử – '+(e.seed==='0'?'đề ngẫu nhiên':'Đề số '+e.seed)};
   homeBtn.style.display='';
   clearInterval(timer);timer=setInterval(tick,1000);
@@ -352,27 +422,34 @@ function palette(from,to){
   return h;
 }
 function renderExam(){
-  const it=X.list[X.cur],n=X.list.length,L=letters(it),done=X.ans.filter(a=>a!==null).length;
+  const it=X.list[X.cur],n=X.list.length,es=essayOf(),isSa=it.part===3,L=isSa?[]:letters(it),done=X.ans.filter(a=>a!==null).length;
   app.innerHTML=`
   <div class="card exam" id="exq">
-    <div class="exbar"><span class="tag">${esc(X.label)}</span><span>Đã làm <b>${done}/${n}</b></span><span class="timer" id="tm">${fmt(X.end-Date.now())}</span><button class="btn" id="submit">Nộp bài</button></div>
+    <div class="exbar"><span class="tag">${esc(X.label)}</span><span>Đã làm <b id="done">${done}/${n}</b></span><span class="timer" id="tm">${fmt(X.end-Date.now())}</span><button class="btn" id="submit">Nộp bài</button></div>
     <h3 style="margin-bottom:2px">Part 1 – Trắc nghiệm (câu 1–${X.n1})</h3>
     <div class="palwrap">${palette(0,X.n1)}</div>
-    <h3 style="margin:6px 0 2px">Part 2 – True/False (câu ${X.n1+1}–${n})</h3>
-    <div class="palwrap">${palette(X.n1,n)}</div>
+    <h3 style="margin:6px 0 2px">Part 2A – Agree / Disagree (câu ${X.n1+1}–${es})</h3>
+    <div class="palwrap">${palette(X.n1,es)}</div>
+    <h3 style="margin:6px 0 2px">Part 2B – Short answer, 1 điểm (câu ${es+1})</h3>
+    <div class="palwrap">${palette(es,n)}</div>
     <div class="hint">Ô xanh = đã chọn · viền vàng = đã đánh dấu xem lại · viền xanh đậm bên ngoài = câu đang xem</div>
   </div>
   <div class="card">
-    <div class="meta"><span class="tag">Part ${it.part}</span><span class="tag pg">Chapter ${it.q.t}</span><span style="margin-left:auto">Câu ${X.cur+1}/${n}</span></div>
-    <div class="q">${esc(it.q.q)}</div>
-    <div class="opts ${it.part===2?'tf':''}">${it.opts.map((o,k)=>`<button class="opt ${X.ans[X.cur]===k?'sel':''}" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+    <div class="meta"><span class="tag">Part ${['','1','2A','2B'][it.part]}</span><span class="tag pg">Chapter ${it.q.t}</span><span style="margin-left:auto">Câu ${X.cur+1}/${n}</span></div>
+    <div class="q ${isSa?'sa':''}">${esc(it.q.q)}</div>
+    ${isSa?`<textarea id="txt" placeholder="Viết câu trả lời của bạn (Risk → Hedge → Result)…">${esc(X.ans[X.cur]||'')}</textarea>`
+    :`<div class="opts ${it.part===2?'tf':''}">${it.opts.map((o,k)=>`<button class="opt ${X.ans[X.cur]===k?'sel':''}" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>`}
     <div class="nav"><button class="btn sec" id="prev" ${X.cur===0?'disabled':''}>← Câu trước</button>
       <button class="btn sec" id="flag">${X.flag.has(X.cur)?'⚑ Bỏ đánh dấu':'⚐ Đánh dấu xem lại'}</button>
       <button class="btn" id="nxt" ${X.cur===n-1?'disabled':''}>Câu sau →</button></div>
-    <p class="hint">Phím tắt: <span class="kbd">${L[0]}</span>${L.length>2?'–':' / '}<span class="kbd">${L[L.length-1]}</span> chọn · <span class="kbd">←</span> <span class="kbd">→</span> chuyển câu. Chưa có đáp án đúng cho tới khi nộp bài.</p>
+    <p class="hint">${isSa?'Đáp án mẫu hiện sau khi nộp bài, khi đó bạn tự chấm theo 4 ý.':`Phím tắt: <span class="kbd">${L[0]}</span>${L.length>2?'–':' / '}<span class="kbd">${L[L.length-1]}</span> chọn · <span class="kbd">←</span> <span class="kbd">→</span> chuyển câu. Chưa có đáp án đúng cho tới khi nộp bài.`}</p>
   </div>`;
   app.querySelectorAll('.pal').forEach(b=>b.onclick=()=>{X.cur=+b.dataset.i;renderExam()});
   app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pickEx(+b.dataset.k));
+  const txt=document.getElementById('txt');
+  if(txt)txt.oninput=()=>{X.ans[X.cur]=txt.value.trim()?txt.value:null;
+    app.querySelector(`.pal[data-i="${X.cur}"]`).classList.toggle('a',X.ans[X.cur]!==null);
+    document.getElementById('done').textContent=X.ans.filter(a=>a!==null).length+'/'+n};
   document.getElementById('prev').onclick=()=>goEx(-1);
   document.getElementById('nxt').onclick=()=>goEx(1);
   document.getElementById('flag').onclick=()=>{X.flag.has(X.cur)?X.flag.delete(X.cur):X.flag.add(X.cur);renderExam()};
@@ -388,18 +465,18 @@ function submitExam(){
   X.done=true;clearInterval(timer);X.used=Math.min(Date.now(),X.end)-X.start;resultExam();
 }
 function resultExam(){
-  const n=X.list.length,ok=X.list.map((it,i)=>X.ans[i]===it.correct);
-  const sc=ok.filter(Boolean).length,blank=X.ans.filter(a=>a===null).length;
-  const g=(sc*10/n),gs=g.toFixed(2).replace(/\.?0+$/,'');
+  const es=essayOf(),eq=X.list[es].q,n=es,ok=X.list.map((it,i)=>i<es&&X.ans[i]===it.correct);
+  const sc=ok.filter(Boolean).length,blank=X.ans.slice(0,es).filter(a=>a===null).length;
+  const obj=sc*9/n,total=()=>num(obj+points(X.ticks));
   const part=p=>{const idx=X.list.map((it,i)=>[it,i]).filter(([it])=>it.part===p);return{c:idx.filter(([,i])=>ok[i]).length,n:idx.length}};
   const p1=part(1),p2=part(2);
-  const by={};X.list.forEach((it,i)=>{const k=it.part+'-'+it.q.t;by[k]=by[k]||{part:it.part,t:it.q.t,c:0,n:0};by[k].n++;if(ok[i])by[k].c++});
+  const by={};X.list.slice(0,es).forEach((it,i)=>{const k=it.part+'-'+it.q.t;by[k]=by[k]||{part:it.part,t:it.q.t,c:0,n:0};by[k].n++;if(ok[i])by[k].c++});
   const rows=Object.values(by).sort((a,b)=>a.part-b.part||a.t-b.t);
-  const wrong=X.list.map((it,i)=>({it,i})).filter(x=>!ok[x.i]);
+  const wrong=X.list.map((it,i)=>({it,i})).filter(x=>x.i<es&&!ok[x.i]);
   const right=X.list.map((it,i)=>({it,i})).filter(x=>ok[x.i]);
-  saveHist({date:new Date().toLocaleString('vi-VN'),part:X.label+' (Part1+2)',score:sc,total:n});
-  const msg=g>=8.5?'Xuất sắc! 🎉':g>=7?'Khá tốt 👍':g>=5?'Đạt, nhưng cần ôn lại các phần sai 📖':'Chưa đạt – xem lại slide và thử lại 💪';
-  const det=({it,i})=>`<details><summary>Câu ${i+1} (Part ${it.part}, Chapter ${it.q.t}) – ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
+  saveHist({date:new Date().toLocaleString('vi-VN'),part:X.label+' (điểm thang 10)',score:Math.round(obj*100)/100,total:10});
+  const msg=()=>{const g=obj+points(X.ticks);return g>=8.5?'Xuất sắc! 🎉':g>=7?'Khá tốt 👍':g>=5?'Đạt, nhưng cần ôn lại các phần sai 📖':'Chưa đạt – xem lại slide và thử lại 💪'};
+  const det=({it,i})=>`<details><summary>Câu ${i+1} (Part ${it.part===2?'2A':it.part}, Chapter ${it.q.t}) – ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
     <p style="white-space:pre-line"><b>Đề:</b> ${esc(it.q.q)}</p>
     <p><b>Bạn chọn:</b> ${X.ans[i]===null?'<i>(không trả lời)</i>':esc(it.opts[X.ans[i]])}</p>
     <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
@@ -407,26 +484,38 @@ function resultExam(){
   app.innerHTML=`
   <div class="card" style="text-align:center">
     <div class="hint">${esc(X.label)} · thời gian làm: ${fmt(X.used)} / ${X.min}:00</div>
-    <div class="grade">${gs}<span style="font-size:24px">/10</span></div>
+    <div class="grade"><span id="grade">${total()}</span><span style="font-size:24px">/10</span></div>
+    <div class="hint">Part 1 + 2A: <b>${num(obj)}/9</b> · Part 2B (tự chấm ở bên dưới): <b id="sapts">${num(points(X.ticks))}/1</b></div>
     <div style="font-size:18px;font-weight:700">${sc}/${n} câu đúng (${Math.round(sc*100/n)}%)${blank?` · ${blank} câu bỏ trống`:''}</div>
-    <p>${msg}</p>
+    <p id="msg">${msg()}</p>
     <div class="row" style="justify-content:center">
       ${wrong.length?`<button class="btn" id="redo">Luyện lại ${wrong.length} câu sai/bỏ trống</button>`:''}
       <button class="btn sec" id="again">${cfg.ex.seed==='0'?'Thi đề ngẫu nhiên khác':'Thi lại đề này'}</button>
       <button class="btn sec" id="goHome">Về trang chủ</button>
     </div>
   </div>
+  <div class="card exam"><h3 style="margin-top:0">Part 2B – Short answer (1 điểm) · Chapter ${eq.t} · slide ${esc(eq.p)}</h3>
+    <div class="q sa">${esc(eq.q)}</div>
+    <p style="white-space:pre-line"><b>Bạn viết:</b> ${X.ans[es]===null?'<i>(không trả lời)</i>':esc(X.ans[es])}</p>
+    ${modelHtml(eq,X.ticks)}
+  </div>
   <div class="card"><h3 style="margin-top:0">Kết quả theo Part / Chương</h3>
     <table><tr><th>Phần</th><th>Đúng</th><th>%</th></tr>
     <tr><td><b>Part 1 – Trắc nghiệm</b></td><td><b>${p1.c}/${p1.n}</b></td><td>${p1.n?Math.round(p1.c*100/p1.n):0}%</td></tr>
-    <tr><td><b>Part 2 – True/False</b></td><td><b>${p2.c}/${p2.n}</b></td><td>${p2.n?Math.round(p2.c*100/p2.n):0}%</td></tr>
-    ${rows.map(r=>`<tr><td>&nbsp;&nbsp;Part ${r.part} · ${esc(TOPICS[r.t])}</td><td>${r.c}/${r.n}</td><td>${Math.round(r.c*100/r.n)}%</td></tr>`).join('')}
+    <tr><td><b>Part 2A – Agree / Disagree</b></td><td><b>${p2.c}/${p2.n}</b></td><td>${p2.n?Math.round(p2.c*100/p2.n):0}%</td></tr>
+    ${rows.map(r=>`<tr><td>&nbsp;&nbsp;Part ${r.part===2?'2A':r.part} · ${esc(TOPICS[r.t])}</td><td>${r.c}/${r.n}</td><td>${Math.round(r.c*100/r.n)}%</td></tr>`).join('')}
     </table></div>
   ${wrong.length?`<div class="card"><h3 style="margin-top:0">Câu sai / bỏ trống (${wrong.length})</h3>${wrong.map(det).join('')}</div>`:''}
   ${right.length?`<div class="card"><details><summary>Xem lại ${right.length} câu đúng</summary>${right.map(det).join('')}</details></div>`:''}`;
   const r=document.getElementById('redo');
   if(r)r.onclick=()=>begin(shuffle(wrong.map(x=>x.it.q)),X.label+' (luyện lại câu sai)');
   document.getElementById('again').onclick=startExam;
+  bindRubric(X.ticks,()=>{
+    document.getElementById('grade').textContent=total();
+    document.getElementById('sapts').textContent=num(points(X.ticks))+'/1';
+    document.getElementById('msg').textContent=msg();
+    try{const h=hist();h[0].score=Math.round((obj+points(X.ticks))*100)/100;localStorage.setItem(KEY,JSON.stringify(h))}catch(e){}
+  });
   document.getElementById('goHome').onclick=home;
   window.scrollTo({top:0});
 }
@@ -434,13 +523,14 @@ homeBtn.onclick=()=>{
   if(X&&!X.done){if(confirm('Thoát bài thi thử đang làm? Bài sẽ KHÔNG được chấm.'))home();return}
   if(!S||S.ans.length===0||confirm('Thoát bài đang làm và về trang chủ?'))home()};
 document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='TEXTAREA')return;
   if(X&&!X.done&&document.getElementById('exq')){
     if(e.ctrlKey||e.metaKey||e.altKey)return;
     const k=keyIndex(X.list[X.cur],e.key);
     if(k>=0)pickEx(k);
     else if(e.key==='ArrowRight')goEx(1);else if(e.key==='ArrowLeft')goEx(-1);
     return}
-  if(!S||!document.getElementById('fb'))return;
+  if(!S||!document.getElementById('fb')||S.list[S.i].q.m!==undefined)return;
   if(e.ctrlKey||e.metaKey||e.altKey)return;
   const k=keyIndex(S.list[S.i],e.key);
   if(k>=0&&S.ans[S.i]===undefined){choose(k)}
