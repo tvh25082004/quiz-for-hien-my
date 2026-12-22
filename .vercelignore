@@ -1,4 +1,6 @@
 *.pdf
+CCPS
+.playwright-mcp
 src
 build
 HANDOVER.md
