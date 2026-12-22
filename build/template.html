@@ -86,11 +86,21 @@ header.top{background:rgba(255,253,250,.8);backdrop-filter:blur(10px);-webkit-ba
 /* Ảnh ghép 3D */
 .hero3d{display:grid;grid-template-columns:1fr minmax(0,360px);gap:24px;align-items:center;background:linear-gradient(150deg,#fffaf3,#eef1f8 60%,#f3eef6);border:1px solid var(--line);border-radius:24px;padding:26px;margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden}
 .hero3d[hidden]{display:none}
-.hero-txt h2{text-wrap:balance;margin:0 0 8px;font-size:28px;line-height:1.25;color:var(--pri)}
-.hero-txt p{text-wrap:balance;margin:0 0 14px;color:var(--muted)}
-.pz-status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-.pz-track{flex:1 1 120px;height:6px;border-radius:99px;background:#e9e4dc;overflow:hidden}
-.pz-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a9bbdc,#d5b7c9);transition:width .3s}
+ .hero3d{position:relative}
+.hero-txt,.pz-scene{position:relative;z-index:1}
+.hero-txt{text-align:center}
+.hero-txt h2{text-wrap:balance;margin:0;font-size:31px;line-height:1.3;color:var(--pri)}
+.cheer{display:flex;justify-content:center;gap:14px;margin:16px 0 6px;font-size:27px}
+.cheer span{display:inline-block;animation:bob 2.4s ease-in-out infinite}
+.cheer span:nth-child(2){animation-delay:.3s}.cheer span:nth-child(3){animation-delay:.6s}.cheer span:nth-child(4){animation-delay:.9s}.cheer span:nth-child(5){animation-delay:1.2s}
+@keyframes bob{50%{transform:translateY(-9px) scale(1.1)}}
+.kao{margin:0;font-size:19px;color:#a9809a}
+.floaties{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.floaties i{position:absolute;bottom:-36px;font-style:normal;font-size:18px;font-weight:700;color:#b98fa8;opacity:0;animation:rise 11s linear infinite}
+.floaties i:nth-child(1){left:5%}.floaties i:nth-child(2){left:17%;animation-delay:3.5s;font-size:15px}.floaties i:nth-child(3){left:31%;animation-delay:7s}.floaties i:nth-child(4){left:44%;animation-delay:1.8s}
+.floaties i:nth-child(5){left:57%;animation-delay:5.4s;font-size:15px}.floaties i:nth-child(6){left:70%;animation-delay:9s}.floaties i:nth-child(7){left:83%;animation-delay:2.6s;font-size:14px}.floaties i:nth-child(8){left:93%;animation-delay:6.3s}
+@keyframes rise{12%{opacity:.75}80%{opacity:.45}100%{transform:translateY(-620px) rotate(28deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.cheer span,.floaties i{animation:none}}
 .pz-scene{perspective:1100px;width:100%}
 .pz-board{position:relative;width:100%;aspect-ratio:3/4;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.3,1);cursor:pointer}
 .pz-board::before{content:"";position:absolute;inset:0;border-radius:14px;background:rgba(255,255,255,.55);border:1.5px dashed #cfc7d6;transform:translateZ(-2px)}
@@ -102,7 +112,7 @@ header.top{background:rgba(255,253,250,.8);backdrop-filter:blur(10px);-webkit-ba
 .pz-shine::after{content:"";position:absolute;top:-20%;bottom:-20%;width:35%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-14deg)}
 .pz-board.done .pz-shine::after{animation:shine 1.3s .5s ease-out}
 @keyframes shine{to{left:140%}}
-@media(max-width:700px){.hero3d{grid-template-columns:1fr;padding:18px;gap:16px;text-align:center}.pz-scene{max-width:340px;margin:0 auto}.hero-txt h2{font-size:23px}.pz-status{justify-content:center}.opts.tf{gap:8px}}
+@media(max-width:700px){.hero3d{grid-template-columns:1fr;padding:18px;gap:16px;text-align:center}.pz-scene{max-width:340px;margin:0 auto}.hero-txt h2{font-size:26px}.opts.tf{gap:8px}}
 #upd{display:none;position:fixed;top:0;left:0;right:0;z-index:99;background:#ffe08a;color:#3d2c00;padding:10px 14px;text-align:center;font-weight:600;box-shadow:0 2px 12px rgba(0,0,0,.25)}
 #upd button{margin-left:10px;font:inherit;font-weight:700;border:0;border-radius:8px;padding:5px 12px;background:#4f6690;color:#fff;cursor:pointer}
 </style>
@@ -115,10 +125,11 @@ header.top{background:rgba(255,253,250,.8);backdrop-filter:blur(10px);-webkit-ba
     <button class="link" id="homeBtn" style="display:none">Về trang chủ</button>
   </header>
   <section class="hero3d" id="hero">
+    <div class="floaties" aria-hidden="true"><i>💗</i><i>✨</i><i>🌸</i><i>^^</i><i>🍀</i><i>💕</i><i>⭐</i><i>🎀</i></div>
     <div class="hero-txt">
-      <h2>Chúc Hà Hiền My ôn thi thật tốt ✨</h2>
-      <p>Kiến thức cũng như ghép hình: góp từng mảnh rồi sẽ trọn vẹn. Cố lên nhé!</p>
-      <div class="pz-status"><span id="pzCount">Đang ghép ảnh…</span><span class="pz-track"><i id="pzBar"></i></span><button class="link" id="pzReplay">↻ Ghép lại</button></div>
+      <h2>Chúc Hiền My thi tốt ^^</h2>
+      <p class="cheer" aria-hidden="true"><span>💗</span><span>🍀</span><span>✨</span><span>🌸</span><span>🎀</span></p>
+      <p class="kao" aria-hidden="true">(๑˃ᴗ˂)ﻭ</p>
     </div>
     <div class="pz-scene"><div class="pz-board" id="pzBoard" role="img" aria-label="Ảnh ghép từ nhiều mảnh"></div></div>
   </section>
@@ -438,11 +449,12 @@ document.addEventListener('keydown',e=>{
 /* ---------- ẢNH GHÉP 3D ---------- */
 const BG = "data:image/jpeg;base64,/*__BG__*/";
 document.documentElement.style.setProperty('--bgimg',`url(${BG})`);
-function showHero(on){document.getElementById('hero').hidden=!on}
+function showHero(on){document.getElementById('hero').hidden=!on;on?PZ.start():PZ.stop()}
 const PZ = (()=>{
   const COLS=5, ROWS=7, board=document.getElementById('pzBoard');
   const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let pieces=[], run=0;
+  const HOLD=4000; // số ms giữ ảnh hoàn chỉnh trước khi ghép lại
+  let pieces=[], run=0, timer=0, running=false;
   // một cạnh mảnh ghép từ (x0,y0) tới (x1,y1); dir = lồi (+1), lõm (-1), phẳng (0)
   function edge(c,x0,y0,x1,y1,dir,size){
     if(!dir){c.lineTo(x1,y1);return}
@@ -484,33 +496,53 @@ const PZ = (()=>{
     const full=new Image();full.src=img.src;full.alt='';full.className='pz-full';board.appendChild(full);
     const shine=document.createElement('div');shine.className='pz-shine';board.appendChild(shine);
   }
-  function progress(n){
-    const total=pieces.length;
-    document.getElementById('pzBar').style.width=n*100/total+'%';
-    document.getElementById('pzCount').textContent=n<total?`Đang ghép… ${n}/${total} mảnh`:'Đã ghép xong 💗';
+  const HOME='translate3d(0px,0px,0px) rotateX(0deg) rotateY(0deg) rotateZ(0deg)';
+  const rnd=(a)=>(Math.random()*2-1)*a;
+  function scatterPose(){
+    const bw=board.clientWidth||320;
+    return `translate3d(${rnd(bw*.34)}px,${rnd(bw*.26)}px,${40+Math.random()*190}px) rotateX(${rnd(48)}deg) rotateY(${rnd(58)}deg) rotateZ(${rnd(42)}deg)`;
   }
-  function play(){
-    if(!pieces.length)return;
-    const me=++run;
-    board.classList.remove('done');
-    pieces.forEach(p=>p.el.getAnimations&&p.el.getAnimations().forEach(a=>a.cancel()));
-    if(calm||!board.animate){board.classList.add('done');progress(pieces.length);return}
-    const bw=board.clientWidth||320, order=pieces.slice().sort((a,b)=>b.dist-a.dist);
-    let placed=0;progress(0);
-    const rnd=(a)=>(Math.random()*2-1)*a;
-    order.forEach((p,i)=>{
-      const from=`translate3d(${rnd(bw*.34)}px,${rnd(bw*.26)}px,${40+Math.random()*190}px) rotateX(${rnd(48)}deg) rotateY(${rnd(58)}deg) rotateZ(${rnd(42)}deg)`;
+  const clear=()=>pieces.forEach(p=>p.el.getAnimations().forEach(a=>a.cancel()));
+  // mảnh bay từ vị trí rải rác vào chỗ, từ rìa vào giữa
+  function assemble(me,lead){
+    if(me!==run)return;
+    let placed=0;
+    clear();
+    pieces.slice().sort((a,b)=>b.dist-a.dist).forEach((p,i)=>{
       const an=p.el.animate([
-        {transform:from,opacity:.92},
-        {transform:'translate3d(0,0,70px) rotateX(0deg) rotateY(0deg) rotateZ(0deg)',opacity:1,offset:.72},
-        {transform:'translate3d(0,0,0) rotateX(0deg) rotateY(0deg) rotateZ(0deg)',opacity:1}
-      ],{duration:1500,delay:900+i*135,easing:'cubic-bezier(.3,.7,.3,1)',fill:'both'});
+        {transform:p.from,opacity:.92},
+        {transform:'translate3d(0px,0px,70px) rotateX(0deg) rotateY(0deg) rotateZ(0deg)',opacity:1,offset:.72},
+        {transform:HOME,opacity:1}
+      ],{duration:1500,delay:lead+i*135,easing:'cubic-bezier(.3,.7,.3,1)',fill:'both'});
       an.onfinish=()=>{
-        if(me!==run)return;
-        progress(++placed);
-        if(placed===pieces.length)setTimeout(()=>{if(me===run)board.classList.add('done')},500);
+        if(me!==run||++placed<pieces.length)return;
+        timer=setTimeout(()=>{board.classList.add('done');timer=setTimeout(()=>explode(me),HOLD)},400);
       };
     });
+  }
+  // ảnh tan thành mảnh rồi tự ghép lại
+  function explode(me){
+    if(me!==run)return;
+    clear();
+    board.classList.remove('done');
+    pieces.forEach(p=>{
+      p.from=scatterPose();
+      p.el.animate([{transform:HOME,opacity:1},{transform:p.from,opacity:.92}],
+        {duration:1200,delay:600+Math.random()*350,easing:'cubic-bezier(.4,0,.3,1)',fill:'both'});
+    });
+    timer=setTimeout(()=>assemble(me,0),2300);
+  }
+  function stop(){
+    running=false;run++;clearTimeout(timer);
+    if(pieces.length&&board.animate)clear();
+    board.classList.remove('done');
+  }
+  function start(){
+    if(running||!pieces.length)return;
+    running=true;
+    if(calm||!board.animate){board.classList.add('done');return}
+    pieces.forEach(p=>p.from=scatterPose());
+    assemble(++run,900);
   }
   // nghiêng 3D nhẹ theo chuột / ngón tay
   if(!calm){
@@ -518,10 +550,10 @@ const PZ = (()=>{
       board.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg)`});
     board.addEventListener('pointerleave',()=>board.style.transform='');
   }
-  const img=new Image();img.onload=()=>{build(img);play()};img.src=BG;
-  document.getElementById('pzReplay').onclick=play;
-  board.onclick=play;
-  return{play};
+  const img=new Image();img.onload=()=>{build(img);if(!document.getElementById('hero').hidden)start()};img.src=BG;
+  // chạm vào ảnh đã ghép xong để ghép lại ngay
+  board.onclick=()=>{if(!calm&&board.classList.contains('done')){clearTimeout(timer);explode(run)}};
+  return{start,stop};
 })();
 home();
 </script>

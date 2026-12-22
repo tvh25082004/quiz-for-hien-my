@@ -17,11 +17,12 @@ Single shareable HTML quiz from the 5 chapter PDFs in `CCPS/` (238 pages). Quest
 - Local `vercel` CLI is 54.7.1 and prints an update notice; `git push` printed "No help topic for 'git-credential'" but the push succeeded (checked with `git ls-remote`).
 
 ## State
-- Live: https://quiz-for-hien-my.vercel.app, identical to local `index.html` (`cmp`), `version.json` v=06461d2e99. GitHub tvh25082004/quiz-for-hien-my `main`.
+- Live: https://quiz-for-hien-my.vercel.app, identical to local `index.html` (`cmp`), `version.json` v=9ec630af45. GitHub tvh25082004/quiz-for-hien-my `main`.
 - Part 1: 284 MCQ (ch1 56, ch2 53, ch3 61, ch4 46, ch5 68). Part 2: 100 T/F (21, 19, 20, 17, 23; 46 True / 54 False). Build reports no missing content pages.
-- Checked in browser: feedback hidden before choosing, keys A–D and T/F, results page, mock exam grading (30/60 -> 5/10) and same paper per "Đề số", 35-piece puzzle finishes and replays, reduced-motion shows the full photo, no horizontal overflow.
+- Checked in browser: feedback hidden before choosing, keys A–D and T/F, results page, mock exam grading (30/60 -> 5/10) and same paper per "Đề số", 35-piece puzzle loops (full at ~7 s, hold 4 s, scatter, reassemble; ~13 s per cycle), stops during quiz/exam, resumes on home, tap on the finished photo restarts it, reduced-motion shows the full still photo, no horizontal overflow.
 
 ## Decisions
+- Hero text is only "Chúc Hiền My thi tốt ^^" plus icons; progress bar and "Ghép lại" button were removed on the user's request. Loop pause length is `HOLD` in `const PZ`.
 - 3D puzzle = one canvas per jigsaw piece animated with CSS 3D transforms (no library, works offline). Lives outside `#app` so home re-renders do not restart it.
 - Dark mode removed on purpose (user wants light, gentle colours).
 - History in localStorage uses new key `hhm_derivatives_history_v1`.

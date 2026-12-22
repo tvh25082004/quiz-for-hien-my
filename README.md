@@ -6,7 +6,7 @@ Quiz môn **Financial Derivatives** (Học viện Ngân hàng) – quiz của H�
 - **Part 2:** 100 câu hỏi ngắn True/False, có câu giải thích mẫu bằng tiếng Anh.
 - **Thi thử** Part 1 + Part 2: đồng hồ đếm ngược, nộp bài mới chấm điểm thang 10, 5 đề cố định + đề ngẫu nhiên.
 - Đề tiếng Anh, giải thích tiếng Việt; đáp án chỉ hiện sau khi chọn.
-- Trang chủ có ảnh ghép 3D. Một file HTML duy nhất (`index.html`), chạy offline.
+- Trang chủ có ảnh ghép 3D tự ghép lặp lại. Một file HTML duy nhất (`index.html`), chạy offline.
 
 ## Chỉnh sửa câu hỏi
 Dữ liệu ở `src/c1.json` … `src/c5.json` → chạy `python3 -I build/build.py` để tạo lại `index.html`.
