@@ -27,12 +27,16 @@ def pages(s):
 
 
 def main():
-    theory, short, essay, errs, seen = [], [], [], [], set()
+    theory, errs, seen = [], [], set()
     for ch, (total, exempt) in CHAPTERS.items():
         data = json.loads((SRC / f"c{ch}.json").read_text(encoding="utf-8"))
         covered = set()
-        for kind, n in (("mcq", 7), ("tf", 5), ("sa", 5)):
-            for i, r in enumerate(data[kind], 1):
+        kinds = [("mcq", 7)]
+        # backward-compatible: include tf/sa if present
+        if data.get("tf"): kinds.append(("tf", 5))
+        if data.get("sa"): kinds.append(("sa", 5))
+        for kind, n in kinds:
+            for i, r in enumerate(data.get(kind, []), 1):
                 tag = f"c{ch} {kind}#{i}"
                 if len(r) != n:
                     errs.append(f"{tag}: need {n} fields, got {len(r)}")
@@ -50,30 +54,20 @@ def main():
                     if len(set(opts)) != 4 or not all(x.strip() for x in opts):
                         errs.append(f"{tag}: duplicate/empty options")
                     theory.append(dict(t=ch, p=p, q=q, o=opts, e=r[6]))
-                elif kind == "sa":
-                    if not (isinstance(r[3], list) and len(r[3]) == 4 and all(x.strip() for x in r[3])):
-                        errs.append(f"{tag}: need 4 marking points")
-                    essay.append(dict(t=ch, p=p, q=q, m=r[2], k=r[3], e=r[4]))
-                else:
-                    if not isinstance(r[2], bool):
-                        errs.append(f"{tag}: answer must be true/false")
-                    short.append(dict(t=ch, p=p, q=q, v=r[2], a=r[3], e=r[4]))
         missing = sorted(set(range(1, total + 1)) - exempt - covered)
-        print(f"Chapter {ch}: mcq {len(data['mcq'])}, agree/disagree {len(data['tf'])}, short answer {len(data['sa'])}, "
-              f"pages {total - len(exempt)} need / missing {missing}")
+        print(f"Chapter {ch}: mcq {len(data.get('mcq',[]))}, pages {total - len(exempt)} need / missing {missing}")
         if missing:
             errs.append(f"c{ch}: pages not covered {missing}")
 
     longest = sum(1 for x in theory if len(x["o"][0]) > max(map(len, x["o"][1:])))
-    trues = sum(x["v"] for x in short)
-    print(f"Part 1: {len(theory)} | Part 2A: {len(short)} (Agree {trues} / Disagree {len(short) - trues}) | Part 2B: {len(essay)}")
+    print(f"Total MCQ: {len(theory)}")
     print(f"Correct MCQ option strictly longest: {longest}/{len(theory)}")
     if errs:
         print("ERRORS:", *errs, sep="\n  - ")
     if errs or "--check" in sys.argv:
         sys.exit(1 if errs else 0)
 
-    js = json.dumps({"theory": theory, "short": short, "essay": essay}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    js = json.dumps({"theory": theory}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     bg = base64.b64encode((SRC / "bg.jpg").read_bytes()).decode()
     html = (ROOT / "build" / "template.html").read_text(encoding="utf-8").replace("/*__DATA__*/", js).replace("/*__BG__*/", bg)
     build_id = hashlib.sha1(html.encode("utf-8")).hexdigest()[:10]

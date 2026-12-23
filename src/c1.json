@@ -197,116 +197,24 @@
       "Quan điểm coi nhẹ trách nhiệm công dân",
       "Thái độ thờ ơ với mục tiêu độc lập dân tộc và chủ nghĩa xã hội",
       "Môn học giúp giáo dục đạo đức cách mạng, củng cố niềm tin khoa học, bồi dưỡng lòng yêu nước và trách nhiệm công dân."
-    ]
-  ],
-  "tf": [
-    [
-      "2-3",
-      "Tư tưởng Hồ Chí Minh chỉ là tập hợp một số kinh nghiệm hoạt động thực tiễn, chưa thành hệ thống quan điểm.",
-      false,
-      "It is a comprehensive and profound system of views on the fundamental issues of the Vietnamese revolution.",
-      "Sai. Đại hội XI khẳng định tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc."
     ],
     [
-      "3",
-      "Chủ nghĩa Mác - Lênin là giá trị cơ bản nhất trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh.",
-      true,
-      "Marxism-Leninism is the most fundamental value in the formation and development of Ho Chi Minh's thought.",
-      "Đúng. Khái niệm nêu rõ chủ nghĩa Mác - Lênin là giá trị cơ bản nhất trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh."
+      "20-21",
+      "Theo Hồ Chí Minh, phong cách tư duy, làm việc, ứng xử được môn học Tư tưởng Hồ Chí Minh gợi ý rèn luyện theo phương châm nào?",
+      "Dĩ bất biến, ứng vạn biến",
+      "Cố định mọi cách làm, không điều chỉnh trước hoàn cảnh",
+      "Tùy cơ ứng biến, bỏ qua nguyên tắc",
+      "Chỉ làm theo kinh nghiệm cá nhân, không cần học tập",
+      "Giáo trình nêu người học có thể vận dụng xây dựng phong cách phù hợp với phương châm của Hồ Chí Minh: Dĩ bất biến, ứng vạn biến."
     ],
     [
-      "4",
-      "Cương lĩnh chính trị đầu tiên của Đảng đã thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh.",
-      true,
-      "The Party's first Political Platform reflected the very basic contents of Ho Chi Minh's thought.",
-      "Đúng. Giáo trình nêu Cương lĩnh chính trị đầu tiên thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "6",
-      "Đại hội VII của Đảng (1991) khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.",
-      true,
-      "The 7th National Party Congress affirmed Marxism-Leninism and Ho Chi Minh's thought as the ideological foundation and guideline for action.",
-      "Đúng. Đây là mốc lớn tại Đại hội VII (1991)."
-    ],
-    [
-      "9",
-      "UNESCO đã ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam.",
-      true,
-      "UNESCO recognized Ho Chi Minh as a Hero of National Liberation and a Great Man of Culture of Viet Nam.",
-      "Đúng. Nghị quyết 24C/18.6.5 (1987) của UNESCO ghi nhận danh hiệu này."
-    ],
-    [
-      "9-10",
-      "Đối tượng nghiên cứu môn Tư tưởng Hồ Chí Minh chỉ giới hạn ở các tác phẩm văn bản do Hồ Chí Minh viết.",
-      false,
-      "It includes Ho Chi Minh's whole system of views in his legacy and the process of realizing those views in practice.",
-      "Sai. Đối tượng nghiên cứu gồm cả hệ thống quan điểm trong di sản và quá trình hiện thực hóa trong thực tiễn."
-    ],
-    [
-      "11-12",
-      "Trong nghiên cứu tư tưởng Hồ Chí Minh, có thể tuyệt đối hóa lý luận và xem nhẹ thực tiễn.",
-      false,
-      "Theory and practice must be unified; neither side should be absolutized.",
-      "Sai. Giáo trình yêu cầu thống nhất lý luận và thực tiễn, không tuyệt đối hóa mặt nào."
-    ],
-    [
-      "13-14",
-      "Quan điểm toàn diện và hệ thống đòi hỏi phải thấy hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
-      true,
-      "A comprehensive and systemic view requires seeing the core: national independence associated with socialism.",
-      "Đúng. Các quan điểm của Người gắn kết quanh hạt nhân cốt lõi độc lập dân tộc gắn liền với CNXH."
-    ],
-    [
-      "15",
-      "Khi nghiên cứu tư tưởng Hồ Chí Minh, chỉ cần phương pháp lịch sử mà không cần phương pháp logic.",
-      false,
-      "The logical and historical methods must be closely combined.",
-      "Sai. Giáo trình nhấn mạnh phải kết hợp chặt chẽ phương pháp logic và phương pháp lịch sử."
-    ],
-    [
-      "18-21",
-      "Học tập môn Tư tưởng Hồ Chí Minh có ý nghĩa góp phần nâng cao năng lực tư duy lý luận, bồi dưỡng đạo đức cách mạng và rèn luyện phương pháp công tác.",
-      true,
-      "Studying Ho Chi Minh's thought helps improve theoretical thinking, revolutionary ethics, and working methods.",
-      "Đúng. Đây là các ý nghĩa chính của môn học được nêu ở chương 1."
-    ]
-  ],
-  "sa": [
-    [
-      "2-3",
-      "Trình bày ngắn gọn nội hàm khái niệm tư tưởng Hồ Chí Minh theo Đại hội XI của Đảng (2011).",
-      "Theo Đại hội XI (2011), tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam; là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi.",
-      [
-        "Nêu đúng: hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam",
-        "Nêu cơ sở: vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin; kế thừa truyền thống dân tộc; tiếp thu tinh hoa văn hóa nhân loại",
-        "Nêu ý nghĩa: tài sản tinh thần to lớn, quý giá của Đảng và dân tộc, soi đường cho cách mạng",
-        "Trình bày rõ ràng, đủ các ý chính của khái niệm"
-      ],
-      "Khái niệm Đại hội XI gồm 3 ý: nội dung/bản chất (hệ thống quan điểm toàn diện, sâu sắc), cơ sở hình thành (Mác - Lênin + truyền thống dân tộc + tinh hoa nhân loại), và ý nghĩa/giá trị."
-    ],
-    [
-      "10-15",
-      "Nêu đối tượng nghiên cứu và một số nguyên tắc phương pháp luận cơ bản khi nghiên cứu môn Tư tưởng Hồ Chí Minh.",
-      "Đối tượng nghiên cứu là toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người và quá trình hệ thống quan điểm đó vận động, hiện thực hóa trong thực tiễn cách mạng Việt Nam. Các nguyên tắc phương pháp luận cơ bản gồm: thống nhất tính đảng và tính khoa học; thống nhất lý luận và thực tiễn; quan điểm lịch sử - cụ thể; quan điểm toàn diện và hệ thống; quan điểm kế thừa và phát triển.",
-      [
-        "Nêu đối tượng: hệ thống quan điểm trong di sản của Hồ Chí Minh",
-        "Nêu đối tượng: quá trình vận động/hiện thực hóa trong thực tiễn",
-        "Nêu được ít nhất 3 nguyên tắc phương pháp luận đúng",
-        "Giải thích ngắn gọn được yêu cầu của các nguyên tắc"
-      ],
-      "Môn học nghiên cứu cả hệ thống quan điểm và sự vận động của nó trong thực tiễn; phương pháp luận dựa trên Mác - Lênin và phải bảo đảm các nguyên tắc nêu trên."
-    ],
-    [
-      "18-21",
-      "Vì sao việc học tập môn Tư tưởng Hồ Chí Minh có ý nghĩa quan trọng đối với sinh viên?",
-      "Học tập môn Tư tưởng Hồ Chí Minh giúp sinh viên nâng cao năng lực tư duy lý luận, hiểu hệ thống quan điểm của Hồ Chí Minh về cách mạng Việt Nam; góp phần giáo dục đạo đức cách mạng, củng cố niềm tin khoa học, bồi dưỡng lòng yêu nước; đồng thời giúp xây dựng, rèn luyện phương pháp và phong cách tư duy, làm việc, ứng xử phù hợp với điều kiện thực tiễn.",
-      [
-        "Nêu ý nghĩa nâng cao năng lực tư duy lý luận/tri thức khoa học",
-        "Nêu ý nghĩa giáo dục đạo đức cách mạng, niềm tin, yêu nước",
-        "Nêu ý nghĩa rèn luyện phương pháp/phong cách công tác, học tập",
-        "Liên hệ được với trách nhiệm rèn luyện của sinh viên"
-      ],
-      "Chương 1 nêu 3 ý nghĩa: nâng cao năng lực tư duy lý luận; giáo dục đạo đức cách mạng, củng cố niềm tin, bồi dưỡng lòng yêu nước; xây dựng, rèn luyện phương pháp và phong cách công tác."
+      "21",
+      "Một trong những ý nghĩa thực tiễn của việc học tập môn Tư tưởng Hồ Chí Minh đối với sinh viên là gì?",
+      "Góp phần củng cố lập trường, quan điểm cách mạng và biết vận dụng vào giải quyết vấn đề trong cuộc sống",
+      "Chỉ giúp sinh viên thuộc lòng các khẩu hiệu",
+      "Chỉ dùng để đối phó với bài kiểm tra",
+      "Chỉ có ý nghĩa với người làm công tác lịch sử",
+      "Môn học giúp củng cố lập trường, quan điểm cách mạng, kiên định mục tiêu độc lập dân tộc và CNXH, vận dụng tư tưởng Hồ Chí Minh vào thực tiễn."
     ]
   ]
 }

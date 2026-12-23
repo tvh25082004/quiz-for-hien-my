@@ -2,39 +2,35 @@
 Updated: 2026-12-23
 
 ## Goal
-Single shareable HTML quiz for the course "Tư tưởng Hồ Chí Minh" (đại học hệ không chuyên lý luận chính trị), based on `GIÁO TRÌNH TTHCM - KHÔNG CHUYÊN.pdf` (273 pages, 6 chapters). Questions/explanations in Vietnamese. Answer shown only after choosing. Part 1 = multiple choice, Part 2A = Agree/Disagree, Part 2B = short answer worth 1 point (4 marking points x 0.25, self-marked). Old Financial Derivatives (Hà Hiền My) questions replaced.
+Single shareable HTML quiz for "Tư tưởng Hồ Chí Minh" (đại học hệ không chuyên lý luận chính trị), based on `GIÁO TRÌNH TTHCM - KHÔNG CHUYÊN.pdf` (273 pages, 6 chapters). UI is chapter-based practice + a mixed total exam. All questions are multiple-choice (A–D). Old Financial Derivatives questions removed.
 
 ## Next actions
-1. Proofread questions against the PDF; edit `src/cN.json`, run `python3 -I build/build.py`, commit, push, `vercel --prod --yes` (Vercel not linked to Git).
-2. Consider adding more questions per chapter or refining any wording after user review.
-3. If user wants a different domain/name, update Vercel project.
+1. Spot-check question wording/answers against the textbook (especially key definitions, dates, quotes). Edit `src/cN.json`, run `python3 -I build/build.py`, commit, push, `vercel --prod --yes`.
+2. Add more questions where a chapter needs deeper coverage (build checks page coverage but not semantic completeness).
 
 ## Bugs and risks
-- Questions were generated from extracted PDF text (PyMuPDF) by AI; user requested "tự tạo câu hỏi" and "thật chính xác" — content should be spot-checked against the textbook, especially chapter 2 end pages and chapter 4 page 46 coverage.
-- MCQ "correct option strictly longest" is high (115/131) because correct options are intentionally explicit; shuffling happens at runtime so this is not visible as a fixed-position bias, but options could be balanced further.
-- PDF has OCR/noise artifacts in extracted text; generation used cleaned understanding of chapter content.
-- Not browser-tested in this session (only build/check). Prior template behavior was tested earlier (per previous handover) but text/labels changed.
-- `HaHienMy_Quiz_Financial_Derivatives.html` is legacy local artifact (kept in working tree? removed in this session if deleted) — index.html is the deployed file.
+- Questions were generated from PDF text extracted with PyMuPDF (model cannot read PDF directly). User requested accuracy; page-coverage check passes, but content should be proofread.
+- Correct MCQ option is often the longest (116/133). Options are shuffled at runtime, but wording balance can be improved.
+- Not browser-tested in this session; build/check passed.
 
 ## State
-- Build check passes: 6 chapters, 131 MCQ + 55 Agree/Disagree (40/15) + 20 short answer; no missing pages.
-- Output: `index.html` and `TuTuongHoChiMinh_Quiz.html` (304 KB), `version.json` updated by build.
-- Data: `src/c1.json`..`src/c6.json`. Old c1-c5 Financial Derivatives content removed.
-- Git/Vercel state after this session: see commit/deploy commands run.
+- Build check passes: 6 chapters, 133 MCQ total, no missing pages.
+- Chapter counts: c1=24, c2=24, c3=20, c4=21, c5=18, c6=26.
+- Output: `index.html` and `TuTuongHoChiMinh_Quiz.html` (260 KB), `version.json` updated by build.
+- Data: `src/c1.json`..`src/c6.json` (mcq only).
+- Live: https://quiz-for-hien-my.vercel.app (after deploy).
 
 ## Decisions
-- Kept 3-part structure (MCQ + Agree/Disagree + short answer) because it matches existing working template and supports practice + mock exam.
-- Page numbers shown as chapter-local pages (1..N per chapter) to match build coverage checks.
-- Storage key changed to `tthcm_quiz_history_v1` to avoid mixing with old quiz history.
-- Template labels switched to Vietnamese/TTHCM (Trang instead of Slide, Tư tưởng Hồ Chí Minh branding).
+- Switched from Part 1/2A/2B structure to chapter-based practice + total exam, per user request.
+- Total exam samples questions stratified across chapters with fixed seed options.
+- Storage key `tthcm_quiz_history_v1`.
 
 ## Architecture
-- `src/c1.json`..`c6.json`: `{"mcq":[[pages,q,correct,w1,w2,w3,explain_vi]],"tf":[[pages,statement,agree_bool,short_answer_en,explain_vi]],"sa":[[pages,question,model_answer,[4 marking points],explain_vi]]}`.
+- `src/cN.json`: `{"mcq":[[pages,q,correct,w1,w2,w3,explain_vi]]}`.
 - `build/build.py` validates format/duplicates/page coverage; `CHAPTERS` maps chapter -> (total_pages, exempt_pages).
-- `build/template.html` -> builds `TuTuongHoChiMinh_Quiz.html` + `index.html` + `version.json`.
+- `build/template.html` renders chapter practice + total exam.
 
 ## Commands
 - Build: `python3 -I build/build.py` ; validate only: `python3 -I build/build.py --check`
 - Local test: `python3 -I -m http.server 8765 --bind 127.0.0.1`
 - Deploy: `git add -A && git commit && git push` then `vercel --prod --yes`
-- PDF extract: PyMuPDF (`fitz`) available in system python.
