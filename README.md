@@ -4,7 +4,7 @@ Quiz ôn tập môn **Tư tưởng Hồ Chí Minh** (hệ đại học không ch
 
 - **Luyện tập theo chương:** chọn 1 hoặc nhiều chương để làm trắc nghiệm A–D.
 - **Đề thi tổng:** trộn câu trắc nghiệm từ cả 6 chương (cân đối theo chương), có đồng hồ đếm ngược, nộp bài mới chấm điểm thang 10.
-- **133 câu trắc nghiệm** phủ nội dung 6 chương giáo trình.
+- **300 câu trắc nghiệm** (50 câu/chương) phủ nội dung 6 chương giáo trình.
 - Câu hỏi và giải thích tiếng Việt; đáp án chỉ hiện sau khi chọn.
 - Một file HTML duy nhất (`index.html`), chạy offline.
 

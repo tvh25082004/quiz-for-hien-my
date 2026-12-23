@@ -10,13 +10,13 @@ Single shareable HTML quiz for "Tư tưởng Hồ Chí Minh" (đại học hệ 
 
 ## Bugs and risks
 - Questions were generated from PDF text extracted with PyMuPDF (model cannot read PDF directly). User requested accuracy; page-coverage check passes, but content should be proofread.
-- Correct MCQ option is often the longest (116/133). Options are shuffled at runtime, but wording balance can be improved.
+- Correct MCQ option is often the longest (275/300). Options are shuffled at runtime, but wording balance can be improved.
 - Not browser-tested in this session; build/check passed.
 
 ## State
-- Build check passes: 6 chapters, 133 MCQ total, no missing pages.
-- Chapter counts: c1=24, c2=24, c3=20, c4=21, c5=18, c6=26.
-- Output: `index.html` and `TuTuongHoChiMinh_Quiz.html` (260 KB), `version.json` updated by build.
+- Build check passes: 6 chapters, 300 MCQ total (50/chapter), no missing pages.
+- Chapter counts: c1=50, c2=50, c3=50, c4=50, c5=50, c6=50.
+- Output: `index.html` and `TuTuongHoChiMinh_Quiz.html` (334 KB), `version.json` updated by build.
 - Data: `src/c1.json`..`src/c6.json` (mcq only).
 - Live: https://quiz-for-hien-my.vercel.app (after deploy).
 
