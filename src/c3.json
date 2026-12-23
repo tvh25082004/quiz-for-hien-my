@@ -1,99 +1,280 @@
-{"mcq":[
-["2","A buyer of a futures contract:","agrees to buy the asset on a future date at a set price","has the right, but no obligation, to buy the asset later","agrees to sell the asset on a future date at a set price","buys the asset today and receives delivery the same day","Long futures = cam kết mua tài sản cơ sở vào ngày xác định với giá xác định (nghĩa vụ, không phải quyền)."],
-["3","Who standardizes the terms of a futures contract?","The exchange","The buyer","The broker","The central bank","Điều khoản futures do sàn giao dịch tiêu chuẩn hoá."],
-["3","Which is NOT a characteristic of futures contracts?","They are usually held until delivery takes place","They are traded on an organized exchange","They are marked to market and settled daily","They have terms standardized by the exchange","Futures thường được đóng TRƯỚC ngày đáo hạn, ít khi giữ đến khi giao hàng."],
-["4","Which pairing of futures exchange and location is correct?","TIFFE – Tokyo","LIFFE – São Paulo","Eurex – Tokyo","BM&F – London","TIFFE (Tokyo), LIFFE (London), Eurex (châu Âu), BM&F (São Paulo, Brazil)."],
-["5","Which item is part of the specification of a futures contract?","Price limits and position limits","The names of buyer and seller","The premium paid by the buyer","The credit rating of the short","Đặc tả gồm: tài sản, quy mô hợp đồng, thoả thuận giao hàng, tháng giao hàng, cách yết giá, giới hạn giá và vị thế."],
-["6","For commodity futures, why must the exchange stipulate the acceptable grade(s)?","Because the quality of a commodity can vary widely","Because all commodities are settled only in cash","Because the buyer selects the grade at delivery","Because grades determine the initial margin level","Chất lượng hàng hoá đa dạng nên sàn phải quy định phẩm cấp chấp nhận được. Tài sản tài chính thì đã xác định rõ ràng."],
-["6","In CME corn futures the standard grade is No. 2 Yellow. If No. 3 Yellow is delivered, the price is:","1.5 cents per bushel less","1.5 cents per bushel more","equal to the No. 2 price","set by the long position","No. 1 Yellow cao hơn 1.5 cent/bushel; No. 3 Yellow thấp hơn 1.5 cent/bushel so với No. 2."],
-["6","The underlying of the CBOT Treasury BOND futures contract is any US Treasury bond with a maturity between:","15 and 25 years","6.5 and 10 years","1 and 5 years","10 and 15 years","Treasury bond futures: 15–25 năm. Treasury note futures: 6.5–10 năm."],
-["6","The ICE orange juice futures contract specifies frozen concentrates that are US Grade A with a Brix value of:","not less than 62.5 degrees","not more than 62.5 degrees","exactly 65.0 degrees","not less than 100 degrees","Slide 6: US Grade A với độ Brix không dưới 62.5."],
-["7","What is the likely consequence of a contract size that is too LARGE?","Small hedgers and speculators cannot use the contract","Trading becomes expensive because of cost per contract","The exchange must abolish daily settlement of gains","Delivery can no longer be made in licensed warehouses","Quá lớn → người muốn phòng ngừa/đầu cơ quy mô nhỏ không dùng được. Quá nhỏ → chi phí giao dịch tốn kém vì mỗi hợp đồng đều mất phí. (Slide chỉ đặt câu hỏi, đây là câu trả lời chuẩn.)"],
-["7","Why were ‘mini’ contracts introduced?","To attract smaller investors","To remove delivery risk","To avoid margin payments","To replace swap contracts","Hợp đồng mini có quy mô nhỏ để thu hút nhà đầu tư nhỏ."],
-["7","The CME Mini Nasdaq 100 contract is on how many times the index, compared with the regular contract?","20 times against 100 times","100 times against 20 times","50 times against 250 times","10 times against 100 times","Mini Nasdaq 100: 20 × chỉ số; hợp đồng thường: 100 × chỉ số."],
-["8","The specification of the delivery place is particularly important for:","commodities with significant transportation costs","stock indices settled in cash at expiration","Treasury bonds with a long time to maturity","currencies delivered through correspondent banks","Địa điểm giao hàng quan trọng nhất với hàng hoá có chi phí vận chuyển đáng kể."],
-["8","When alternative delivery locations exist, the price received by the short tends to be higher for locations that are:","relatively far from the main sources of the commodity","relatively close to the main sources of the commodity","chosen by the long position before the contract is signed","located inside the exchange’s own headquarters building","Địa điểm xa nguồn hàng → giá cao hơn (bù chi phí vận chuyển)."],
-["9","A futures contract is referred to by its:","delivery month","initial margin","trading volume","clearing member","Hợp đồng futures được gọi tên theo tháng giao hàng, ví dụ ‘December gold’."],
-["9","The delivery months of CME corn futures are:","March, May, July, September, December","January, April, July, October, December","February, April, June, August, October","March, June, September and December only","Slide 9: ngô có tháng giao hàng 3, 5, 7, 9, 12."],
-["10","According to the CME table, what is the contract size of the GBP futures contract?","62,500","100,000","125,000","50,000","GBP 62,500; AUD và CAD 100,000; EUR và CHF 125,000."],
-["10","Which two currency futures have a contract size of 125,000 units?","EUR and CHF","AUD and CAD","GBP and EUR","CHF and CAD","EUR và CHF: 125,000 đơn vị."],
-["11","How are US Treasury bond futures prices quoted?","In dollars and thirty-seconds of a dollar","In dollars and cents per unit of face value","In basis points above the federal funds rate","In euros and hundredths of a euro","T-bond, T-note futures yết theo đô la và 1/32 đô la; dầu thô yết theo đô la và cent."],
-["12","What is the purpose of daily price limits?","To prevent large price moves caused by speculative excesses","To prevent speculators from holding too many contracts","To guarantee that every hedger earns the same profit","To make sure that futures prices always equal spot prices","Giới hạn giá (limit up/down) ngăn biến động lớn do đầu cơ quá mức. Giới hạn số hợp đồng là position limits."],
-["12","The maximum number of contracts that a speculator may hold is called a:","position limit","price limit","margin limit","limit up","Position limit: số hợp đồng tối đa nhà đầu cơ được giữ, ngăn ảnh hưởng quá mức lên thị trường."],
-["13,14","What is the main task of the clearing house?","Tracking the day’s transactions to compute each member’s net position","Setting the grade, size and delivery months of each futures contract","Advising investors on whether to take a long or a short position","Lending money to traders who cannot pay the variation margin","Nhiệm vụ chính: theo dõi mọi giao dịch trong ngày để tính vị thế ròng của từng thành viên."],
-["14,15","A broker that is NOT a member of the clearing house must:","channel its business through a clearing member","post funds directly with the clearing house","trade only in the over-the-counter market","act as a floor broker for both the buyer and seller","Môi giới không phải thành viên phải chuyển giao dịch qua một thành viên bù trừ."],
-["15","In the diagram, who stands between the buyer’s clearing member and the seller’s clearing member?","The clearinghouse","The buyer’s broker","The seller’s floor broker","The commodity warehouse","Trung tâm bù trừ đứng giữa thành viên bù trừ của bên mua và bên bán."],
-["16","The clearing margin is the margin account of:","a clearing member with the clearing house","a customer with a clearing house member","a customer with the futures exchange itself","the clearing house with the central bank","Clearing margin: thành viên với trung tâm bù trừ. Customer margin: khách hàng với thành viên."],
-["17","The sum required to initiate a futures position is the:","initial margin","maintenance margin","variation margin","clearing margin","Initial margin: khoản ký quỹ ban đầu để mở vị thế."],
-["17","What is variation margin?","Extra funds deposited when the balance falls below the maintenance margin","The minimum balance that must always be kept in the margin account","The amount needed to open a new position in a futures contract","Profits withdrawn when the balance is above the initial margin","Variation margin: tiền nộp bổ sung khi số dư xuống dưới mức duy trì."],
-["17","The purpose of the maintenance margin is to ensure that:","the margin account balance never becomes negative","the investor can never lose the initial margin","the futures price stays within its daily limits","the short position delivers the correct grade","Maintenance margin: mức tối thiểu để số dư tài khoản không bao giờ âm."],
-["18","Daily settlement means that at the end of each trading day:","the margin account is adjusted for the investor’s gain or loss","the underlying asset is delivered to the long position","all positions are closed out and reopened next morning","the exchange resets the initial margin to a new level","Mark to market: cuối mỗi ngày tài khoản ký quỹ được điều chỉnh theo lãi/lỗ."],
-["19","When can an investor withdraw money from the margin account?","When the balance exceeds the initial margin","When the balance exceeds the maintenance margin","When the futures price is above the spot price","Only after the contract has been delivered","Nhà đầu tư được rút phần vượt mức ký quỹ BAN ĐẦU (không phải mức duy trì)."],
-["19","A trader with a long position fails to meet a margin call. What may happen?","The clearing broker closes out the account and sells the contract","The clearing house lowers the maintenance margin for the trader","The short position is obliged to cover the missing amount","The exchange cancels all of that day’s transactions","Không đáp ứng margin call → môi giới bù trừ có thể đóng tài khoản và bán hợp đồng."],
-["20","A buys and B sells 2 gold futures (100 oz each) at $400; initial margin is $2,000 per contract. After day 1 at $397, the balances of A and B are:","A $3,400; B $4,600","A $4,600; B $3,400","A $3,700; B $4,300","A $3,994; B $4,006","Ký quỹ 4,000 mỗi bên. Giá giảm 3 × 200 oz = 600: A (long) −600 → 3,400; B (short) +600 → 4,600."],
-["20","In the same example, after day 2 at $403 the balances (no withdrawals) are:","A $4,600; B $3,400","A $3,400; B $4,600","A $5,200; B $2,800","A $4,000; B $4,000","Ngày 2 giá tăng 6 × 200 = 1,200: A 3,400 + 1,200 = 4,600; B 4,600 − 1,200 = 3,400."],
-["21,22","In Example 2, total maintenance margin is $3,000. On 13/06 the price falls from $395.40 to $393.30 and the balance falls from $3,080. What is the margin call?","$1,340","$340","$420","$1,000","Lỗ 2.1 × 200 = 420 → số dư 2,660 < 3,000. Phải nộp về mức ban ĐẦU 4,000: 4,000 − 2,660 = 1,340."],
-["21,22","In Example 2, the price falls from $392.70 (18/06, balance $3,880) to $387.00 (19/06). The margin call is:","$1,260","$1,140","$260","$2,740","Lỗ 5.7 × 200 = 1,140 → 2,740 < 3,000 → nộp 4,000 − 2,740 = 1,260."],
-["22","A bought 200 oz at $400.00 and the price is $392.30 on 26/06. The cumulative result is:","a loss of $1,540","a loss of $770","a gain of $1,540","a loss of $2,600","(392.30 − 400) × 200 = −1,540. Số 2,600 là tổng tiền nộp bổ sung (1,340 + 1,260), không phải khoản lỗ."],
-["23","Which are the two roles of the margin and mark-to-market mechanism?","Avoiding default/counterparty risk and providing financial leverage","Fixing the delivery grade and setting the delivery location","Guaranteeing profits to hedgers and limiting storage costs","Eliminating price changes and replacing the clearing house","Hai vai trò: tránh rủi ro vỡ nợ/đối tác và tạo đòn bẩy tài chính (chỉ cần ký quỹ một phần giá trị)."],
-["24","If there are alternatives about what, where and when to deliver, who chooses?","The party with the short position","The party with the long position","The clearing house’s members","The exchange’s floor broker","Bên bán (short) có quyền chọn hàng, địa điểm và thời điểm giao."],
-["24","Which futures contracts are settled in cash?","Those on stock indices and Eurodollars","Those on corn and orange juice","Those on crude oil and copper","Those on Treasury bonds and notes","Một số hợp đồng như chỉ số chứng khoán và Eurodollar thanh toán bằng tiền."],
-["25","What is the correct sequence of the delivery process?","Short issues notice of intention → clearing house picks a long → long accepts","Long issues notice of intention → clearing house picks a short → short accepts","Clearing house issues notice → short picks a long → exchange accepts delivery","Short picks a long position → long issues notice → clearing house accepts","Bên short gửi thông báo ý định giao hàng → trung tâm bù trừ chọn một bên long → bên long nhận hàng."],
-["25","Which information is NOT in the notice of intention to deliver?","Which long position will take delivery","How many contracts will be delivered","Where delivery will be made","What grade will be delivered","Thông báo nêu số hợp đồng, địa điểm, phẩm cấp. Bên long nhận hàng do trung tâm bù trừ chọn."],
-["26","Net interest, a component of the cost of carry, equals:","interest paid to finance the asset minus income earned on it","interest paid to finance the asset plus income earned on it","storage cost minus the convenience yield of the asset","the futures price minus the spot price at maturity","Net interest = lãi trả để tài trợ tài sản − thu nhập từ tài sản."],
-["26","Convenience yield refers to:","benefits from holding the physical asset, e.g. keeping production running","the interest saved by posting margin rather than the full contract value","the discount for buyers who accept delivery at a distant warehouse","dividends paid to the holders of stock index futures contracts","Lợi ích của việc nắm giữ hàng thật: duy trì sản xuất, có thể hưởng lợi khi khan hiếm tạm thời."],
-["27","In a contango market:","the futures price is above the spot price","the futures price is below the spot price","the futures price equals the spot price","the spot price can no longer be observed","Contango: futures > spot. Normal backwardation: futures < spot."],
-["26,27","A very high convenience yield for a commodity would tend to push the market towards:","backwardation, with futures below spot","contango, with futures above spot","zero basis at all dates before maturity","higher storage costs and higher futures","Convenience yield làm giảm giá futures so với spot → backwardation."],
-["28","For a foreign currency, the futures price is:","F0 = S0 × e^((r − rf)T)","F0 = S0 × e^((rf − r)T)","F0 = (S0 − rf) × e^(rT)","F0 = S0 × e^((r + rf)T)","Giống tài sản có lợi suất q = rf: F0 = S0·e^((r−rf)T)."],
-["28","A stock index is at 1,000, r = 6% and dividend yield q = 2% (continuous). The 6-month futures price is about:","1,020.2","1,040.8","1,030.5","980.2","F0 = 1000 × e^((0.06 − 0.02)×0.5) = 1000 × e^0.02 = 1,020.2."],
-["30","The objective of hedging with futures is to:","take a position that neutralizes the risk as far as possible","take a position that maximizes the profit as far as possible","take delivery of the asset at the lowest possible price","avoid paying any margin to the clearing house or broker","Mục tiêu phòng ngừa: trung hoà rủi ro nhiều nhất có thể, không phải tối đa hoá lợi nhuận."],
-["31","A short hedge is appropriate when the hedger:","owns an asset and expects to sell it in the future","will have to purchase an asset in the future","expects prices to rise and wants to speculate","has already sold an asset and received the cash","Short hedge: đang (hoặc sẽ) sở hữu tài sản và sẽ bán → phòng ngừa giá giảm."],
-["32","An oil producer will sell 1 million barrels at the 15 August market price. Contract size is 1,000 barrels. It should:","sell 1,000 futures contracts","buy 1,000 futures contracts","sell 100 futures contracts","buy 1,000,000 futures contracts","1,000,000/1,000 = 1,000 hợp đồng; sẽ bán dầu nên bán futures (short hedge)."],
-["32,33","The producer sells August futures at $18.75. On 15 August spot (and futures) are $17.50. The effective price with hedging is:","$18.75 per barrel","$17.50 per barrel","$19.00 per barrel","$16.25 per barrel","Bán dầu 17.50 + lãi futures (18.75 − 17.50) = 1.25 → 18.75 USD/thùng."],
-["33","If instead spot is $19.50 on 15 August, compared with NOT hedging the producer is:","worse off by $0.75 per barrel","better off by $0.75 per barrel","worse off by $0.50 per barrel","equally well off per barrel","Futures lỗ 19.50 − 18.75 = 0.75 → giá hiệu dụng 18.75 so với 19.50 nếu không phòng ngừa. Hedge khoá giá nhưng bỏ lỡ lợi ích."],
-["34","A long hedge protects against:","an increase in the price of an asset to be bought","a decrease in the price of an asset to be sold","a decrease in the price of an asset to be bought","an increase in the price of an asset to be sold","Long hedge: sẽ mua tài sản, muốn khoá giá → phòng ngừa giá tăng."],
-["35","A copper fabricator needs 100,000 pounds in May; one contract is 25,000 pounds. It should:","buy 4 futures contracts","sell 4 futures contracts","buy 25 futures contracts","sell 40 futures contracts","100,000/25,000 = 4 hợp đồng, vị thế mua (long hedge)."],
-["35,36","The fabricator buys May futures at 120 cents. Spot copper on 15 May is 125 cents. The effective cost of 100,000 pounds is:","$120,000","$125,000","$140,000","$130,000","Trả 125, lãi futures 5 → 120 cent/pound × 100,000 = 120,000 USD."],
-["36","If spot copper is 105 cents on 15 May, the result of the futures hedge is:","a futures loss of $15,000 and an effective cost of 120 cents","a futures gain of $15,000 and an effective cost of 90 cents","a futures loss of $35,000 and an effective cost of 140 cents","no futures result and an effective cost of 105 cents","Futures lỗ (120 − 105) = 15 cent × 100,000 = 15,000 USD; chi phí hiệu dụng 105 + 15 = 120 cent."],
-["37","When choosing the delivery month for a hedge, select a month that is:","as close as possible to, but later than, the end of the hedge","as close as possible to, but earlier than, the end of the hedge","as far as possible from the end of the hedge’s life","always the nearest month at the time the hedge starts","Chọn tháng giao hàng gần nhất nhưng SAU thời điểm kết thúc phòng ngừa."],
-["37","Cross hedging means:","using futures on a different, highly correlated asset","holding long and short futures on the same asset","hedging the same asset on two different exchanges","using swaps and options at the same time as futures","Khi không có futures trên chính tài sản đó, chọn hợp đồng có giá tương quan cao nhất với tài sản."],
-["38","The number of index futures needed to hedge a portfolio is N = β × P / QF. QF is:","the value of one futures contract","the value of the whole portfolio","the current level of the index","the quantity of shares held","QF: giá trị một hợp đồng futures (= giá futures × hệ số nhân). P: giá trị danh mục."],
-["38,39","S&P 500 futures are at 1,000, multiplier $250. A $5 million portfolio has a beta of 1.5. To hedge it, the manager should:","short 30 contracts","short 20 contracts","buy 30 contracts","short 75 contracts","QF = 1,000 × 250 = 250,000. N = 1.5 × 5,000,000/250,000 = 30 hợp đồng, vị thế bán."],
-["38,39","If the portfolio’s beta were 0.9 instead of 1.5 ($5 million, QF = $250,000), the number of contracts to short would be:","18","20","22","30","N = 0.9 × 5,000,000/250,000 = 18."]
-],"tf":[
-["3","The terms of a futures contract are negotiated privately by the buyer and seller.",false,"They are standardized by the exchange on which the contract trades.","Sai. Điều khoản do sàn tiêu chuẩn hoá."],
-["6","Financial assets underlying futures contracts are generally well defined and unambiguous.",true,"Unlike commodities, they do not need detailed quality grades.","Đúng. Khác với hàng hoá, tài sản tài chính không cần phân phẩm cấp chi tiết."],
-["7","One Treasury bond futures contract at the CME Group delivers bonds with a face value of $100,000.",true,"The contract size specifies the amount to be delivered under one contract: $100,000 face value here.","Đúng. Quy mô hợp đồng trái phiếu kho bạc là mệnh giá 100,000 USD."],
-["8","The price received by the short tends to be lower at locations far from the commodity’s main sources.",false,"It tends to be higher, because of the transportation costs.","Sai. Giá có xu hướng cao hơn do chi phí vận chuyển."],
-["12","Position limits restrict how far the futures price can move in one day.",false,"That is a price limit; position limits cap the number of contracts a speculator may hold.","Sai. Đó là price limit; position limit giới hạn số hợp đồng nhà đầu cơ được giữ."],
-["14","Clearing house members must post funds with the clearing house.",true,"These funds (clearing margin) guarantee their obligations.","Đúng. Các thành viên phải nộp quỹ cho trung tâm bù trừ để bảo đảm nghĩa vụ."],
-["17","After a margin call, the investor only has to restore the balance to the maintenance margin.",false,"The balance must be brought back to the initial margin, as in Example 2 ($2,660 to $4,000).","Sai. Phải nộp về mức ký quỹ ban đầu (ví dụ 2,660 → 4,000)."],
-["19","An investor may withdraw the balance in excess of the initial margin.",true,"Funds above the initial margin can be withdrawn at the investor’s discretion.","Đúng. Phần vượt ký quỹ ban đầu được rút."],
-["18,19","When the futures price falls, money is added to the margin account of the long position.",false,"The long loses, so the amount is subtracted; the short gains.","Sai. Bên long lỗ nên bị trừ; bên short được cộng."],
-["20","Ignoring costs, the daily gain of the long equals the daily loss of the short.",true,"In Example 1 A loses $600 on day 1 and B gains $600: futures are a zero-sum game.","Đúng. Ví dụ 1: A lỗ 600 thì B lãi 600, tổng bằng 0."],
-["23","Margin trading provides financial leverage.",true,"The trader controls the full contract value by depositing only a fraction of it.","Đúng. Chỉ cần ký quỹ một phần để kiểm soát toàn bộ giá trị hợp đồng."],
-["24","The long position decides which grade is delivered and where.",false,"When there are alternatives, the short position chooses.","Sai. Bên short là bên lựa chọn."],
-["24","All futures contracts are settled by physical delivery.",false,"Some, such as stock index and Eurodollar futures, are settled in cash, and most are closed out early.","Sai. Một số hợp đồng (chỉ số, Eurodollar) thanh toán tiền mặt; phần lớn đóng trước hạn."],
-["27","In normal backwardation the futures price is below the spot price.",true,"Contango is the opposite situation, with futures above spot.","Đúng. Contango thì ngược lại: futures cao hơn spot."],
-["26","A higher storage cost tends to raise the futures price relative to the spot price.",true,"Storage cost is part of the cost of carry, which is added to the spot price.","Đúng. Chi phí lưu kho là một phần của cost of carry, cộng vào giá spot."],
-["31","A short hedge can be used even if the hedger does not own the asset yet.",true,"It also applies when the asset will be owned and then sold in the future.","Đúng. Vẫn dùng được khi tài sản sẽ được sở hữu trong tương lai."],
-["34","A company that will buy copper in May should take a short hedge.",false,"It should take a long hedge to lock in the purchase price against an increase.","Sai. Cần long hedge để khoá giá mua, phòng giá tăng."],
-["33,36","Hedging with futures always gives a better result than not hedging.",false,"Hedging reduces uncertainty; if prices move favourably, the unhedged outcome is better.","Sai. Phòng ngừa chỉ giảm bất định; nếu giá biến động thuận lợi thì không phòng ngừa lại tốt hơn."],
-["37","The delivery month chosen for a hedge should be earlier than the end of the hedge.",false,"It should be as close as possible to, but later than, the end of the hedge.","Sai. Phải gần nhất nhưng SAU thời điểm kết thúc phòng ngừa."],
-["38","For the same portfolio value, a higher beta requires more index futures to be shorted.",true,"N = βP/QF is proportional to beta.","Đúng. N = βP/QF tỷ lệ thuận với beta."],
-["31","A coffee company holding inventory to be sold in three months should take a long position in coffee futures.",false,"It owns the asset and will sell it, so it needs a short hedge against a falling price.","Sai. Đang có hàng và sẽ bán → short futures."],
-["34","A manufacturer that must buy copper in four months can lock in the purchase price with a long futures hedge.",true,"A long hedge is used when an asset will have to be bought in the future.","Đúng. Sẽ phải mua → long hedge để khoá giá mua."],
-["32,33","An oil producer who hedged by selling futures at USD 18.75 is better off than an unhedged producer if the spot price rises to USD 19.50.",false,"The hedger effectively receives USD 18.75 per barrel, while the unhedged producer sells at USD 19.50.","Sai. Đã hedge chỉ thu 18,75; không hedge thu 19,50."],
-["38,39","A USD 5 million share portfolio has a beta of 1.5, index futures are at 1,000 and the multiplier is USD 250. The manager should short 30 contracts to hedge.",true,"N = β × P / QF = 1.5 × 5,000,000 / 250,000 = 30.","Đúng. N = 1,5 × 5.000.000 / (1.000 × 250) = 30 hợp đồng (short)."],
-["37","If there is no futures contract on jet fuel, an airline cannot hedge its fuel price risk with futures.",false,"It can cross hedge with the contract whose futures price is most highly correlated with the jet fuel price.","Sai. Dùng cross hedging với hợp đồng có giá tương quan cao nhất."],
-["21,22","An investor buys two gold futures at USD 400 (100 oz each; initial margin USD 2,000 and maintenance margin USD 1,500 per contract). A fall in the price to USD 393 triggers a margin call.",true,"The loss is 7 × 200 = USD 1,400, leaving USD 2,600, below the maintenance level of USD 3,000.","Đúng. Lỗ 7 × 200 = 1.400, còn 2.600 < 3.000 nên bị gọi ký quỹ."]
-],"sa":[
-["32,33","On 15 May an oil producer agrees to sell 1 million barrels of crude oil at the market price on 15 August. The August futures price is USD 18.75 and each contract is for 1,000 barrels. What risk does it face, and what can it do to hedge this risk? Compare the outcomes if the spot price on 15 August is USD 17.50 or USD 19.50.","Risk: price risk – the oil price may fall before 15 August, reducing revenue.\nHedge: SHORT 1,000 August futures contracts (short hedge).\nAt 17.50: sales 17.5 million + futures gain 1.25 million = 18.75 million.\nAt 19.50: sales 19.5 million − futures loss 0.75 million = 18.75 million. Revenue is locked at USD 18.75 per barrel either way.",["Rủi ro giá dầu GIẢM","Short 1.000 hợp đồng futures","Giá 17,50: 17,5 + 1,25 = 18,75 triệu","Giá 19,50: 19,5 − 0,75 = 18,75 triệu"],"Short hedge khoá doanh thu 18,75 triệu USD dù giá tăng hay giảm."],
-["35,36","On 15 January a copper fabricator knows it will need 100,000 pounds of copper on 15 May. The May futures price is 120 cents per pound and each contract is for 25,000 pounds. What risk does it face, and what can it do to hedge this risk? Compare the outcomes if the spot price in May is 125 or 105 cents.","Risk: price risk – copper may become more expensive, raising production costs.\nHedge: take a LONG position in 4 May futures contracts (long hedge).\nAt 125 cents: pay USD 125,000, gain 5,000 on futures: net USD 120,000.\nAt 105 cents: pay USD 105,000, lose 15,000 on futures: net USD 120,000. The cost is locked at 120 cents per pound.",["Rủi ro giá đồng TĂNG","Long 4 hợp đồng futures","Giá 125: chi phí ròng 120.000 USD","Giá 105: chi phí ròng 120.000 USD"],"Long hedge khoá chi phí mua ở 120 cent/pound."],
-["38,39","A fund manager holds a USD 5 million share portfolio with a beta of 1.5. S&P 500 futures are at 1,000 and each contract is USD 250 times the index. What risk does it face, and what can it do to hedge this risk?","Risk: market (share price) risk – if the stock market falls, the value of the portfolio falls, by about 1.5 times the market move.\nHedge: SHORT index futures: N = β × P / QF = 1.5 × 5,000,000 / (1,000 × 250) = 30 contracts.\nResult: a loss on the shares is offset by a gain on the futures (and a gain on the shares by a loss on the futures).",["Rủi ro thị trường: giá cổ phiếu GIẢM","Bán (short) futures chỉ số S&P 500","Công thức N = β·P/QF","Tính ra 30 hợp đồng"],"QF = 1.000 × 250 = 250.000 USD; N = 1,5 × 5.000.000 / 250.000 = 30."],
-["31,37","A coffee company in Dak Lak holds 100 tonnes of Robusta coffee that it plans to sell in three months. One Robusta futures contract is for 10 tonnes. What risk does it face, and what can it do to hedge this risk?","Risk: price risk – the coffee price may fall before the coffee is sold.\nHedge: SHORT 10 Robusta futures contracts (short hedge), choosing a delivery month as close as possible to, but later than, the date of sale.\nResult: a fall in the spot price is offset by a gain on the futures; when the coffee is sold, the company closes out the futures position.",["Rủi ro giá cà phê GIẢM","Short 10 hợp đồng futures","Chọn tháng giao hàng gần nhất nhưng SAU ngày bán","Đóng vị thế khi bán cà phê, lãi futures bù giá giảm"],"Đang nắm hàng → short hedge; số hợp đồng = 100 / 10 = 10."],
-["37,34","An airline will need a large quantity of jet fuel in six months, but no exchange trades a jet fuel futures contract. What risk does it face, and what can it do to hedge this risk?","Risk: price risk – jet fuel may become more expensive, raising operating costs.\nHedge: cross hedging – take a LONG position in the futures contract whose price is most highly correlated with jet fuel (for example heating oil or crude oil), with a delivery month just after the purchase date.\nResult: futures gains offset much of the higher fuel cost, but the hedge is not perfect because the two prices do not move exactly together.",["Rủi ro giá nhiên liệu TĂNG","Nêu khái niệm cross hedging","Long futures có giá tương quan cao nhất (dầu)","Lưu ý hedge không hoàn hảo"],"Không có futures đúng tài sản → cross hedge; sẽ mua nên long."],
-["10,34","A US importer must pay GBP 625,000 in four months. One sterling futures contract at the CME is for GBP 62,500. What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – sterling may appreciate against the dollar, so the importer needs more dollars.\nHedge: take a LONG position in 625,000 / 62,500 = 10 sterling futures contracts.\nResult: if sterling rises, the gain on the futures offsets the higher cost of buying pounds; the cost in dollars is effectively fixed.",["Rủi ro: GBP TĂNG giá so với USD","Vị thế LONG futures","Tính 10 hợp đồng","Lãi futures bù chi phí tăng, khoá được chi phí USD"],"Phải trả GBP trong tương lai → long GBP futures, 10 hợp đồng."],
-["17,19,21,22","An investor buys two December gold futures at USD 400 per ounce (100 ounces each). The initial margin is USD 2,000 and the maintenance margin USD 1,500 per contract. What risk does the investor face, and what happens if the price falls to USD 393.30?","Risk: the gold price falls; with margin trading (leverage) losses are large relative to the money deposited.\nAt 393.30: loss = (400 − 393.30) × 200 = USD 1,340, so the balance falls from 4,000 to 2,660, below the maintenance margin of 3,000.\nResult: margin call – the investor must deposit USD 1,340 to restore the initial margin of 4,000, otherwise the broker closes out the position.",["Rủi ro giá giảm và đòn bẩy","Tính lỗ 1.340 USD, số dư 2.660","Bị margin call vì dưới 3.000","Nộp thêm 1.340 về mức ký quỹ ban đầu, nếu không sẽ bị đóng vị thế"],"Margin call phải nộp về mức INITIAL margin (4.000), không phải chỉ về maintenance."],
-["14,16,18,23","A company is worried that the other party to its forward contract may default when the price moves against them. What is this risk, and how does a futures contract reduce it?","Risk: counterparty (credit/default) risk – a forward is a private agreement with no guarantee.\nSolution: use an exchange-traded futures contract. The clearing house acts as intermediary for both sides; both parties deposit margin; positions are marked to market daily and margin calls top up the account.\nResult: losses are settled day by day, so the possibility of a large loss through default is minimised.",["Gọi tên counterparty (default) risk","Clearing house làm trung gian","Hai bên đều ký quỹ (margin)","Marking to market hằng ngày và margin call"],"Forward có rủi ro vỡ nợ; futures giảm rủi ro nhờ clearing house + ký quỹ + thanh toán hằng ngày."]
-]}
+{
+  "mcq": [
+    [
+      "2-5",
+      "Theo Hồ Chí Minh, vấn đề độc lập dân tộc có ý nghĩa như thế nào?",
+      "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc",
+      "Độc lập dân tộc chỉ là quyền của các nước lớn, giàu mạnh",
+      "Độc lập dân tộc chỉ cần tự chủ kinh tế, không cần quyền chính trị",
+      "Độc lập dân tộc là nhượng bộ có điều kiện của thực dân",
+      "Hồ Chí Minh khẳng định độc lập, tự do là quyền thiêng liêng của tất cả các dân tộc."
+    ],
+    [
+      "5-7",
+      "Theo Hồ Chí Minh, độc lập dân tộc thực sự phải gắn với điều gì?",
+      "Dân được tự do, có cơm ăn áo mặc, có học hành; dân là chủ",
+      "Chỉ cần có cờ, quốc ca và tên nước",
+      "Chỉ cần chính phủ riêng nhưng kinh tế phụ thuộc nước ngoài",
+      "Chỉ cần thay đổi người đứng đầu nhưng giữ nguyên chế độ cũ",
+      "Độc lập phải gắn với hạnh phúc, tự do của nhân dân; nếu dân đói rét thì độc lập chưa có ý nghĩa đầy đủ."
+    ],
+    [
+      "7-9",
+      "Quan điểm “Không có gì quý hơn độc lập, tự do” của Hồ Chí Minh khẳng định điều gì?",
+      "Giá trị tối thượng của độc lập, tự do dân tộc phải được bảo vệ bằng mọi giá",
+      "Độc lập chỉ quan trọng trong thời bình",
+      "Có thể đánh đổi độc lập để đổi lấy viện trợ",
+      "Độc lập chỉ là khẩu hiệu tạm thời của cách mạng",
+      "Câu nói thể hiện quyết tâm bảo vệ độc lập, tự do đến cùng của dân tộc Việt Nam."
+    ],
+    [
+      "9-11",
+      "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?",
+      "Con đường cách mạng vô sản",
+      "Con đường cải lương ôn hòa với thực dân",
+      "Con đường lập hiến phong kiến",
+      "Con đường lệ thuộc vào đế quốc khác",
+      "Hồ Chí Minh xác định cách mạng giải phóng dân tộc phải theo con đường cách mạng vô sản."
+    ],
+    [
+      "11-13",
+      "Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là gì?",
+      "Toàn dân tộc, lấy liên minh công - nông làm nền tảng",
+      "Chỉ có giai cấp địa chủ phong kiến",
+      "Chỉ có tầng lớp tư sản mại bản",
+      "Chỉ có lực lượng quân đội chuyên nghiệp",
+      "Hồ Chí Minh chủ trương đoàn kết toàn dân, nòng cốt là liên minh công nhân - nông dân."
+    ],
+    [
+      "13-15",
+      "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc cần được tiến hành như thế nào?",
+      "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc",
+      "Luôn phải chờ cách mạng ở chính quốc thắng lợi rồi mới bắt đầu",
+      "Chỉ dựa hoàn toàn vào viện trợ từ bên ngoài",
+      "Không cần chuẩn bị lực lượng trong nước",
+      "Hồ Chí Minh nêu luận điểm sáng tạo: cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc."
+    ],
+    [
+      "15-17",
+      "Hồ Chí Minh khẳng định mối quan hệ giữa cách mạng giải phóng dân tộc ở thuộc địa và cách mạng vô sản ở chính quốc như thế nào?",
+      "Có mối quan hệ khăng khít, bình đẳng, tác động lẫn nhau",
+      "Hoàn toàn tách rời, không liên quan",
+      "Cách mạng thuộc địa luôn phụ thuộc và phải phục tùng chính quốc",
+      "Cách mạng chính quốc không cần quan tâm thuộc địa",
+      "Hai bộ phận của cách mạng thế giới có quan hệ khăng khít, hỗ trợ nhau."
+    ],
+    [
+      "17-19",
+      "Theo Hồ Chí Minh, bạo lực cách mạng là gì?",
+      "Sử dụng sức mạnh tổng hợp của quần chúng, kết hợp đấu tranh chính trị và đấu tranh vũ trang",
+      "Chỉ dùng bạo lực quân sự, bỏ qua đấu tranh chính trị",
+      "Chỉ dùng đàm phán hòa bình trong mọi tình huống",
+      "Chỉ dựa vào khủng bố cá nhân",
+      "Hồ Chí Minh chủ trương bạo lực cách mạng của quần chúng, hình thức đấu tranh phù hợp hoàn cảnh, kết hợp chính trị và vũ trang."
+    ],
+    [
+      "20-22",
+      "Theo Hồ Chí Minh, tính chất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+      "Là thời kỳ cải biến sâu sắc, phức tạp, lâu dài, khó khăn, gian khổ",
+      "Là giai đoạn ngắn, dễ dàng, có thể hoàn thành nhanh chóng",
+      "Là thời kỳ chỉ cần cải cách hành chính",
+      "Là thời kỳ quay lại chế độ phong kiến",
+      "Hồ Chí Minh chỉ rõ thời kỳ quá độ là quá trình cải biến sâu sắc nhất, lâu dài, khó khăn."
+    ],
+    [
+      "22-24",
+      "Đặc điểm lớn nhất của thời kỳ quá độ ở Việt Nam theo Hồ Chí Minh là gì?",
+      "Từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH, không trải qua giai đoạn phát triển tư bản chủ nghĩa",
+      "Từ một nước tư bản phát triển cao sang CNXH",
+      "Từ một nước công nghiệp hiện đại sang cộng sản nguyên thủy",
+      "Từ một nước thương nghiệp phát triển sang phong kiến",
+      "Đặc điểm lớn: Việt Nam đi lên CNXH từ nền nông nghiệp lạc hậu, bỏ qua chế độ TBCN."
+    ],
+    [
+      "24-26",
+      "Mục tiêu về chính trị trong chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh là gì?",
+      "Phải xây dựng được chế độ dân chủ, do nhân dân làm chủ",
+      "Tập trung mọi quyền lực vào một nhóm nhỏ",
+      "Duy trì chế độ chuyên chế phong kiến",
+      "Xóa bỏ vai trò quản lý của Nhà nước ngay lập tức",
+      "Hồ Chí Minh nhấn mạnh CNXH phải có chế độ dân chủ, nhân dân làm chủ."
+    ],
+    [
+      "26-28",
+      "Mục tiêu kinh tế của chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
+      "Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ",
+      "Nền kinh tế tự cung tự cấp, đóng cửa",
+      "Nền kinh tế chỉ dựa vào nông nghiệp thủ công",
+      "Nền kinh tế phụ thuộc hoàn toàn vào nước ngoài",
+      "CNXH phải có nền kinh tế phát triển cao, công nghiệp hiện đại, nông nghiệp phát triển."
+    ],
+    [
+      "28-30",
+      "Về văn hóa trong CNXH, Hồ Chí Minh chủ trương gì?",
+      "Nền văn hóa dân tộc, khoa học, đại chúng, tiếp thu tinh hoa văn hóa nhân loại",
+      "Bài bỏ toàn bộ văn hóa truyền thống dân tộc",
+      "Sao chép nguyên xi văn hóa phương Tây",
+      "Chỉ giữ văn hóa cung đình phong kiến",
+      "Hồ Chí Minh chủ trương văn hóa tiên tiến, đậm đà bản sắc dân tộc; dân tộc, khoa học, đại chúng."
+    ],
+    [
+      "30-32",
+      "Quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh là gì?",
+      "Độc lập dân tộc là cơ sở, tiền đề để tiến lên CNXH; CNXH bảo đảm độc lập dân tộc vững chắc",
+      "Độc lập dân tộc và CNXH tách rời nhau",
+      "Chỉ cần CNXH, không cần độc lập dân tộc",
+      "Chỉ cần độc lập dân tộc, không cần CNXH",
+      "Hai mục tiêu gắn bó chặt chẽ: độc lập dân tộc là tiền đề, CNXH là điều kiện bảo đảm độc lập vững chắc."
+    ],
+    [
+      "32-34",
+      "Theo Hồ Chí Minh, điều kiện để bảo đảm độc lập dân tộc gắn liền với CNXH là gì?",
+      "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản, củng cố khối đại đoàn kết, đoàn kết với cách mạng thế giới",
+      "Dựa vào viện trợ mà không cần nội lực",
+      "Xóa bỏ đoàn kết dân tộc",
+      "Từ bỏ vai trò lãnh đạo của Đảng Cộng sản",
+      "Hồ Chí Minh nêu các điều kiện: vai trò lãnh đạo của Đảng, đại đoàn kết dân tộc, đoàn kết quốc tế."
+    ],
+    [
+      "35-37",
+      "Theo Hồ Chí Minh, muốn xây dựng CNXH trước hết cần có gì?",
+      "Con người xã hội chủ nghĩa",
+      "Chỉ cần vốn đầu tư nước ngoài",
+      "Chỉ cần tài nguyên thiên nhiên",
+      "Chỉ cần máy móc hiện đại, không cần con người",
+      "Hồ Chí Minh coi con người là nhân tố quyết định: muốn xây dựng CNXH trước hết cần có con người xã hội chủ nghĩa."
+    ],
+    [
+      "38-40",
+      "Nguyên tắc phân phối trong CNXH theo Hồ Chí Minh là gì?",
+      "Làm theo năng lực, hưởng theo lao động; có tính đến hoàn cảnh đặc biệt",
+      "Chia đều bình quân, không cần lao động",
+      "Hưởng theo địa vị xã hội, không theo lao động",
+      "Chỉ phân phối theo vốn sở hữu",
+      "Hồ Chí Minh chủ trương làm theo năng lực, hưởng theo lao động, đồng thời có chế độ phúc lợi."
+    ],
+    [
+      "41-43",
+      "Động lực quan trọng của chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
+      "Nội lực dân tộc, sức mạnh đoàn kết toàn dân và lợi ích của nhân dân",
+      "Chỉ dựa vào áp lực từ bên ngoài",
+      "Chỉ dựa vào mệnh lệnh hành chính",
+      "Chỉ dựa vào một cá nhân lãnh đạo",
+      "Động lực bao gồm nội lực dân dân: lợi ích dân dân, dân chủ, đoàn kết, con người mới; đồng thời tranh thủ ngoại lực."
+    ],
+    [
+      "44-46",
+      "Để vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc và CNXH, yêu cầu quan trọng là gì?",
+      "Kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, vận dụng sáng tạo phù hợp thực tiễn",
+      "Từ bỏ mục tiêu CNXH khi gặp khó khăn",
+      "Thay đổi mục tiêu độc lập dân tộc theo lợi ích nước ngoài",
+      "Chỉ giữ mục tiêu kinh tế, bỏ mục tiêu chính trị",
+      "Phải kiên định mục tiêu, con đường Hồ Chí Minh đã xác định và vận dụng sáng tạo trong điều kiện mới."
+    ],
+    [
+      "47-50",
+      "Vì sao Hồ Chí Minh cho rằng chủ nghĩa xã hội là điều kiện để bảo đảm độc lập dân tộc vững chắc?",
+      "Vì CNXH tạo cơ sở kinh tế, chính trị, văn hóa, quốc phòng vững mạnh để giữ độc lập",
+      "Vì CNXH làm giảm vai trò của nhân dân",
+      "Vì CNXH cắt đứt quan hệ quốc tế",
+      "Vì CNXH không cần phát triển kinh tế",
+      "CNXH xây dựng đất nước mạnh về mọi mặt nên bảo đảm nền độc lập dân tộc lâu dài, vững chắc."
+    ]
+  ],
+  "tf": [
+    [
+      "2-5",
+      "Theo Hồ Chí Minh, độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm, hạnh phúc của nhân dân.",
+      true,
+      "National independence must be tied to the people's freedom and wellbeing.",
+      "Đúng. Hồ Chí Minh nhấn mạnh độc lập phải đem lại tự do, ấm no, hạnh phúc cho nhân dân."
+    ],
+    [
+      "9-11",
+      "Hồ Chí Minh cho rằng cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng vô sản.",
+      true,
+      "Ho Chi Minh held that national liberation revolution must follow the proletarian revolutionary path.",
+      "Đúng. Đây là luận điểm cơ bản của Người về cách mạng giải phóng dân tộc."
+    ],
+    [
+      "13-15",
+      "Theo Hồ Chí Minh, cách mạng thuộc địa không bao giờ có thể thắng lợi trước cách mạng vô sản ở chính quốc.",
+      false,
+      "He creatively argued colonial revolutions can win before proletarian revolutions in the metropole.",
+      "Sai. Hồ Chí Minh khẳng định cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc."
+    ],
+    [
+      "20-24",
+      "Thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam có đặc điểm từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH, không qua giai đoạn TBCN.",
+      true,
+      "Viet Nam's transition starts from a backward agrarian country, bypassing capitalism.",
+      "Đúng. Đây là đặc điểm lớn nhất của thời kỳ quá độ ở Việt Nam theo Hồ Chí Minh."
+    ],
+    [
+      "28-30",
+      "Hồ Chí Minh chủ trương xây dựng nền văn hóa có nội dung xã hội chủ nghĩa và tính dân tộc, khoa học, đại chúng.",
+      true,
+      "He advocated a culture that is national, scientific and popular.",
+      "Đúng. Văn hóa theo Hồ Chí Minh phải dân tộc, khoa học, đại chúng."
+    ],
+    [
+      "30-34",
+      "Độc lập dân tộc và chủ nghĩa xã hội là hai mục tiêu tách rời nhau trong tư tưởng Hồ Chí Minh.",
+      false,
+      "They are closely linked: independence is the premise, socialism guarantees firm independence.",
+      "Sai. Độc lập dân tộc là cơ sở, tiền đề; CNXH là điều kiện bảo đảm độc lập dân tộc vững chắc."
+    ],
+    [
+      "35-37",
+      "Theo Hồ Chí Minh, muốn xây dựng chủ nghĩa xã hội trước hết cần có con người xã hội chủ nghĩa.",
+      true,
+      "To build socialism, we first need socialist human beings.",
+      "Đúng. Con người là yếu tố quyết định trong sự nghiệp xây dựng CNXH."
+    ],
+    [
+      "44-46",
+      "Vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc và CNXH đòi hỏi phải kiên định mục tiêu nhưng vận dụng sáng tạo theo thực tiễn.",
+      true,
+      "Applying this thought requires firmness in goals and creative application in practice.",
+      "Đúng. Phải kiên định mục tiêu độc lập dân tộc gắn liền với CNXH và vận dụng sáng tạo."
+    ]
+  ],
+  "sa": [
+    [
+      "9-19",
+      "Vì sao Hồ Chí Minh khẳng định cách mạng giải phóng dân tộc muốn thắng lợi phải theo con đường cách mạng vô sản?",
+      "Hồ Chí Minh tổng kết thực tiễn các phong trào cứu nước thất bại và thấy chỉ chủ nghĩa Mác - Lênin, con đường cách mạng vô sản mới đáp ứng yêu cầu giải phóng dân tộc triệt để. Con đường này có Đảng Cộng sản lãnh đạo, dựa vào lực lượng đại đoàn kết toàn dân (nòng cốt công - nông), kết hợp sức mạnh dân tộc với sức mạnh thời đại, và hướng tới độc lập dân tộc gắn với chủ nghĩa xã hội.",
+      [
+        "Nêu bối cảnh các con đường cứu nước cũ thất bại",
+        "Nêu lựa chọn con đường cách mạng vô sản theo Mác - Lênin",
+        "Nêu vai trò lãnh đạo của Đảng và lực lượng đại đoàn kết toàn dân",
+        "Nêu mục tiêu độc lập dân tộc gắn với CNXH"
+      ],
+      "Đây là lựa chọn lịch sử có cơ sở lý luận và thực tiễn của Nguyễn Ái Quốc/Hồ Chí Minh."
+    ],
+    [
+      "20-32",
+      "Trình bày quan niệm của Hồ Chí Minh về chủ nghĩa xã hội và thời kỳ quá độ ở Việt Nam.",
+      "CNXH theo Hồ Chí Minh là xã hội có chính trị dân chủ (nhân dân làm chủ), kinh tế phát triển cao, văn hóa dân tộc-khoa học-đại chúng, con người được giải phóng và phát triển. Thời kỳ quá độ ở Việt Nam là quá trình cải biến sâu sắc, lâu dài, khó khăn; đặc điểm lớn là từ nước nông nghiệp lạc hậu tiến thẳng lên CNXH, không qua TBCN.",
+      [
+        "Nêu mục tiêu/đặc trưng CNXH về chính trị, kinh tế, văn hóa, con người",
+        "Nêu tính chất lâu dài, khó khăn của thời kỳ quá độ",
+        "Nêu đặc điểm lớn: bỏ qua chế độ TBCN",
+        "Trình bày mạch lạc, bám ý chính giáo trình"
+      ],
+      "Hồ Chí Minh kết hợp mục tiêu CNXH với đặc điểm thực tiễn Việt Nam lạc hậu nông nghiệp."
+    ],
+    [
+      "30-46",
+      "Phân tích mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội trong tư tưởng Hồ Chí Minh.",
+      "Độc lập dân tộc là cơ sở, tiền đề để tiến lên CNXH; không có độc lập dân tộc thì không thể xây dựng CNXH. Chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc, đầy đủ. Để gắn hai mục tiêu phải bảo đảm vai trò lãnh đạo của Đảng Cộng sản, củng cố đại đoàn kết dân tộc và đoàn kết với cách mạng thế giới, đồng thời kiên định con đường đã lựa chọn.",
+      [
+        "Nêu độc lập dân tộc là cơ sở, tiền đề cho CNXH",
+        "Nêu CNXH bảo đảm độc lập dân tộc vững chắc",
+        "Nêu điều kiện bảo đảm: vai trò Đảng, đại đoàn kết, đoàn kết quốc tế",
+        "Kết luận phải kiên định mục tiêu độc lập dân tộc gắn liền CNXH"
+      ],
+      "Đây là hạt nhân cơ bản xuyên suốt tư tưởng Hồ Chí Minh về cách mạng Việt Nam."
+    ]
+  ]
+}

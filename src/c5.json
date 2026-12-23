@@ -1,110 +1,262 @@
-{"mcq":[
-["2,3","What is the obligation of an option BUYER?","To pay the premium","To buy the asset at K","To deliver the asset","To keep the option to maturity","Bên mua: có quyền mua/bán, nghĩa vụ duy nhất là trả phí."],
-["3","What are the right and obligation of an option SELLER?","Receive the premium; trade the asset if the buyer exercises","Pay the premium; trade the asset if the seller exercises","Receive the premium; choose whether to trade the asset","Pay the premium; trade the asset only if it is profitable","Bên bán: quyền nhận phí; nghĩa vụ mua/bán tài sản cơ sở khi bên mua thực hiện quyền."],
-["4","Which set belongs to the specification of an option?","Underlying and volume, expiry, call/put, strike, premium","Underlying and volume, margin call, grade, delivery month","Notional principal, fixed rate, floating rate, payment date","Spot price, storage cost, convenience yield, net interest","Đặc tả: tài sản cơ sở và khối lượng, ngày đáo hạn, loại call/put, giá thực hiện, phí."],
-["5","An option is ‘in the money’ when the holder:","earns a profit by exercising it","makes a loss by exercising it","breaks even by exercising it","has not yet paid the premium","ITM: thực hiện quyền có lãi; OTM: lỗ; ATM: hoà vốn (chưa tính phí)."],
-["6","A call option is out of the money when:","S < K","S > K","S = K","S = K + C","Call: OTM khi S < K, ATM khi S = K, ITM khi S > K."],
-["6","A put option is in the money when:","S < K","S > K","S = K","S > K + P","Put: ITM khi S < K vì được bán giá K cao hơn giá thị trường."],
-["7","The stock price is $52. Which option is in the money?","A call with a $50 strike","A call with a $55 strike","A put with a $50 strike","A put with a $45 strike","Call K = 50: S = 52 > 50 → ITM. Call 55, put 50, put 45 đều OTM."],
-["7","At a stock price of $50, how many of these are in the money: calls 45/50/55 and puts 45/50/55?","Two: the $45 call and the $55 put","Two: the $55 call and the $45 put","Four: calls 45/50 and puts 50/55","None: all six are at the money","Call 45 (S > K) và put 55 (S < K) là ITM; các quyền K = 50 là ATM; còn lại OTM."],
-["8","The intrinsic value of a call is:","Max(S − X, 0)","Max(X − S, 0)","S − X − premium","premium − time value × X","Giá trị nội tại của call là Max(S − X, 0); của put là Max(X − S, 0); không bao giờ âm."],
-["8","A call has S = $58, X = $55 and a premium of $5. Its time value is:","$2","$3","$5","$8","Giá trị nội tại = 58 − 55 = 3; giá trị thời gian = 5 − 3 = 2."],
-["8","A put has S = $60, X = $55 and a premium of $1.50. Its intrinsic and time values are:","$0 and $1.50","$5 and −$3.50","−$5 and $6.50","$1.50 and $0","S > X nên put OTM, giá trị nội tại 0 → toàn bộ phí 1.50 là giá trị thời gian."],
-["9","How many basic positions exist when combining call/put with long/short?","Four","Two","Three","Six","4 vị thế: long call, short call, long put, short put."],
-["10","The writer of a call option benefits when the asset price:","decreases or stays below the strike","increases far above the strike","increases above K + C","becomes much more volatile","Người bán call có lợi khi giá giảm/không vượt K: giữ trọn phí."],
-["11,12","A call has K = $100 and a premium of $5. If ST = $110, the long call’s profit is:","$5","$10","−$5","$15","Max(110 − 100, 0) − 5 = 5."],
-["11,12","For the same call (K = $100, C = $5), the break-even price is:","$105","$100","$95","$110","BEP = K + C = 105."],
-["11,13","For the same call (K = $100, C = $5), the SHORT call’s result at ST = $120 is:","−$15","+$5","−$20","+$15","Min(0, 100 − 120) + 5 = −20 + 5 = −15."],
-["12","A long call has K = $100, C = $5 and ST = $103. The holder should:","exercise, reducing the loss to $2","not exercise, limiting the loss to $5","exercise, earning a net profit of $3","not exercise, earning a profit of $5","ST > K nên vẫn thực hiện: thu 3, trừ phí 5 → lỗ 2, tốt hơn mất cả 5."],
-["14","The writer of a put option has the obligation to:","buy the asset when the buyer exercises","sell the asset when the buyer exercises","pay the premium when the buyer exercises","exercise the option when the price rises","Người bán put phải MUA tài sản với giá K khi bên mua thực hiện quyền bán."],
-["15,16","A put has K = $70 and a premium of $7. If ST = $50, the long put’s profit is:","$13","$20","−$7","$27","Max(70 − 50, 0) − 7 = 13."],
-["15,17","For the same put (K = $70, P = $7), the SHORT put’s result at ST = $80 is:","+$7","−$3","+$10","−$7","ST > K nên put không được thực hiện → người bán giữ phí +7."],
-["15,16","The break-even price of that put (K = $70, P = $7) is:","$63","$77","$70","$56","BEP = K − P = 63 (chung cho cả long và short put)."],
-["18,19","The maximum profit and maximum loss of a long call are:","unlimited profit; loss limited to C","profit limited to C; unlimited loss","profit K − C; loss limited to C","unlimited profit; unlimited loss","Long call: lãi không giới hạn, lỗ tối đa bằng phí C khi ST < K."],
-["20","The profit function of a short call is:","Min(0, K − ST) + C","Max(ST − K, 0) − C","Min(0, ST − K) + C","Max(0, K − ST) − C","Short call: Π = Min(0, K − ST) + C, đối xứng với long call."],
-["20","Which single-option position has a theoretically unlimited loss?","Short call","Long call","Short put","Long put","Short call: giá có thể tăng vô hạn. Short put lỗ tối đa K − P (khi ST = 0)."],
-["21","The maximum profit of a long put is:","K − P, when ST = 0","K + P, when ST = 0","unlimited, as ST rises","P, when ST > K","Long put lãi tối đa K − P khi giá về 0."],
-["22","The maximum loss of a short put (in absolute value) is:","K − P, when ST = 0","P, when ST > K","unlimited, as ST rises","K + P, when ST = 0","Π = P + Min(0, ST − K); khi ST = 0: P − K → lỗ K − P."],
-["23","Other things equal, an American option differs from a European option because it:","can be exercised at any time during its life","can be exercised only on the maturity date","never requires the buyer to pay a premium","gives the writer the right to exercise early","Kiểu Mỹ thực hiện bất cứ lúc nào; kiểu Âu chỉ khi đáo hạn."],
-["24","A strategy with positions in both calls and puts on the same stock is a:","combination","spread","covered call","protective put","Combination: cả call và put. Spread: từ 2 quyền chọn CÙNG loại trở lên."],
-["24,33","A spread strategy involves:","two or more options of the same type","one option and the underlying asset","one call and one put on the same stock","one futures and one forward contract","Spread: từ hai quyền chọn cùng loại (đều call hoặc đều put)."],
-["25,26","A protective put consists of:","a long stock and a long put","a long stock and a short call","a short stock and a long call","a long stock and a short put","Protective put = long stock + long put. Lưu ý: dòng đầu slide 26 ghi ‘short position in a European call’ là lỗi – đó là covered call."],
-["27,28","An investor buys a stock at $50 and a put with K = $45 for $1. The maximum loss is:","$6","$5","$1","$51","ST < K: Π = K − S0 − P = 45 − 50 − 1 = −6."],
-["27,29","For that protective put (S0 = $50, K = $45, P = $1), the break-even price is:","$51","$49","$46","$44","BEP = S0 + P = 51."],
-["29","If ST > K, the profit of a protective put is:","ST − S0 − P","K − S0 − P","ST − S0 + P","K − S0 + P","ST > K: put không thực hiện, Π = ST − S0 − P. Lãi không giới hạn phía trên."],
-["30","A covered call is created by:","buying a stock and writing a call on it","buying a stock and buying a call on it","shorting a stock and writing a put on it","buying a call and writing a put on a stock","Covered call = long stock + short call."],
-["31,32","S0 = $50, K = $55, call premium C = $3. The maximum profit of the covered call is:","$8","$5","$3","$2","K − S0 + C = 55 − 50 + 3 = 8 khi ST ≥ K."],
-["32","S0 = $50 and C = $3. The break-even price and maximum loss of the covered call are:","$47 and $47","$53 and $50","$47 and $3","$53 and $47","BEP = S0 − C = 47; lỗ tối đa khi ST = 0: C − S0 = −47."],
-["33","The two aims of spread strategies in the slides are to reduce:","risks and the cost of the portfolio","taxes and the margin of the portfolio","risks and the time to expiration","premium income and transaction dates","Mục đích: giảm rủi ro và giảm chi phí danh mục."],
-["34","Which is NOT a money spread in the slides’ classification?","Time spread","Bull spread","Collar","Butterfly spread","Money spreads: bull, bear, collar, butterfly. Time spreads là nhóm riêng."],
-["35","A bull spread is used when the investor predicts that the stock price will:","increase","decrease","stay constant","swing either way","Bull spread dùng khi dự báo giá tăng (gồm bull call và bull put)."],
-["36","A bull call spread is created by:","buying a call at K1 and selling a call at a higher K2","selling a call at K1 and buying a call at a higher K2","buying a call at K1 and buying a put at a higher K2","buying two calls at K1 and selling one put at K2","Mua call K1, bán call K2 > K1, cùng ngày đáo hạn; C2 < C1 nên phải bỏ tiền ròng."],
-["37,38","A bull call spread uses K1 = $30 (C1 = $3) and K2 = $35 (C2 = $1). Its maximum profit and loss are:","$3 profit; $2 loss","$5 profit; $2 loss","$3 profit; $3 loss","$2 profit; $3 loss","Lãi tối đa: K2 − K1 + C2 − C1 = 5 + 1 − 3 = 3. Lỗ tối đa: C2 − C1 = −2."],
-["38","For a bull call spread with K1 ≤ ST ≤ K2, the total profit is:","ST − K1 + C2 − C1","K2 − ST + C2 − C1","K2 − K1 + C2 − C1","ST − K2 + C1 − C2","Long call 1: ST − K1 − C1; short call 2: +C2 → tổng ST − K1 + C2 − C1."],
-["37,38","The break-even price of that spread (K1 = $30, C1 = $3, K2 = $35, C2 = $1) is:","$32","$33","$30","$34","ST = K1 + (C1 − C2) = 30 + 2 = 32."],
-["39","A bull PUT spread is created by:","buying a put at K1 and selling a put at a higher K2","selling a put at K1 and buying a put at a higher K2","buying a put at K1 and selling a call at a higher K2","selling two puts at K1 and buying one put at K2","Mua put K1, bán put K2 > K1 với P2 > P1 → nhận tiền ròng ban đầu."],
-["40,41","A bull put spread uses K1 = $30 (P1 = $2) and K2 = $35 (P2 = $5). Its maximum profit and loss are:","$3 profit; $2 loss","$5 profit; $3 loss","$2 profit; $3 loss","$3 profit; $5 loss","Lãi tối đa P2 − P1 = 3 (ST ≥ K2); lỗ tối đa P2 − P1 − (K2 − K1) = 3 − 5 = −2 (ST ≤ K1)."],
-["41","For a bull put spread with K1 ≤ ST ≤ K2, the total profit is:","ST − K2 + P2 − P1","K2 − ST + P2 − P1","ST − K1 + P1 − P2","K2 − K1 + P2 − P1","Long put 1: −P1; short put 2: P2 − (K2 − ST) → tổng ST − K2 + P2 − P1."],
-["42,43","A bear put spread is created by:","buying a put at K2 and selling a put at a lower K1","selling a put at K2 and buying a put at a lower K1","buying a put at K2 and buying a call at a lower K1","selling a call at K2 and selling a put at a lower K1","Bear put: mua put K2 (đắt), bán put K1 < K2 (rẻ)."],
-["44,45","A bear put spread uses K1 = $30 (P1 = $1) and K2 = $35 (P2 = $3). Its maximum profit and loss are:","$3 profit; $2 loss","$2 profit; $3 loss","$5 profit; $2 loss","$3 profit; $3 loss","Lãi tối đa K2 − K1 + P1 − P2 = 5 + 1 − 3 = 3 (ST ≤ K1); lỗ tối đa P1 − P2 = −2 (ST ≥ K2)."],
-["45","For a bear put spread with K1 ≤ ST ≤ K2, the total profit is:","K2 − ST + P1 − P2","ST − K1 + P1 − P2","K2 − K1 + P1 − P2","ST − K2 + P2 − P1","Long put 2: K2 − ST − P2; short put 1: +P1 → tổng K2 − ST + P1 − P2."],
-["46,47","In a bear call spread, the investor sells a call at K1 and buys a call at K2 > K1. The purpose of the purchased call is to:","limit the loss when the price increases","increase the profit when the price falls","remove the need to receive any premium","benefit from an unlimited price increase","Mua call K2 để giới hạn lỗ khi giá tăng, đổi lại giảm bớt lợi nhuận khi giá giảm."],
-["46,48","A bear call spread uses K1 = $30 (C1 = $4) and K2 = $35 (C2 = $1). Its maximum profit and loss are:","$3 profit; $2 loss","$2 profit; $3 loss","$4 profit; $5 loss","$3 profit; $5 loss","Lãi tối đa C1 − C2 = 3 (ST ≤ K1); lỗ tối đa C1 − C2 − (K2 − K1) = −2 (ST ≥ K2)."],
-["36,39,43,46","Which spreads generate a net premium INFLOW at the start?","Bull put and bear call spreads","Bull call and bear put spreads","Bull call and bull put spreads","Bear put and bear call spreads","Bull put: bán put đắt (P2 > P1); bear call: bán call đắt (C1 > C2) → nhận tiền ròng. Bull call và bear put phải trả tiền ròng."],
-["49","A butterfly spread is appropriate when the investor feels that:","large stock price moves are unlikely","large stock price moves are likely","the stock price will certainly rise","the stock price will certainly fall","Butterfly dùng khi cho rằng giá ít biến động mạnh; gồm 3 mức giá thực hiện."],
-["50","A long call butterfly consists of:","buy one K1 call, buy one K3 call, sell two K2 calls","sell one K1 call, sell one K3 call, buy two K2 calls","buy one K1 call, sell one K2 call, buy two K3 calls","buy two K1 calls, sell one K2 call, sell one K3 call","Mua 1 call K1, mua 1 call K3, bán 2 call K2 với K2 = (K1 + K3)/2."],
-["50,51,52","The profit of a long call butterfly is highest when ST equals:","K2","K1","K3","zero","Lãi cực đại tại ST = K2; lỗ nhỏ (bằng chi phí ròng) khi ST ≤ K1 hoặc ST ≥ K3."],
-["53","Calls with strikes 55, 60, 65 cost $10, $7, $5. The net cost of a long call butterfly is:","$1","$3","$8","$22","Mua 55 và 65: 10 + 5 = 15; bán hai call 60: nhận 14 → chi phí ròng 1."],
-["52,53","For that butterfly (55/60/65, net cost $1), the maximum profit is:","$4 at ST = $60","$5 at ST = $60","$4 at ST = $65","$10 at ST = $55","Tại 60: call 55 thu 5, trừ chi phí 1 → 4."],
-["52,53","The break-even prices of that butterfly (55/60/65, net cost $1) are:","$56 and $64","$55 and $65","$54 and $66","$59 and $61","K1 + 1 = 56 và K3 − 1 = 64."],
-["54,55","In a long PUT butterfly, the put premiums satisfy:","P1 < P2 < P3","P1 > P2 > P3","P1 = P2 = P3","P2 > P3 > P1","Put giá thực hiện càng cao càng đắt → P1 < P2 < P3 (ngược với call)."],
-["56","Which strategies are combinations according to the slides?","Straddles, strangles, strips and straps","Bull, bear, collar and butterfly spreads","Covered calls and protective puts only","Forwards, futures, swaps and options","Combination: straddle, strangle, strips, straps (dùng cả call và put)."],
-["57","A long straddle consists of buying a call and a put with:","the same strike and the same expiration date","the same strike and different expiration dates","different strikes and the same expiration date","different strikes and different expiration dates","Long straddle: mua call và put cùng K, cùng ngày đáo hạn. Khác K là strangle."],
-["57","A long straddle is appropriate when an investor expects:","a large move but does not know its direction","a small move in a direction that is known","no change at all in the price of the stock","a steady increase in the price of the stock","Kỳ vọng biến động mạnh nhưng không biết hướng."],
-["58","A long straddle has K = $70, call $4 and put $3. The maximum loss and break-even prices are:","$7; $63 and $77","$7; $66 and $73","$4; $66 and $74","$3; $67 and $73","Lỗ tối đa = C + P = 7 tại ST = K; BEP = 70 ± 7 = 63 và 77."],
-["59,60","The profit of a short straddle is highest when:","ST = K","ST = 0","ST is far above K","ST is far below K","Short straddle nhận C + P, lãi tối đa khi ST = K; rủi ro lớn nếu giá biến động mạnh. (Slide 59 ghi ‘buying’ – đúng ra là ‘selling’.)"],
-["61","In a long strangle, the call strike K2 is:","higher than the put strike K1","lower than the put strike K1","equal to the put strike K1","always equal to the spot price","Long strangle: mua put K1 và call K2 > K1, cùng ngày đáo hạn."],
-["61,62","A long strangle has a put at K1 = $45 ($2) and a call at K2 = $55 ($3). The maximum loss occurs when:","$45 ≤ ST ≤ $55, and equals $5","ST = $50 only, and equals $10","ST < $45, and equals $2 only","ST > $55, and is unlimited","Trong khoảng K1–K2 cả hai quyền đều không thực hiện → lỗ toàn bộ phí 2 + 3 = 5."],
-["57,61,62","Compared with a long straddle, a long strangle (both options OTM) usually:","costs less but needs a larger move to be profitable","costs more but needs a smaller move to be profitable","costs the same and has the same break-even prices","costs less and profits when the price does not move","Quyền OTM rẻ hơn, nhưng giá phải đi xa hơn mới có lãi. (Suy luận từ đồ thị; slide chỉ nói hai chiến lược tương tự nhau.)"],
-["63,64","A short strangle earns its maximum profit when:","ST stays between K1 and K2","ST rises far above K2","ST falls far below K1","ST equals K1 − P exactly","Cả hai quyền không được thực hiện → người bán giữ trọn hai khoản phí."]
-],"tf":[
-["3","The option buyer has both the right and the obligation to trade the underlying asset.",false,"The buyer has only the right; the obligation to trade lies with the seller.","Sai. Bên mua chỉ có quyền; nghĩa vụ mua/bán thuộc bên bán. Bên mua chỉ có nghĩa vụ trả phí."],
-["6","When S > K, a call is in the money and a put with the same strike is out of the money.",true,"The call holder can buy below market, while selling at K would be a loss for the put holder.","Đúng. Call được mua rẻ hơn thị trường; put bán ở K sẽ lỗ."],
-["8","The intrinsic value of an option can be negative.",false,"It is defined as the maximum of zero and the immediate exercise value.","Sai. Giá trị nội tại là max của 0 và giá trị khi thực hiện ngay."],
-["8","For an out-of-the-money option, the whole premium is time value.",true,"Its intrinsic value is zero, so time value equals the premium.","Đúng. Giá trị nội tại bằng 0 nên phí chính là giá trị thời gian."],
-["12,19","A call holder should not exercise at expiry if K < ST < K + C, because the total result is a loss.",false,"Exercising recovers ST − K and makes the loss smaller than the full premium C.","Sai. Vẫn nên thực hiện vì thu hồi được ST − K, giảm lỗ so với mất cả phí."],
-["19,20","The buyer and the seller of a call have the same break-even price.",true,"Both break even at ST = K + C because their payoffs are mirror images.","Đúng. Cả hai hoà vốn tại K + C vì lãi/lỗ đối xứng."],
-["20","The maximum profit of a short call is unlimited.",false,"It is limited to the premium C; it is the loss that is unlimited.","Sai. Lãi tối đa là phí C; lỗ mới không giới hạn."],
-["22","The loss of a short put is unlimited.",false,"The stock price cannot fall below zero, so the loss is at most K − P.","Sai. Giá không thể dưới 0 nên lỗ tối đa K − P."],
-["23","A European option can be exercised at any time before maturity.",false,"It can be exercised only at maturity; that feature belongs to American options.","Sai. Kiểu Âu chỉ thực hiện khi đáo hạn."],
-["26","A protective put combines a long stock with a long put.",true,"The put sets a floor on the loss while the upside is kept.","Đúng. Put tạo mức sàn cho khoản lỗ, vẫn giữ tiềm năng tăng giá."],
-["28,29","A protective put has a limited loss and unlimited profit potential.",true,"The loss is limited to K − S0 − P, while profit ST − S0 − P grows with the stock price.","Đúng. Lỗ giới hạn ở K − S0 − P, lãi tăng theo giá cổ phiếu."],
-["32","A covered call fully protects the investor against a fall in the stock price.",false,"The premium only cushions the loss; if ST = 0 the loss is S0 − C.","Sai. Phí chỉ bù một phần; nếu ST = 0 lỗ S0 − C."],
-["33","A spread can combine a call and a put on the same stock.",false,"A spread uses options of the same type; mixing calls and puts is a combination.","Sai. Spread dùng quyền chọn cùng loại; trộn call và put là combination."],
-["36,37","A bull call spread has both limited profit and limited loss.",true,"Profit is capped at K2 − K1 + C2 − C1 and the loss at C1 − C2.","Đúng. Lãi tối đa K2 − K1 + C2 − C1, lỗ tối đa C1 − C2."],
-["39,40","A bull put spread requires a net cash payment at the start.",false,"The put sold (K2) is more expensive than the put bought (K1), so there is a net inflow P2 − P1.","Sai. Put bán đắt hơn put mua nên nhận ròng P2 − P1."],
-["42","Bear spreads are used when the investor expects the price to increase.",false,"They are used when the price is expected to decrease; bull spreads suit increases.","Sai. Bear spread dùng khi kỳ vọng giá giảm."],
-["47","A bear call spread limits both the profit potential and the risk.",true,"The purchased call caps the loss if the price rises, at the cost of part of the premium.","Đúng. Call mua thêm giới hạn lỗ khi giá tăng, đổi lại mất một phần phí."],
-["49","A butterfly spread uses three different strike prices.",true,"K1, K2 and K3, with K2 midway between the other two.","Đúng. Ba mức K1, K2, K3 với K2 ở giữa."],
-["52","A long call butterfly is most profitable when the stock price moves sharply.",false,"It is most profitable when ST stays close to K2; large moves cause a small loss.","Sai. Lãi nhất khi ST gần K2; biến động mạnh gây lỗ nhỏ."],
-["57,58","A long straddle makes its largest loss when ST equals the strike price.",true,"Both options expire worthless, so both premiums are lost.","Đúng. Cả hai quyền đều vô giá trị nên mất toàn bộ hai khoản phí."],
-["59","A short straddle is a low-risk strategy.",false,"It is risky: large moves in either direction cause large losses.","Sai. Chiến lược rủi ro: giá biến động mạnh theo hướng nào cũng lỗ lớn."],
-["57,61","A strangle uses the same strike price for the call and the put.",false,"That is a straddle; a strangle has a call strike K2 above the put strike K1.","Sai. Đó là straddle; strangle có K2 (call) cao hơn K1 (put)."],
-["63","The seller of a strangle believes that a large price move is unlikely.",true,"The seller keeps both premiums if the price stays between K1 and K2.","Đúng. Giá nằm giữa K1 và K2 thì người bán giữ trọn phí."],
-["10,19","An importer that must pay USD in three months, and wants protection while still benefiting from a weaker dollar, should buy a USD call option.",true,"The call caps the purchase price, and the importer can ignore it if the dollar falls.","Đúng. Mua call: giới hạn giá mua, vẫn hưởng lợi khi USD giảm."],
-["20","An exporter that will receive USD in three months can fully remove its downside risk by writing (selling) a USD call option.",false,"Writing a call only earns a premium as a cushion; full protection against a fall needs a purchased put (or a forward).","Sai. Bán call chỉ được premium, không chặn được lỗ khi USD giảm mạnh."],
-["27,29","An investor who owns a share bought at USD 50 and buys a USD 45 put for USD 1 cannot lose more than USD 6 per share.",true,"Maximum loss = K − S0 − P = 45 − 50 − 1 = −6.","Đúng. Lỗ tối đa = 45 − 50 − 1 = −6."],
-["57,59","An investor who expects a big price move after a court ruling, but does not know the direction, should sell a straddle.",false,"They should buy (long) a straddle; a short straddle loses on large moves.","Sai. Phải MUA straddle."],
-["35,36","An investor who expects a moderate price rise and wants a limited cost can use a bull call spread.",true,"The sold call lowers the cost, and both profit and loss are limited.","Đúng. Bull call spread: chi phí thấp, lãi và lỗ đều giới hạn."],
-["52,53","Six-month calls with strikes 55, 60 and 65 are priced at USD 10, 7 and 5. A long call butterfly costs USD 1 per share.",true,"Buy the 55 and 65 calls and sell two 60 calls: 10 + 5 − 2 × 7 = 1.","Đúng. 10 + 5 − 14 = 1."]
-],"sa":[
-["10,14,19","A Vietnamese exporter will receive USD 1 million in three months. It wants protection if the dollar falls but also wants to benefit if the dollar rises. A 3-month put with a strike of 25,000 VND/USD costs 300 VND per dollar. What risk does it face, and what can it do to hedge this risk? What is the minimum revenue?","Risk: exchange rate risk – the USD may depreciate against the VND.\nHedge: BUY a put option on USD 1 million with a strike of 25,000 (premium VND 300 million).\nIf the spot rate is below 25,000, exercise and sell at 25,000; if above, let it expire and sell at spot.\nMinimum net revenue = (25,000 − 300) × 1,000,000 = VND 24.7 billion.",["Rủi ro: USD GIẢM giá","Mua PUT option trên USD","Giải thích khi nào thực hiện quyền, khi nào bỏ","Doanh thu tối thiểu 24,7 tỷ VND"],"Sẽ bán USD → mua put. Sàn doanh thu = (K − premium) × số USD."],
-["10,19","A Vietnamese importer must pay USD 1 million in three months and wants protection while still benefiting if the dollar falls. A 3-month call with a strike of 25,000 VND/USD costs 300 VND per dollar. What risk does it face, and what can it do to hedge this risk? What is the maximum cost?","Risk: exchange rate risk – the USD may appreciate against the VND.\nHedge: BUY a call option on USD 1 million with a strike of 25,000 (premium VND 300 million).\nIf the spot rate is above 25,000, exercise and buy at 25,000; if below, let it expire and buy at spot.\nMaximum total cost = (25,000 + 300) × 1,000,000 = VND 25.3 billion.",["Rủi ro: USD TĂNG giá","Mua CALL option trên USD","Giải thích khi nào thực hiện quyền, khi nào bỏ","Chi phí tối đa 25,3 tỷ VND"],"Sẽ mua USD → mua call. Trần chi phí = (K + premium) × số USD."],
-["26,27,28,29","An investor buys a share at USD 50 and fears that the price may fall. A put with a strike of USD 45 costs USD 1. What risk does it face, and what can it do to hedge this risk? Give the maximum loss and break-even price.","Risk: price risk – the share price may fall.\nHedge: a protective put – keep the share and BUY the put with strike 45.\nMaximum loss = K − S0 − P = 45 − 50 − 1 = −USD 6.\nBreak-even: ST = S0 + P = USD 51; the profit potential if the price rises is unlimited.",["Rủi ro giá cổ phiếu GIẢM","Chiến lược protective put (giữ cổ phiếu + mua put)","Lỗ tối đa 6 USD","Hoà vốn 51 USD, lãi không giới hạn"],"Protective put = bảo hiểm cho cổ phiếu đang giữ."],
-["30,31,32","An investor holds a share bought at USD 50 and expects the price to stay roughly flat. A call with a strike of USD 55 can be sold for USD 2. What strategy can be used, what are the maximum profit and break-even price, and what risk remains?","Strategy: covered call – keep the share and SELL (write) the call with strike 55, earning USD 2.\nMaximum profit = K − S0 + C = 55 − 50 + 2 = USD 7.\nBreak-even: ST = S0 − C = USD 48.\nRemaining risk: a large fall is only cushioned by the premium (maximum loss 48 if ST = 0), and gains above 55 are given up.",["Gọi tên covered call (giữ cổ phiếu + bán call)","Lãi tối đa 7 USD","Hoà vốn 48 USD","Rủi ro còn lại: giá giảm sâu, mất phần lãi trên 55"],"Bán call để thu premium; chỉ đỡ được một phần khi giá giảm."],
-["35,36,37,38","An investor expects a moderate rise in a share price. A call with strike 50 costs USD 5 and a call with strike 60 costs USD 2. What strategy should be used? Give the maximum profit, maximum loss and break-even price.","Strategy: bull call spread – BUY the 50 call and SELL the 60 call (same maturity). Net cost = 5 − 2 = USD 3.\nMaximum profit = K2 − K1 − 3 = USD 7 (when ST ≥ 60).\nMaximum loss = USD 3 (when ST ≤ 50).\nBreak-even = 50 + 3 = USD 53.",["Bull call spread: mua call 50, bán call 60","Lãi tối đa 7 USD","Lỗ tối đa 3 USD","Hoà vốn 53 USD"],"Chi phí ròng 3; lãi tối đa 10 − 3 = 7."],
-["42,43,44,45","An investor expects a moderate fall in a share price. A put with strike 60 costs USD 6 and a put with strike 50 costs USD 2. What strategy should be used? Give the maximum profit, maximum loss and break-even price.","Strategy: bear put spread – BUY the 60 put and SELL the 50 put. Net cost = 6 − 2 = USD 4.\nMaximum profit = 60 − 50 − 4 = USD 6 (when ST ≤ 50).\nMaximum loss = USD 4 (when ST ≥ 60).\nBreak-even = 60 − 4 = USD 56.",["Bear put spread: mua put 60, bán put 50","Lãi tối đa 6 USD","Lỗ tối đa 4 USD","Hoà vốn 56 USD"],"Chi phí ròng 4; lãi tối đa 10 − 4 = 6."],
-["56,57,58","A share trades at USD 50 and a court ruling will soon move the price sharply, but nobody knows in which direction. A call with strike 50 costs USD 4 and a put with strike 50 costs USD 3. What strategy is suitable, and when does it make a profit?","Strategy: long straddle – BUY both the call and the put with strike 50. Total cost USD 7.\nProfit if ST < 43 or ST > 57.\nMaximum loss = USD 7, when ST = 50 (both options expire worthless).\nA strangle (put strike below call strike) would be a cheaper alternative needing a larger move.",["Long straddle: mua call và put cùng K = 50","Tổng chi phí 7 USD","Có lãi khi ST < 43 hoặc ST > 57","Lỗ tối đa 7 USD khi ST = 50"],"Kỳ vọng biến động mạnh nhưng không rõ hướng → long straddle."],
-["61,62,63,64","An investor believes a share now at USD 50 will hardly move. A put with strike 45 and a call with strike 55 can each be sold for USD 2. What strategy can be used, what is the maximum profit, and what is the risk?","Strategy: short strangle – SELL the 45 put and the 55 call. Premium received USD 4.\nMaximum profit = USD 4, when 45 ≤ ST ≤ 55.\nBreak-even points: 41 and 59.\nRisk: a large move causes large losses (unlimited if the price rises).",["Short strangle: bán put 45 và call 55","Lãi tối đa 4 USD khi giá trong khoảng 45–55","Hoà vốn 41 và 59 USD","Rủi ro: giá biến động mạnh, lỗ rất lớn"],"Kỳ vọng giá đứng yên → bán strangle, thu premium nhưng rủi ro cao."],
-["49,50,51,52,53","A share trades at USD 61 and large moves are thought unlikely in the next six months. Calls with strikes 55, 60 and 65 cost USD 10, 7 and 5. How can a butterfly spread be built? Give its cost, maximum profit and break-even prices.","Long call butterfly: BUY one 55 call and one 65 call, SELL two 60 calls.\nCost = 10 + 5 − 2 × 7 = USD 1 (also the maximum loss).\nMaximum profit = (60 − 55) − 1 = USD 4, when ST = 60.\nBreak-even prices: 56 and 64.",["Mua call 55 và 65, bán 2 call 60","Chi phí (lỗ tối đa) 1 USD","Lãi tối đa 4 USD tại ST = 60","Hoà vốn 56 và 64 USD"],"Butterfly lãi khi giá ở gần giá thực hiện giữa K2."]
-]}
+{
+  "mcq": [
+    [
+      "2-4",
+      "Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc có vị trí như thế nào trong cách mạng Việt Nam?",
+      "Là chiến lược lâu dài, nhất quán, có vai trò quyết định thành công cách mạng",
+      "Là sách lược tạm thời chỉ dùng trong kháng chiến",
+      "Là nhiệm vụ thứ yếu sau kinh tế",
+      "Chỉ là khẩu hiệu tuyên truyền",
+      "Hồ Chí Minh coi đại đoàn kết dân tộc là vấn đề chiến lược, quyết định thắng lợi cách mạng."
+    ],
+    [
+      "4-6",
+      "Lực lượng của khối đại đoàn kết toàn dân tộc theo Hồ Chí Minh là gì?",
+      "Toàn thể nhân dân Việt Nam yêu nước, không phân biệt giai cấp, dân tộc, tôn giáo, đảng phái",
+      "Chỉ công nhân nhà máy",
+      "Chỉ nông dân và địa chủ",
+      "Chỉ đội ngũ trí thức",
+      "Đại đoàn kết toàn dân tộc bao gồm mọi người Việt Nam yêu nước, mọi giai tầng, tôn giáo, dân tộc."
+    ],
+    [
+      "6-8",
+      "Nền tảng của khối đại đoàn kết toàn dân tộc là gì?",
+      "Liên minh công - nông - trí thức dưới sự lãnh đạo của Đảng",
+      "Liên minh giữa tư sản và địa chủ",
+      "Chỉ liên minh công nhân với tư sản",
+      "Chỉ lực lượng tôn giáo",
+      "Nền tảng vững chắc là công - nông - trí thức, đặt dưới sự lãnh đạo của Đảng."
+    ],
+    [
+      "8-10",
+      "Hình thức tổ chức của khối đại đoàn kết toàn dân tộc là gì?",
+      "Mặt trận dân tộc thống nhất",
+      "Một công ty kinh doanh nhà nước",
+      "Một tổ chức quân sự bí mật",
+      "Một hội nghề nghiệp riêng lẻ",
+      "Hình thức tổ chức cơ bản của khối đại đoàn kết toàn dân tộc là Mặt trận dân tộc thống nhất."
+    ],
+    [
+      "10-12",
+      "Nguyên tắc hoạt động của Mặt trận dân tộc thống nhất theo Hồ Chí Minh là gì?",
+      "Hiệp thương dân chủ, đoàn kết lâu dài, thật sự, chân thành",
+      "Áp đặt mệnh lệnh hành chính cho các thành viên",
+      "Đoàn kết tạm thời để lợi dụng",
+      "Chỉ đoàn kết với người đồng ý hoàn toàn mọi vấn đề",
+      "Mặt trận hoạt động theo nguyên tắc hiệp thương dân chủ, bảo đảm đoàn kết rộng rãi, lâu dài."
+    ],
+    [
+      "12-14",
+      "Điều kiện quan trọng để xây dựng khối đại đoàn kết toàn dân tộc là gì?",
+      "Kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết; có lòng khoan dung, tin vào nhân dân",
+      "Khơi sâu mâu thuẫn giữa các dân tộc, tôn giáo",
+      "Chỉ dựa vào cưỡng chế hành chính",
+      "Loại trừ tất cả người từng lầm lỗi",
+      "Phải kế thừa truyền thống dân tộc, tin vào dân, khoan dung với những sai lầm có thể sửa chữa."
+    ],
+    [
+      "14-16",
+      "Theo Hồ Chí Minh, một phương thức xây dựng đoàn kết dân tộc là gì?",
+      "Dân vận khéo, chăm lo lợi ích chính đáng của nhân dân, đi từ nhỏ đến lớn",
+      "Chỉ tuyên truyền chung chung, không gắn lợi ích dân",
+      "Đòi hỏi nhân dân hy sinh mà không quan tâm đời sống",
+      "Chỉ làm việc với lãnh đạo cấp cao",
+      "Hồ Chí Minh dạy phải làm dân vận khéo, lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng lợi ích riêng chính đáng."
+    ],
+    [
+      "16-18",
+      "Theo Hồ Chí Minh, đoàn kết quốc tế có vai trò như thế nào?",
+      "Nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng",
+      "Làm thay hoàn toàn sức mạnh dân tộc",
+      "Chỉ để giao lưu văn hóa, không liên quan cách mạng",
+      "Chỉ phục vụ lợi ích của một nước lớn",
+      "Đoàn kết quốc tế giúp tăng cường sức mạnh để thắng kẻ thù và xây dựng đất nước."
+    ],
+    [
+      "18-20",
+      "Lực lượng đoàn kết quốc tế theo tư tưởng Hồ Chí Minh gồm những đối tượng nào?",
+      "Phong trào cộng sản và công nhân quốc tế, phong trào giải phóng dân tộc, các lực lượng tiến bộ và nhân dân yêu chuộng hòa bình",
+      "Chỉ các tổ chức quân sự ở châu Âu",
+      "Chỉ các nước xã hội chủ nghĩa",
+      "Chỉ phong trào tư bản độc quyền",
+      "Hồ Chí Minh chủ trương đoàn kết với các lực lượng cách mạng và tiến bộ trên thế giới."
+    ],
+    [
+      "20-22",
+      "Nguyên tắc đoàn kết quốc tế “có lý, có tình” của Hồ Chí Minh có nghĩa là gì?",
+      "Kiên định lập trường nhưng mềm dẻo sách lược, đoàn kết trên cơ sở lý lẽ đúng và tình hữu nghị",
+      "Nhượng bộ vô nguyên tắc để được ủng hộ",
+      "Chỉ dùng lý lẽ cứng nhắc, không quan tâm quan hệ",
+      "Chỉ dùng tình cảm, bỏ qua lợi ích và lập trường",
+      "Có lý là đúng sự thật, đúng nguyên tắc; có tình là gắn bó hữu nghị, nhân ái."
+    ],
+    [
+      "22-24",
+      "Hồ Chí Minh chủ trương đoàn kết với các dân tộc trên cơ sở nguyên tắc nào?",
+      "Bình đẳng, tôn trọng độc lập chủ quyền, cùng có lợi",
+      "Nước lớn quyết định thay nước nhỏ",
+      "Lấy sức mạnh áp đặt lên nhau",
+      "Đoàn kết nhưng can thiệp công việc nội bộ",
+      "Đoàn kết quốc tế phải trên cơ sở độc lập, tự chủ, tự lực tự cường và bình đẳng cùng có lợi."
+    ],
+    [
+      "24-26",
+      "Mối quan hệ giữa đại đoàn kết dân tộc và đoàn kết quốc tế là gì?",
+      "Đại đoàn kết dân tộc là nền tảng, đoàn kết quốc tế là sức mạnh quan trọng; hai mặt hỗ trợ nhau",
+      "Đoàn kết quốc tế thay thế đoàn kết dân tộc",
+      "Đại đoàn kết dân tộc cản trở đoàn kết quốc tế",
+      "Hai mặt hoàn toàn độc lập, không tác động",
+      "Phải kết hợp sức mạnh dân tộc với sức mạnh thời đại; nội lực là quyết định."
+    ],
+    [
+      "26-28",
+      "Theo Hồ Chí Minh, khẩu hiệu đoàn kết phù hợp là gì?",
+      "Đoàn kết, đoàn kết, đại đoàn kết; Thành công, thành công, đại thành công",
+      "Chia rẽ, chia rẽ, đại chia rẽ",
+      "Thỏa hiệp, thỏa hiệp, đại thỏa hiệp",
+      "Kỷ luật, kỷ luật, tuyệt đối kỷ luật",
+      "Hồ Chí Minh nêu nổi tiếng: “Đoàn kết, đoàn kết, đại đoàn kết - Thành công, thành công, đại thành công”."
+    ],
+    [
+      "28-30",
+      "Vì sao phải có lòng khoan dung trong đại đoàn kết dân tộc theo Hồ Chí Minh?",
+      "Để quy tụ mọi người yêu nước, cả những người từng lầm lỗi nhưng biết sửa chữa",
+      "Để bỏ qua mọi nguyên tắc đấu tranh",
+      "Để dung túng cho phản bội Tổ quốc",
+      "Để không phải phân biệt bạn thù",
+      "Hồ Chí Minh chủ trương “cầu đồng tồn dị”, lấy đại nghĩa thắng tiểu bất nhân, thu phục lòng người."
+    ],
+    [
+      "30-32",
+      "Trong đoàn kết quốc tế, Hồ Chí Minh nhấn mạnh nguyên tắc nào đối với việc đấu tranh chống kẻ thù chung?",
+      "Đoàn kết trên cơ sở mục tiêu chung, giữ vững độc lập tự chủ",
+      "Phụ thuộc hoàn toàn vào phong trào quốc tế",
+      "Từ bỏ lợi ích dân tộc để theo lợi ích quốc tế",
+      "Không hợp tác với bất kỳ lực lượng nào",
+      "Người chủ trương đoàn kết rộng rãi nhưng luôn giữ độc lập, tự chủ, tự lực tự cường."
+    ],
+    [
+      "32-34",
+      "Đối tượng cần đoàn kết trong Mặt trận dân tộc thống nhất theo Hồ Chí Minh được xác định dựa trên tiêu chí gì?",
+      "Yêu nước và chấp nhận chương trình chung của Mặt trận",
+      "Địa vị kinh tế cao",
+      "Trình độ học vấn đại học",
+      "Xuất thân quý tộc",
+      "Tiêu chí là lòng yêu nước và đồng thuận với mục tiêu chung vì độc lập dân tộc, hạnh phúc nhân dân."
+    ],
+    [
+      "34-36",
+      "Một nguyên tắc xử lý mâu thuẫn trong đoàn kết dân tộc theo Hồ Chí Minh là gì?",
+      "Cầu đồng tồn dị, lấy cái chung để hạn chế cái khác biệt",
+      "Đẩy mâu thuẫn lên đối kháng gay gắt",
+      "Trừng phạt tất cả ý kiến khác biệt",
+      "Chỉ chấp nhận một nhóm nhỏ đồng nhất tuyệt đối",
+      "Hồ Chí Minh vận dụng cầu đồng tồn dị để mở rộng khối đoàn kết."
+    ],
+    [
+      "20-22",
+      "Hồ Chí Minh chủ trương đoàn kết với phong trào cộng sản và công nhân quốc tế vì lý do gì?",
+      "Đó là lực lượng nòng cốt cho phong trào cách mạng thế giới, cùng mục tiêu chống chủ nghĩa đế quốc",
+      "Vì chỉ có phong trào này tồn tại",
+      "Vì muốn từ bỏ đoàn kết dân tộc",
+      "Vì để lệ thuộc vào một quốc gia",
+      "Phong trào cộng sản và công nhân quốc tế có quan hệ gắn bó với cách mạng Việt Nam trong đấu tranh chống đế quốc."
+    ]
+  ],
+  "tf": [
+    [
+      "2-4",
+      "Đại đoàn kết toàn dân tộc là chiến lược lâu dài, có ý nghĩa quyết định đối với thắng lợi của cách mạng Việt Nam.",
+      true,
+      "National great unity is a long-term strategy decisive for revolutionary success.",
+      "Đúng. Hồ Chí Minh xem đại đoàn kết là vấn đề sống còn, chiến lược."
+    ],
+    [
+      "4-8",
+      "Khối đại đoàn kết toàn dân tộc chỉ bao gồm giai cấp công nhân.",
+      false,
+      "It includes all patriotic Vietnamese people from all classes, ethnicities and religions.",
+      "Sai. Lực lượng đoàn kết là toàn thể nhân dân yêu nước, nền tảng là liên minh công - nông - trí thức."
+    ],
+    [
+      "8-10",
+      "Mặt trận dân tộc thống nhất là hình thức tổ chức của khối đại đoàn kết toàn dân tộc.",
+      true,
+      "The national united front is the organizational form of national great unity.",
+      "Đúng. Đây là hình thức tổ chức cơ bản theo tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "16-18",
+      "Đoàn kết quốc tế theo Hồ Chí Minh nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+      true,
+      "International solidarity combines national strength with the strength of the times.",
+      "Đúng. Đoàn kết quốc tế tạo thêm sức mạnh cho cách mạng Việt Nam."
+    ],
+    [
+      "20-22",
+      "Nguyên tắc “có lý, có tình” trong đoàn kết quốc tế đòi hỏi vừa giữ lập trường đúng đắn vừa có thái độ nhân ái, hữu nghị.",
+      true,
+      "Being reasonable and compassionate means principled firmness with friendship and humanity.",
+      "Đúng. Có lý là đúng đắn về nguyên tắc; có tình là đoàn kết, hữu nghị."
+    ],
+    [
+      "24-26",
+      "Đoàn kết quốc tế có thể thay thế hoàn toàn sức mạnh nội lực dân tộc.",
+      false,
+      "National strength is the foundation; international solidarity is important but cannot replace internal strength.",
+      "Sai. Đại đoàn kết dân tộc là gốc, đoàn kết quốc tế hỗ trợ; phải tự lực cánh sinh."
+    ],
+    [
+      "30-32",
+      "Trong đoàn kết quốc tế, Hồ Chí Minh luôn nhấn mạnh giữ vững độc lập, tự chủ, tự lực tự cường.",
+      true,
+      "Ho Chi Minh always stressed independence, self-reliance and autonomy in international solidarity.",
+      "Đúng. Đoàn kết nhưng không lệ thuộc, không đánh mất chủ quyền."
+    ],
+    [
+      "12-16",
+      "Xây dựng khối đại đoàn kết dân tộc cần tôn trọng lợi ích khác biệt chính đáng và lấy lợi ích chung làm điểm quy tụ.",
+      true,
+      "Building unity requires respecting legitimate different interests while gathering around common interests.",
+      "Đúng. Hồ Chí Minh chủ trương cầu đồng tồn dị, chăm lo lợi ích chính đáng của nhân dân."
+    ]
+  ],
+  "sa": [
+    [
+      "2-16",
+      "Trình bày tư tưởng Hồ Chí Minh về vai trò, lực lượng và nguyên tắc xây dựng khối đại đoàn kết toàn dân tộc.",
+      "Đại đoàn kết toàn dân tộc là chiến lược lâu dài, quyết định thắng lợi cách mạng. Lực lượng là toàn thể nhân dân yêu nước, nền tảng là liên minh công - nông - trí thức dưới sự lãnh đạo của Đảng. Hình thức tổ chức là Mặt trận dân tộc thống nhất, hoạt động theo hiệp thương dân chủ. Nguyên tắc/phương thức: tin dân, dựa vào dân, cầu đồng tồn dị, tôn trọng lợi ích khác biệt chính đáng, lấy lợi ích chung làm điểm quy tụ.",
+      [
+        "Nêu vai trò chiến lược/quyết định của đại đoàn kết",
+        "Nêu lực lượng và nền tảng công-nông-trí thức",
+        "Nêu Mặt trận dân tộc thống nhất và nguyên tắc hiệp thương dân chủ",
+        "Nêu phương thức: tin dân, cầu đồng tồn dị, lợi ích chung/rieng chính đáng"
+      ],
+      "Đại đoàn kết phải vừa rộng rãi vừa bền vững trên cơ sở mục tiêu chung."
+    ],
+    [
+      "16-26",
+      "Trình bày tư tưởng Hồ Chí Minh về đoàn kết quốc tế và mối quan hệ với đại đoàn kết dân tộc.",
+      "Hồ Chí Minh chủ trương đoàn kết với phong trào cộng sản và công nhân quốc tế, phong trào giải phóng dân tộc và các lực lượng tiến bộ, yêu chuộng hòa bình. Nguyên tắc: có lý, có tình; độc lập tự chủ, tự lực tự cánh sinh; bình đẳng, cùng có lợi. Đại đoàn kết dân tộc là yếu tố quyết định bên trong, đoàn kết quốc tế là sức mạnh thời đại; hai mặt kết hợp chặt chẽ.",
+      [
+        "Nêu các lực lượng đoàn kết quốc tế",
+        "Nêu nguyên tắc có lý có tình, độc lập tự chủ, bình đẳng cùng có lợi",
+        "Nêu vai trò kết hợp sức mạnh dân tộc với sức mạnh thời đại",
+        "Khẳng định nội lực dân tộc là gốc/quyết định"
+      ],
+      "Đoàn kết quốc tế rộng rãi nhưng không được đánh mất độc lập, tự chủ."
+    ],
+    [
+      "28-36",
+      "Vận dụng tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc trong giai đoạn hiện nay cần chú ý những điểm nào?",
+      "Cần củng cố khối đại đoàn kết trên nền tảng công - nông - trí thức dưới sự lãnh đạo của Đảng, mở rộng Mặt trận và các đoàn thể; phát huy dân chủ, chăm lo đời sống, bảo đảm lợi ích chính đáng của nhân dân; kiên quyết đấu tranh chống chia rẽ, cực đoan; đồng thời kết hợp đoàn kết dân tộc với đoàn kết quốc tế trên cơ sở độc lập, tự chủ.",
+      [
+        "Nêu củng cố nền tảng và mở rộng khối đoàn kết",
+        "Nêu chăm lo lợi ích, dân chủ, dân vận",
+        "Nêu chống chia rẽ, bảo đảm thống nhất trong đa dạng",
+        "Nêu kết hợp với đoàn kết quốc tế, giữ độc lập tự chủ"
+      ],
+      "Vận dụng phải bám nguyên tắc cầu đồng tồn dị, lấy lợi ích chung làm điểm quy tụ."
+    ]
+  ]
+}

@@ -1,82 +1,296 @@
-{"mcq":[
-["2,3","In the BIS chart (2013–2021, trillion USD), which instrument makes up the largest part of the derivatives market?","Swaps","Forwards","Futures","Options","Phần swap (màu cam) chiếm tỷ trọng lớn nhất mọi năm; futures nhỏ nhất."],
-["3","In the same BIS chart, which instrument has the SMALLEST outstanding amount?","Futures","Forwards","Options","Swaps","Futures (màu xám) là phần mỏng nhất trong các cột."],
-["4","A swap is:","an OTC agreement between two companies to exchange cash flows in the future","an exchange-traded agreement to deliver an asset on a single future date","an OTC agreement that gives one company the right to borrow at a fixed rate","an exchange-traded contract that is marked to market by a clearing house","Swap là thoả thuận OTC giữa hai công ty để trao đổi các dòng tiền trong tương lai."],
-["4","What does a swap agreement define?","The payment dates and how the cash flows are calculated","The exchange’s margin and the daily price limits","The delivery warehouse and the acceptable grades","The option premium and the exercise price","Hợp đồng quy định các ngày thanh toán và cách tính dòng tiền."],
-["5,6","The most common type of swap is:","the plain vanilla interest rate swap","the fixed-for-fixed currency swap","the commodity-for-equity swap","the forward-start credit swap","Phổ biến nhất là ‘plain vanilla’ interest rate swap: đổi lãi cố định lấy lãi thả nổi."],
-["6","In a plain vanilla interest rate swap, the two interest streams are calculated on:","the same notional principal for the same period","different principals in two different currencies","the market value of each party’s total assets","a principal that is delivered on the first day","Cùng một khoản gốc danh nghĩa, cùng thời hạn; một bên trả cố định, một bên trả thả nổi."],
-["7","The payer swap (buyer) is the party that:","pays the fixed rate and receives the floating rate","pays the floating rate and receives the fixed rate","pays both interest rates and receives a premium","receives both rates and pays back the principal","Payer swap (buyer): trả cố định, nhận thả nổi. Receiver swap (seller): nhận cố định, trả thả nổi."],
-["8","How are payments made in an interest rate swap?","Only net cash flows are exchanged, never the principal","The principal is exchanged at the start and the end","Gross interest is exchanged together with the principal","Only the floating payment is made, on a daily basis","Chỉ trao đổi dòng tiền ròng, không trao đổi gốc (khác currency swap)."],
-["9,10","In the Microsoft–Intel swap, Microsoft pays 5% fixed and receives 6-month LIBOR. Microsoft is the:","fixed-rate payer","floating-rate payer","receiver-swap party","financial intermediary","Microsoft trả cố định 5% → fixed-rate payer (payer swap); Intel là floating-rate payer."],
-["9,11","$100 million, 5% semiannual, LIBOR on 5 March 2017 is 4.2%. What is Microsoft’s net cash flow on 5 September 2017?","−$0.40 million","+$0.40 million","−$0.10 million","−$0.80 million","Lãi thả nổi dùng LIBOR đầu kỳ (4.2%): nhận 2.10, trả 2.50 → −0.40 triệu USD."],
-["11","LIBOR is 4.8% on 5 Sept 2017 and 5.3% on 5 March 2018. The floating cash flow Microsoft receives on 5 March 2018 is:","$2.40 million","$2.65 million","$2.50 million","$4.80 million","Dùng LIBOR đầu kỳ (05/09/2017 = 4.8%): 100 × 4.8%/2 = 2.40 triệu USD."],
-["11","LIBOR at the start of the last period (5 Sept 2019) is 5.9%. Microsoft’s net cash flow on 5 March 2020 is:","+$0.45 million","+$0.70 million","−$0.45 million","+$0.90 million","Nhận 100 × 5.9%/2 = 2.95, trả 2.50 → +0.45. LIBOR 6.4% ngày 05/03/2020 không dùng vì swap đã kết thúc."],
-["12","Compared with Microsoft, Intel’s net cash flow on each payment date is:","equal in size with the opposite sign","equal in size with the same sign","always positive, whatever LIBOR is","twice as large because it pays LIBOR","Hai bên có dòng tiền ròng đối nhau: Microsoft −0.40 thì Intel +0.40."],
-["13,14","A can borrow at 5.0% fixed or Euribor; B at 6.5% fixed or Euribor + 0.5%. B has a comparative advantage in:","floating, since it pays only 0.5% more there versus 1.5% in fixed","fixed, since it pays 1.5% more there versus only 0.5% in floating","both markets, because its credit rating is lower than that of A","neither market, because it pays more than A in both of them","A có lợi thế tuyệt đối ở cả hai, nhưng B kém ít hơn ở thả nổi (0.5% so với 1.5%) → B có lợi thế so sánh ở thả nổi."],
-["13,14","Which funding methods are available to A and B in the slide’s example?","Floating-rate bank loans or issuing 5-year fixed-rate bonds","Issuing new shares or borrowing from the central bank","Fixed-rate bank loans or issuing floating-rate certificates","Selling futures or writing options on their own bonds","Cách 1: vay ngân hàng 5 năm lãi thả nổi; cách 2: phát hành trái phiếu 5 năm lãi cố định; trả lãi 6 tháng/lần."],
-["14","Euribor is:","an average interbank rate calculated and published daily in Brussels","a policy rate set every month by the European Central Bank","the yield on 10-year bonds issued by European governments","the average deposit rate offered to households in London","Euribor: lãi suất bình quân liên ngân hàng, công bố hằng ngày lúc 11h tại Brussels từ báo giá của 43 ngân hàng châu Âu."],
-["15","What is Step 1 in setting up the comparative-advantage swap?","Each firm borrows where it has a comparative advantage","Each firm borrows directly the type of loan it wants","Both firms borrow at the floating rate from one bank","Both firms exchange principal at the spot exchange rate","Bước 1: mỗi bên vay ở nơi có lợi thế so sánh (A phát hành trái phiếu 5%, B vay Euribor + 0.5%)."],
-["16,17","A pays 5% to bondholders, receives 5.5% and pays Euribor under the swap. A’s net cost is:","Euribor − 0.5%","Euribor + 0.5%","Euribor","5.0% fixed","−5% + 5.5% − Euribor = −(Euribor − 0.5%). Rẻ hơn 0.5% so với vay thẳng Euribor."],
-["16,18","B pays Euribor + 0.5% to the bank, pays 5.5% and receives Euribor under the swap. B’s net cost and gain are:","6.0% fixed; gain 0.5%","6.5% fixed; gain 0.0%","5.5% fixed; gain 1.0%","6.0% fixed; gain 1.0%","−(Euribor + 0.5%) − 5.5% + Euribor = −6.0%. So với vay thẳng 6.5% → lợi 0.5%."],
-["19,20","The total gain from an interest rate swap arrangement equals:","|Δ fixed − Δ floating|","Δ fixed + Δ floating","Δ fixed × Δ floating","|Δ fixed| ÷ |Δ floating|","Tổng lợi ích = |Δfix − Δfloat| = |1.5 − 0.5| = 1%."],
-["20","What determines how the total gain is distributed between the parties?","Each party’s negotiating power","The size of the notional principal","The level of Euribor at maturity","The credit rating agency’s rules","Việc phân chia lợi ích phụ thuộc vào sức mạnh đàm phán của mỗi bên."],
-["21,22,23","With an intermediary, A receives 5.25% and pays Euribor; B pays 5.75% and receives Euribor. The intermediary earns:","0.50%","0.25%","1.00%","0.75%","Trung gian nhận 5.75%, trả 5.25%, Euribor triệt tiêu → 0.50%."],
-["21,22,23","In that intermediated swap (A’s bond 5%, B’s bank loan Euribor + 0.5%), the net rates of A and B are:","A: Euribor − 0.25%; B: 6.25%","A: Euribor − 0.50%; B: 6.00%","A: Euribor + 0.25%; B: 5.75%","A: Euribor − 0.25%; B: 6.00%","A: −5 + 5.25 − Euribor = −(Euribor − 0.25%). B: −(Euribor + 0.5) + Euribor − 5.75 = −6.25%. Mỗi bên lợi 0.25%, trung gian 0.5%, tổng 1%."],
-["24","A: 12% fixed, Euribor + 0.1%; B: 13.5% fixed, Euribor + 0.6%. The gain is shared equally with no intermediary. The final rates are:","A: Euribor − 0.4%; B: 13.0%","A: Euribor − 0.5%; B: 13.0%","A: Euribor + 0.1%; B: 12.5%","A: Euribor − 0.4%; B: 12.5%","Tổng lợi = 1.5 − 0.5 = 1.0% → mỗi bên 0.5%. A: Euribor + 0.1 − 0.5 = Euribor − 0.4%; B: 13.5 − 0.5 = 13.0%."],
-["25","A: 12% fixed, Euribor + 0.1%; B: 13.4% fixed, Euribor + 0.6%. The intermediary takes 0.1% and the rest is split equally. The gain of each company is:","0.40%","0.45%","0.50%","0.90%","Tổng = 1.4 − 0.5 = 0.9%; trừ 0.1% cho trung gian còn 0.8% → mỗi bên 0.4%."],
-["25","In that case (intermediary 0.1%, equal split), the final borrowing rates are:","A: Euribor − 0.3%; B: 13.0%","A: Euribor − 0.4%; B: 12.9%","A: Euribor + 0.1%; B: 13.0%","A: Euribor − 0.3%; B: 13.4%","A: Euribor + 0.1 − 0.4 = Euribor − 0.3%. B: 13.4 − 0.4 = 13.0%."],
-["26","Which applications of interest rate swaps are shown in the slides?","Managing rate risk by transforming an asset or a liability","Managing currency risk by exchanging loan principals","Speculating on stock prices by exchanging dividends","Reducing storage costs by exchanging physical goods","Ứng dụng: quản lý rủi ro lãi suất, chuyển đổi tài sản hoặc nợ (cố định ↔ thả nổi)."],
-["27","A bank has a 6-month floating loan (Euribor + 1%) funded by a 5-year fixed deposit at 8%. It suffers when:","interest rates fall","interest rates rise","Euribor stays constant","the deposit is repaid","Thu nhập thả nổi giảm khi lãi suất giảm trong khi chi phí cố định 8% → rủi ro lãi suất giảm."],
-["27,28","How does that bank hedge by transforming its liability?","Sell a swap: receive 8% fixed and pay Euribor − 1%","Buy a swap: pay 8% fixed and receive Euribor − 1%","Sell a swap: receive Euribor + 1% and pay 8% fixed","Buy a swap: pay Euribor + 1% and receive 10% fixed","Bán swap 5 năm: nhận 8% cố định, trả Euribor − 1% → nợ trở thành thả nổi, giảm duration của nợ."],
-["27,28","After that liability swap, the bank’s locked-in spread is:","2%","1%","0%","8%","Thu Euribor + 1%; chi ròng: 8% − 8% + (Euribor − 1%) = Euribor − 1% → chênh lệch 2% cố định."],
-["29","A bank has a 5-year fixed loan (10%) funded by a 6-month deposit at Euribor − 1%. Its risk is that:","interest rates rise, raising its funding cost","interest rates fall, lowering its loan income","the euro depreciates against other currencies","the depositor withdraws the notional principal","Lãi cho vay cố định, chi phí vốn thả nổi → lỗ khi lãi suất tăng."],
-["29,30","How does that bank hedge by transforming its asset?","Buy a swap: pay 8% fixed and receive Euribor − 1%","Sell a swap: receive 8% fixed and pay Euribor − 1%","Buy a swap: pay Euribor − 1% and receive 8% fixed","Sell a swap: receive 10% fixed and pay 8% fixed","Mua swap: trả 8% cố định, nhận Euribor − 1% → tài sản trở thành thả nổi, giảm duration tài sản. Chênh lệch khoá: 10% − 8% = 2%."],
-["28,30","In duration terms, the two hedges in the slides aim to reduce:","liability duration in one case and asset duration in the other","asset duration in both cases, by receiving the fixed rate","liability duration in both cases, by paying the fixed rate","neither duration, since only the principal is exchanged","Nợ dài hạn cố định → giảm duration nợ (bán swap); tài sản dài hạn cố định → giảm duration tài sản (mua swap)."],
-["31,32","In a currency swap, the principal amounts are usually:","exchanged at the beginning and at the end of the swap","never exchanged, because they are only notional","exchanged only at the end, at the future spot rate","exchanged on each interest payment date in full","Khác với interest rate swap, currency swap thường trao đổi gốc ở đầu kỳ và cuối kỳ."],
-["32","How are the principal amounts in a currency swap chosen?","To be roughly equal at the exchange rate at initiation","To be roughly equal at the exchange rate at maturity","To give a premium to the party with the lower rating","To match the total assets of the two companies","Hai khoản gốc xấp xỉ tương đương theo tỷ giá tại thời điểm bắt đầu swap."],
-["33","IBM pays 5% in sterling and receives 6% in dollars on £10 million and $15 million. Each year IBM:","pays £0.5 million and receives $0.9 million","pays $0.9 million and receives £0.5 million","pays £0.6 million and receives $0.75 million","pays £0.5 million and receives $0.75 million","5% × £10m = £0.5m (trả); 6% × $15m = $0.9m (nhận)."],
-["32,33","At the START of the IBM–BP swap, which principal does IBM pay out?","$15 million, receiving £10 million","£10 million, receiving $15 million","No principal, since it is notional","Both principals, paid to the bank","IBM trả lãi bảng Anh nên đầu kỳ nhận £10m và giao $15m; cuối kỳ trao đổi ngược lại."],
-["34","GM: USD 5.0%, AUD 12.6%. Qantas: USD 7.0%, AUD 13.0%. The total gain available from a currency swap is:","1.6%","2.4%","2.0%","0.4%","Chênh USD = 2.0%, chênh AUD = 0.4% → 2.0 − 0.4 = 1.6%."],
-["34,35","In that example, each company should first borrow:","GM in USD at 5.0%, Qantas in AUD at 13.0%","GM in AUD at 12.6%, Qantas in USD at 7.0%","GM in USD at 5.0%, Qantas in USD at 7.0%","GM in AUD at 12.6%, Qantas in AUD at 13.0%","GM có lợi thế so sánh ở USD, Qantas ở AUD, dù nhu cầu của họ ngược lại."],
-["35","The financial institution charges 0.2% and the remaining gain is shared equally. Each company gains:","0.7%","0.8%","1.4%","0.6%","(1.6% − 0.2%)/2 = 0.7%."],
-["35,36","After the swap, the effective borrowing costs are:","GM: AUD 11.9%; Qantas: USD 6.3%","GM: AUD 12.6%; Qantas: USD 7.0%","GM: USD 6.3%; Qantas: AUD 11.9%","GM: AUD 11.7%; Qantas: USD 6.1%","GM: 12.6 − 0.7 = 11.9% AUD; Qantas: 7.0 − 0.7 = 6.3% USD."],
-["36","What is the financial institution’s position in the GM–Qantas swap?","It gains 1.3% in USD and loses 1.1% in AUD, bearing FX risk","It gains 1.1% in AUD and loses 1.3% in USD, bearing FX risk","It gains 0.2% in USD only, so it bears no FX risk at all","It gains 0.7% in each currency, so it bears no FX risk","USD: nhận 6.3 − trả 5 = +1.3%; AUD: nhận 11.9 − trả 13 = −1.1%. Ròng 0.2% nhưng khác đồng tiền → chịu rủi ro tỷ giá."],
-["37","What can a currency swap be used for?","Transforming a loan in one currency into a loan in another","Transforming equity in one firm into a bond of another firm","Eliminating the storage cost of a commodity inventory","Converting an American option into a European option","Currency swap chuyển khoản vay từ đồng tiền này sang đồng tiền khác và phòng ngừa rủi ro tỷ giá khi lệch đồng tiền trên bảng cân đối."],
-["37,38","An American bank has fixed-rate USD loans funded by £50 million deposits (10%, 4 years). Its risk is:","sterling appreciation against the dollar","sterling depreciation against the dollar","dollar appreciation against sterling","a rise in the Euribor reference rate","Nợ bằng GBP, tài sản bằng USD → GBP tăng giá làm chi phí trả nợ tăng."],
-["38","Which currency swap hedges that bank (USD loans, GBP deposits)?","Receive GBP interest and principal, pay USD","Pay GBP interest and principal, receive USD","Receive floating USD and pay fixed USD","Pay GBP and receive GBP at another rate","Cần nhận GBP để trả người gửi tiền và trả USD từ khoản cho vay → nợ GBP được chuyển thành nợ USD."],
-["39","An American bank has GBP loans funded by $100 million deposits (10%, 4 years). It should enter a swap to:","pay GBP and receive USD, hedging sterling depreciation","receive GBP and pay USD, hedging sterling depreciation","pay GBP and receive USD, hedging sterling appreciation","receive USD and pay USD, hedging lower interest rates","Tài sản GBP, nợ USD → lo GBP giảm giá → trả GBP (từ khoản vay) và nhận USD (để trả tiền gửi)."]
-],"tf":[
-["3","According to the BIS chart, futures are the largest segment of the derivatives market.",false,"Swaps are by far the largest segment; futures are the smallest.","Sai. Swap lớn nhất, futures nhỏ nhất."],
-["4","Swaps are over-the-counter agreements.",true,"They are negotiated between two companies, not on an exchange.","Đúng. Swap được thoả thuận OTC giữa hai công ty."],
-["6,8","In a plain vanilla interest rate swap the notional principal is exchanged at maturity.",false,"The principal is only used to compute interest; only net cash flows are exchanged.","Sai. Gốc chỉ là danh nghĩa để tính lãi; chỉ trao đổi dòng tiền ròng."],
-["7","The buyer of an interest rate swap pays the fixed rate.",true,"The buyer (payer swap) pays fixed and receives floating.","Đúng. Bên mua (payer swap) trả cố định, nhận thả nổi."],
-["7","The receiver-swap party benefits when floating rates rise.",false,"It pays floating and receives fixed, so rising floating rates increase its payments.","Sai. Bên này trả thả nổi, nhận cố định nên lãi suất tăng là bất lợi."],
-["11","The floating payment in the Microsoft–Intel swap uses LIBOR observed at the start of each period.",true,"The payment on 5 Sept 2017 uses the 4.2% LIBOR of 5 March 2017.","Đúng. Khoản trả 05/09/2017 dùng LIBOR 4.2% ngày 05/03/2017."],
-["11,12","On 5 March 2018 the net cash flow is +$0.10 million for Microsoft.",false,"LIBOR was 4.8%: Microsoft receives 2.40 and pays 2.50, so its net is −$0.10 million (Intel gets +0.10).","Sai. Nhận 2.40, trả 2.50 → −0.10 triệu (Intel mới là +0.10)."],
-["14","A company with worse rates in both markets cannot benefit from a swap.",false,"What matters is comparative advantage: B still gains because its disadvantage is smaller in floating.","Sai. Quan trọng là lợi thế so sánh: B vẫn có lợi vì chênh lệch ở thả nổi nhỏ hơn."],
-["20","If the fixed-rate and floating-rate differences between two firms are equal, there is no gain from a swap.",true,"The total gain is |Δ fixed − Δ floating| = 0.","Đúng. Tổng lợi ích |Δfix − Δfloat| = 0."],
-["21","A financial intermediary in a swap increases the total gain available to the two companies.",false,"The total stays at 1%; the intermediary takes part of it, leaving less for A and B.","Sai. Tổng vẫn 1%; trung gian lấy một phần nên A và B còn ít hơn."],
-["27,28","A bank with floating-rate assets and long-term fixed-rate deposits can hedge by receiving fixed and paying floating.",true,"This turns the fixed deposit into a floating liability that matches the assets.","Đúng. Biến tiền gửi cố định thành nợ thả nổi, khớp với tài sản."],
-["29,30","A bank with fixed-rate loans and floating-rate deposits should sell a swap (receive fixed, pay floating).",false,"It should buy a swap (pay fixed, receive floating) to turn the loan into a floating-rate asset.","Sai. Phải mua swap (trả cố định, nhận thả nổi) để biến khoản cho vay thành tài sản thả nổi."],
-["32","In a currency swap, principals are usually exchanged both at the start and at the end.",true,"This differs from an interest rate swap, in which the principal is never exchanged.","Đúng. Khác với interest rate swap không trao đổi gốc."],
-["33","In the IBM–BP swap, IBM receives interest in sterling.",false,"IBM pays 5% in sterling and receives 6% in dollars.","Sai. IBM trả 5% bảng Anh và nhận 6% USD."],
-["35","In the slide’s example, General Motors borrows AUD directly because it needs AUD.",false,"It borrows USD at 5%, where it has a comparative advantage, then swaps into AUD.","Sai. GM vay USD 5% (lợi thế so sánh) rồi hoán đổi sang AUD."],
-["36","The financial institution between GM and Qantas is exposed to exchange rate risk.",true,"It earns 1.3% in USD but loses 1.1% in AUD, so its net margin depends on the exchange rate.","Đúng. Lãi 1.3% bằng USD nhưng lỗ 1.1% bằng AUD."],
-["39","An American bank with GBP loans and USD deposits loses if sterling depreciates.",true,"Its GBP receipts are worth fewer dollars while its liabilities are fixed in USD.","Đúng. Tiền thu GBP quy ra ít USD hơn trong khi nợ cố định bằng USD."],
-["27","A bank with floating-rate loans and 5-year fixed-rate deposits is exposed to falling interest rates.",true,"Its income falls with Euribor while its deposit cost stays fixed.","Đúng. Lãi thu giảm theo Euribor trong khi chi phí cố định."],
-["29,30","A bank with 5-year fixed-rate loans and floating-rate deposits should receive fixed and pay floating in a swap.",false,"It should pay fixed and receive floating, so that the floating receipts match its floating deposit cost.","Sai. Phải trả cố định, nhận thả nổi."],
-["14,20","A can borrow at 5% fixed or at Euribor, and B at 6.5% fixed or at Euribor + 0.5%. The total gain available from a swap is 1%.",true,"Total gain = |Δ fixed − Δ floating| = |1.5% − 0.5%| = 1%.","Đúng. |1,5% − 0,5%| = 1%."],
-["38","An American bank with USD loans funded by GBP deposits loses if sterling appreciates.",true,"Its GBP liabilities cost more dollars while its asset income is fixed in USD.","Đúng. Nợ GBP, GBP tăng giá thì phải tốn nhiều USD hơn."],
-["37","A Vietnamese firm with a 5-year USD loan and revenue in VND can use a currency swap in which it receives USD and pays VND.",true,"The USD received covers the loan payments, turning the debt into a VND debt that matches its revenue.","Đúng. Nhận USD để trả nợ, trả VND từ doanh thu."],
-["32","In a currency swap used to turn a USD loan into an AUD loan, only the interest payments are swapped, never the principal.",false,"In a currency swap the principal amounts are usually exchanged at the beginning and at the end.","Sai. Currency swap thường trao đổi cả gốc đầu kỳ và cuối kỳ."]
-],"sa":[
-["27,28","A bank's loans earn Euribor + 1% (reset every 6 months) and are funded by 5-year deposits at a fixed 8%. A 5-year swap exchanging 8% fixed for Euribor − 1% is available. What risk does it face, and what can it do to hedge this risk?","Risk: interest rate risk – if Euribor falls, loan income falls while the deposit cost stays at 8%.\nHedge: SELL a 5-year swap (receiver swap): receive fixed 8%, pay floating Euribor − 1%, every 6 months.\nResult: net margin = (Euribor + 1%) − 8% + 8% − (Euribor − 1%) = 2%, fixed. The liability has been transformed into a floating one.",["Rủi ro: lãi suất (Euribor) GIẢM","Bán swap: nhận cố định 8%, trả Euribor − 1%","Biên lãi ròng cố định 2%","Nêu: đã chuyển nguồn vốn cố định thành thả nổi"],"Tài sản thả nổi, nợ cố định → sợ lãi giảm → nhận cố định, trả thả nổi."],
-["29,30","A bank has 5-year loans at a fixed 10% funded by deposits at Euribor − 1% (reset every 6 months). A 5-year swap exchanging 8% fixed for Euribor − 1% is available. What risk does it face, and what can it do to hedge this risk?","Risk: interest rate risk – if Euribor rises, the deposit cost rises while loan income stays at 10%.\nHedge: BUY a 5-year swap (payer swap): pay fixed 8%, receive floating Euribor − 1%, every 6 months.\nResult: net margin = 10% − (Euribor − 1%) − 8% + (Euribor − 1%) = 2%, fixed. The asset has been transformed into a floating one.",["Rủi ro: lãi suất (Euribor) TĂNG","Mua swap: trả cố định 8%, nhận Euribor − 1%","Biên lãi ròng cố định 2%","Nêu: đã chuyển tài sản cố định thành thả nổi"],"Tài sản cố định, nợ thả nổi → sợ lãi tăng → trả cố định, nhận thả nổi."],
-["13,14,15,16,17,18,20","A can borrow at 5% fixed or at Euribor; B can borrow at 6.5% fixed or at Euribor + 0.5%. A wants a floating-rate loan and B a fixed-rate loan. How can they use a swap to lower their costs? Show the net rates.","Total gain = |1.5% − 0.5%| = 1%.\nStep 1: each borrows where it has a comparative advantage: A at 5% fixed, B at Euribor + 0.5%.\nStep 2: swap – A receives 5.5% fixed and pays Euribor to B.\nResult: A pays Euribor − 0.5% and B pays 6% fixed; each gains 0.5%.",["Tổng lợi ích 1%","A vay cố định 5%, B vay thả nổi Euribor + 0,5%","Swap: A nhận 5,5% cố định, trả Euribor","A trả Euribor − 0,5%; B trả 6%"],"Mỗi bên vay ở thị trường mình có lợi thế so sánh rồi hoán đổi."],
-["24","A and B are offered fixed rates of 12% and 13.5% and floating rates of Euribor + 0.1% and Euribor + 0.6%. A wants floating and B wants fixed. Design a swap with no intermediary that shares the gain equally.","Total gain = |(13.5% − 12%) − (0.6% − 0.1%)| = 1%, so 0.5% each.\nA borrows fixed at 12%; B borrows at Euribor + 0.6%.\nSwap: B pays A 12.4% fixed and A pays B Euribor.\nResult: A pays 12% − 12.4% + Euribor = Euribor − 0.4%; B pays Euribor + 0.6% + 12.4% − Euribor = 13%.",["Tổng lợi ích 1%, mỗi bên 0,5%","A vay cố định 12%, B vay thả nổi","Swap: B trả A 12,4%, A trả Euribor","A trả Euribor − 0,4%; B trả 13%"],"Kiểm tra: mỗi bên rẻ hơn đúng 0,5% so với tự vay loại mình muốn."],
-["21,25","A and B are offered fixed rates of 12% and 13.4% and floating rates of Euribor + 0.1% and Euribor + 0.6%. A wants floating, B wants fixed. A financial intermediary takes 0.1% a year. Design a swap equally attractive to both.","Total gain = |(13.4% − 12%) − (0.6% − 0.1%)| = 0.9%; after the 0.1% fee, 0.8% remains, so 0.4% each.\nA borrows fixed at 12%; B borrows at Euribor + 0.6%.\nSwaps: A receives 12.3% from the intermediary and pays Euribor; B pays the intermediary 12.4% and receives Euribor.\nResult: A pays Euribor − 0.3%, B pays 13%, the intermediary earns 0.1%.",["Tổng lợi ích 0,9%, trừ phí còn 0,8%","Mỗi bên 0,4%","A nhận 12,3%; B trả 12,4% (trung gian hưởng 0,1%)","A trả Euribor − 0,3%; B trả 13%"],"Phí trung gian trừ vào tổng lợi ích trước khi chia."],
-["38,37","An American bank has a fixed-rate USD loan funded by a GBP 50 million deposit (fixed 10% a year, 4 years). What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – currency mismatch: if sterling appreciates, the GBP interest and principal cost more dollars while the loan income is fixed in USD.\nHedge: a 4-year currency swap in which the bank RECEIVES sterling (interest and principal on GBP 50 million) and PAYS US dollars at a fixed rate.\nResult: the GBP received pays the depositors, so the liability is effectively in USD.",["Rủi ro tỷ giá: GBP TĂNG giá","Nêu sự lệch đồng tiền giữa tài sản và nợ","Currency swap: nhận GBP (lãi và gốc), trả USD","Kết quả: nghĩa vụ trở thành nợ USD"],"Nợ bằng GBP → trong swap phải NHẬN GBP."],
-["39,37","An American bank has a fixed-rate GBP loan funded by a USD 100 million deposit (fixed 10% a year, 4 years). What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – if sterling depreciates, the GBP interest and principal received are worth fewer dollars while the deposit must be repaid in USD.\nHedge: a 4-year currency swap in which the bank PAYS sterling (interest and principal) and RECEIVES US dollars at a fixed rate.\nResult: the asset is transformed into a USD asset that matches the USD liability.",["Rủi ro tỷ giá: GBP GIẢM giá","Thu GBP nhưng phải trả USD","Currency swap: trả GBP, nhận USD","Kết quả: tài sản trở thành tài sản USD"],"Tài sản bằng GBP → trong swap phải TRẢ GBP."],
-["34,35,36","General Motors wants to borrow AUD and Qantas wants to borrow USD. GM is offered USD 5.0% and AUD 12.6%; Qantas is offered USD 7.0% and AUD 13.0%. A financial institution charges 0.2%. How can they use a currency swap, and what does each pay?","Total gain = |(7.0 − 5.0) − (13.0 − 12.6)| = 1.6%; after the 0.2% fee, 1.4% is shared, 0.7% each.\nGM borrows USD at 5% and Qantas borrows AUD at 13% (comparative advantage).\nThrough currency swaps with the institution, GM ends up paying 11.9% in AUD and Qantas 6.3% in USD.\nThe institution earns 1.3% in USD and loses 1.1% in AUD, so it bears the exchange rate risk.",["Tổng lợi ích 1,6%, mỗi bên 0,7%","GM vay USD 5%, Qantas vay AUD 13%","GM trả AUD 11,9%; Qantas trả USD 6,3%","Trung gian chịu rủi ro tỷ giá"],"12,6 − 0,7 = 11,9 và 7,0 − 0,7 = 6,3."],
-["32,37","A Vietnamese company borrows USD 10 million for 5 years at a fixed rate, but all its revenue is in VND. What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – if the USD appreciates against the VND, interest and principal cost more VND.\nHedge: a 5-year currency swap: at the start pay the USD principal and receive VND; during the life pay fixed VND interest and receive fixed USD interest; at maturity pay VND principal and receive USD principal.\nResult: the USD loan is transformed into a VND loan, matching the revenue.",["Rủi ro tỷ giá: USD TĂNG giá","Dùng currency swap: nhận USD, trả VND","Nêu trao đổi cả gốc đầu kỳ và cuối kỳ","Kết quả: khoản vay thành vay VND, khớp doanh thu"],"Lệch đồng tiền giữa doanh thu và nợ → currency swap."]
-]}
+{
+  "mcq": [
+    [
+      "2-5",
+      "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là sự kết hợp của các nhân tố nào?",
+      "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
+      "Chủ nghĩa tư bản với phong trào nông dân tự phát",
+      "Phong trào phong kiến với phong trào cải lương",
+      "Chủ nghĩa thực dân với phong trào công nhân",
+      "Hồ Chí Minh nêu quy luật ra đời Đảng: chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước."
+    ],
+    [
+      "5-7",
+      "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng của ai?",
+      "Đảng của giai cấp công nhân, của nhân dân lao động và của dân tộc Việt Nam",
+      "Đảng của một tầng lớp địa chủ",
+      "Đảng của giới chủ tư bản bản xứ",
+      "Đảng chỉ đại diện cho trí thức thành thị",
+      "Hồ Chí Minh khẳng định Đảng là Đảng của giai cấp công nhân, đồng thời của nhân dân lao động và của dân tộc."
+    ],
+    [
+      "7-9",
+      "Mục đích hoạt động của Đảng theo tư tưởng Hồ Chí Minh là gì?",
+      "Lãnh đạo cách mạng giải phóng dân tộc, xây dựng CNXH, vì lợi ích của Tổ quốc và nhân dân",
+      "Mưu lợi ích cho một nhóm đảng viên",
+      "Duy trì địa vị đặc quyền của cán bộ",
+      "Tìm kiếm lợi ích riêng cho giai cấp thống trị mới",
+      "Đảng không có lợi ích riêng ngoài lợi ích của Tổ quốc và nhân dân."
+    ],
+    [
+      "9-11",
+      "Theo Hồ Chí Minh, Đảng cầm quyền phải làm gì để giữ vững vai trò lãnh đạo?",
+      "Giữ Đảng thật trong sạch, vững mạnh; chống quan liêu, tham ô, lãng phí",
+      "Tăng cường đặc quyền đặc lợi cho đảng viên",
+      "Tách Đảng ra khỏi quần chúng nhân dân",
+      "Chỉ chú trọng tuyên truyền mà không cần tự chỉnh đốn",
+      "Hồ Chí Minh đặc biệt coi trọng xây dựng Đảng trong sạch, vững mạnh khi Đảng cầm quyền."
+    ],
+    [
+      "11-13",
+      "Tư tưởng Hồ Chí Minh về “Đảng là đạo đức, là văn minh” hàm ý điều gì?",
+      "Đảng phải tiêu biểu cho đạo đức, trí tuệ, văn minh của dân tộc; hoạt động vì lợi ích nhân dân",
+      "Đảng chỉ cần có tổ chức chặt chẽ, không cần đạo đức",
+      "Đảng được phép đứng trên dân tộc",
+      "Đảng chỉ chú trọng hình thức lễ nghi",
+      "Đảng là đạo đức, là văn minh nghĩa là đội tiên phong tiêu biểu về đạo đức và văn minh, vì dân vì nước."
+    ],
+    [
+      "13-15",
+      "Nguyên tắc tổ chức cơ bản của Đảng theo Hồ Chí Minh là gì?",
+      "Tập trung dân chủ",
+      "Tự do tuyệt đối không kỷ luật",
+      "Tập quyền quan liêu",
+      "Phân tán, không thống nhất",
+      "Nguyên tắc tổ chức nền tảng của Đảng là tập trung dân chủ."
+    ],
+    [
+      "15-17",
+      "Theo Hồ Chí Minh, tự phê bình và phê bình là gì đối với Đảng?",
+      "Quy luật phát triển và là vũ khí sắc bén để làm Đảng trong sạch, vững mạnh",
+      "Biện pháp chỉ dùng để xử lý kỷ luật",
+      "Hình thức gây chia rẽ nội bộ",
+      "Việc làm không cần thiết khi Đảng đã cầm quyền",
+      "Hồ Chí Minh coi tự phê bình và phê bình là việc cần thường xuyên như mỗi ngày phải rửa mặt."
+    ],
+    [
+      "17-19",
+      "Theo Hồ Chí Minh, công tác cán bộ có vị trí như thế nào?",
+      "Cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại đều do cán bộ tốt hoặc kém”",
+      "Cán bộ không ảnh hưởng đến kết quả công việc",
+      "Cán bộ chỉ là người thực hiện thủ tục hành chính",
+      "Cán bộ chỉ cần lý thuyết, không cần thực tiễn",
+      "Hồ Chí Minh nhấn mạnh cán bộ là gốc của mọi công việc."
+    ],
+    [
+      "20-23",
+      "Theo Hồ Chí Minh, Nhà nước của nhân dân nghĩa là gì?",
+      "Nhà nước do nhân dân lập ra, quyền lực thuộc về nhân dân",
+      "Nhà nước do thiểu số thống trị",
+      "Nhà nước chỉ phục vụ giới chủ",
+      "Nhà nước đứng trên nhân dân và không chịu kiểm soát",
+      "Nhà nước của nhân dân là nhà nước mà mọi quyền lực thuộc về nhân dân."
+    ],
+    [
+      "23-25",
+      "Theo Hồ Chí Minh, Nhà nước do nhân dân có nghĩa là gì?",
+      "Nhân dân là chủ, Nhà nước là đầy tớ trung thành của nhân dân, do dân bầu ra",
+      "Nhà nước tự phong quyền lực, không cần dân bầu",
+      "Chỉ cán bộ mới có quyền quyết định mọi vấn đề",
+      "Nhân dân chỉ có nghĩa vụ, không có quyền",
+      "Nhà nước do nhân dân: dân bầu ra, dân có quyền kiểm soát, bãi miễn đại biểu không xứng đáng."
+    ],
+    [
+      "25-27",
+      "Theo Hồ Chí Minh, Nhà nước vì nhân dân nghĩa là gì?",
+      "Nhà nước phục vụ lợi ích và quyền lợi của nhân dân, không có đặc quyền đặc lợi",
+      "Nhà nước ưu tiên lợi ích của quan lại",
+      "Nhà nước chỉ bảo vệ quyền lợi của người giàu",
+      "Nhà nước hoạt động vì mục tiêu đối ngoại là chính",
+      "Nhà nước vì dân là phục vụ nhân dân, chăm lo đời sống, không đặc quyền đặc lợi."
+    ],
+    [
+      "27-30",
+      "Nhà nước pháp quyền theo Hồ Chí Minh có đặc điểm nào?",
+      "Quản lý xã hội bằng Hiến pháp và pháp luật, mọi người đều bình đẳng trước pháp luật",
+      "Quản lý bằng mệnh lệnh tùy tiện của cá nhân",
+      "Pháp luật chỉ áp dụng cho nhân dân, không áp dụng cho cán bộ",
+      "Nhà nước đứng trên pháp luật",
+      "Hồ Chí Minh chủ trương nhà nước hợp hiến, hợp pháp; thượng tôn pháp luật."
+    ],
+    [
+      "30-32",
+      "Theo Hồ Chí Minh, để xây dựng Nhà nước pháp quyền cần làm gì?",
+      "Xây dựng pháp luật dân chủ, nghiêm minh; giáo dục pháp luật cho nhân dân",
+      "Ban hành thật nhiều luật nhưng không cần thực thi",
+      "Để cán bộ tự quyết theo cảm tính",
+      "Giảm quyền giám sát của nhân dân đối với Nhà nước",
+      "Cần hoàn thiện pháp luật, tổ chức thực thi nghiêm minh, nâng cao ý thức pháp luật."
+    ],
+    [
+      "32-35",
+      "Hồ Chí Minh coi những tiêu cực nào là “giặc nội xâm”?",
+      "Tham ô, lãng phí, quan liêu",
+      "Thiếu hụt tài nguyên thiên nhiên",
+      "Khó khăn do thiên tai",
+      "Sự khác biệt văn hóa vùng miền",
+      "Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là giặc nội xâm, nguy hiểm như giặc ngoại xâm."
+    ],
+    [
+      "35-37",
+      "Theo Hồ Chí Minh, biện pháp chống tham ô, lãng phí, quan liêu là gì?",
+      "Nâng cao đạo đức cán bộ, hoàn thiện pháp luật, phát huy dân chủ và kiểm soát của nhân dân",
+      "Giấu kín sai phạm để giữ uy tín",
+      "Chỉ xử lý người dân, không xử lý cán bộ",
+      "Bỏ qua kiểm soát để cán bộ tự do hành động",
+      "Người nhấn mạnh phòng ngừa bằng giáo dục đạo đức, đồng thời xử lý nghiêm minh, tăng cường kiểm soát."
+    ],
+    [
+      "38-40",
+      "Mối quan hệ giữa Đảng và Nhà nước theo tư tưởng Hồ Chí Minh là gì?",
+      "Đảng lãnh đạo bằng đường lối, chủ trương; Nhà nước quản lý bằng pháp luật, chính sách; cả hai vì nhân dân",
+      "Đảng thay thế hoàn toàn Nhà nước trong mọi việc hành chính",
+      "Nhà nước lãnh đạo Đảng",
+      "Đảng và Nhà nước đứng trên nhân dân",
+      "Đảng lãnh đạo, Nhà nước quản lý; phương thức lãnh đạo phải phù hợp, không bao biện làm thay."
+    ],
+    [
+      "40-42",
+      "Yêu cầu vận dụng tư tưởng Hồ Chí Minh về Đảng cầm quyền hiện nay là gì?",
+      "Xây dựng Đảng trong sạch, vững mạnh, gắn bó với nhân dân, chống suy thoái",
+      "Giảm vai trò tự phê bình của Đảng",
+      "Nới lỏng kỷ luật và trách nhiệm cán bộ",
+      "Tách Đảng khỏi kiểm soát của nhân dân",
+      "Phải tiếp tục xây dựng, chỉnh đốn Đảng, phòng chống tham nhũng, suy thoái, nâng cao năng lực lãnh đạo."
+    ],
+    [
+      "42-45",
+      "Theo Hồ Chí Minh, kiểm soát quyền lực nhà nước có ý nghĩa gì?",
+      "Bảo đảm Nhà nước thật sự của dân, do dân, vì dân, phòng chống lạm quyền",
+      "Làm giảm hiệu lực quản lý của Nhà nước",
+      "Chỉ gây cản trở hoạt động của cán bộ",
+      "Không cần thiết trong nhà nước dân chủ",
+      "Kiểm soát quyền lực giúp ngăn tha hóa, bảo đảm quyền lực thuộc về nhân dân."
+    ],
+    [
+      "25-28",
+      "Một biểu hiện của Nhà nước vì dân theo Hồ Chí Minh là gì?",
+      "Cán bộ phải gần dân, trọng dân, hiểu dân, học dân và chịu trách nhiệm trước dân",
+      "Cán bộ được hưởng đặc quyền đặc lợi",
+      "Cán bộ xa rời đời sống nhân dân",
+      "Cán bộ chỉ lo báo cáo, không giải quyết việc dân",
+      "Hồ Chí Minh yêu cầu cán bộ là đầy tớ của dân, phải hết lòng phục vụ nhân dân."
+    ],
+    [
+      "20-22",
+      "Theo Hồ Chí Minh, bản chất giai cấp công nhân của Nhà nước được thể hiện ở đâu?",
+      "Ở việc Nhà nước do Đảng Cộng sản lãnh đạo và trung thành với lợi ích của giai cấp công nhân, nhân dân lao động",
+      "Ở việc Nhà nước đứng ngoài mọi lợi ích giai cấp",
+      "Ở việc Nhà nước chỉ phục vụ lợi ích tư sản",
+      "Ở việc Nhà nước không cần vai trò lãnh đạo của Đảng",
+      "Nhà nước ta mang bản chất giai cấp công nhân nhưng đồng thời có tính nhân dân và tính dân tộc sâu sắc."
+    ],
+    [
+      "44-46",
+      "Một yêu cầu vận dụng tư tưởng Hồ Chí Minh về Nhà nước hiện nay là gì?",
+      "Hoàn thiện Nhà nước pháp quyền XHCN, kiểm soát quyền lực, phòng chống tham nhũng",
+      "Tăng đặc quyền cho cán bộ nhà nước",
+      "Giảm sự tham gia của nhân dân",
+      "Buông lỏng kỷ luật, kỷ cương",
+      "Vận dụng tư tưởng Hồ Chí Minh đòi hỏi xây dựng Nhà nước pháp quyền trong sạch, vững mạnh, kiểm soát quyền lực."
+    ]
+  ],
+  "tf": [
+    [
+      "2-5",
+      "Đảng Cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước.",
+      true,
+      "The Party was born from combining Marxism-Leninism with the workers' movement and patriotic movement.",
+      "Đúng. Đây là công thức tổng quát theo tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "9-11",
+      "Theo Hồ Chí Minh, khi Đảng cầm quyền vẫn phải giữ mình trong sạch, vững mạnh, chống quan liêu, tham ô, lãng phí.",
+      true,
+      "A ruling Party must remain pure and strong, fighting bureaucracy, embezzlement and waste.",
+      "Đúng. Hồ Chí Minh đặc biệt cảnh báo các nguy cơ khi Đảng cầm quyền."
+    ],
+    [
+      "13-15",
+      "Nguyên tắc tập trung dân chủ là nguyên tắc tổ chức cơ bản của Đảng Cộng sản Việt Nam.",
+      true,
+      "Democratic centralism is the Party's fundamental organizational principle.",
+      "Đúng. Hồ Chí Minh nhấn mạnh tập trung dân chủ trong xây dựng Đảng."
+    ],
+    [
+      "20-25",
+      "Nhà nước của nhân dân, do nhân dân, vì nhân dân là nhà nước có mọi quyền lực thuộc về nhân dân và phục vụ nhân dân.",
+      true,
+      "A state of, by and for the people means power belongs to the people and serves the people.",
+      "Đúng. Đây là nội dung cốt lõi tư tưởng Hồ Chí Minh về Nhà nước."
+    ],
+    [
+      "27-30",
+      "Nhà nước pháp quyền theo Hồ Chí Minh là nhà nước quản lý xã hội bằng pháp luật và bảo đảm mọi người bình đẳng trước pháp luật.",
+      true,
+      "A rule-of-law state governs by law and ensures equality before the law.",
+      "Đúng. Hồ Chí Minh đề cao quản lý bằng Hiến pháp, pháp luật."
+    ],
+    [
+      "32-35",
+      "Theo Hồ Chí Minh, tham ô, lãng phí, quan liêu chỉ là khuyết điểm nhỏ, không ảnh hưởng đến cách mạng.",
+      false,
+      "He called corruption, waste and bureaucracy internal enemies that seriously harm the revolution.",
+      "Sai. Hồ Chí Minh coi chúng là giặc nội xâm, rất nguy hiểm."
+    ],
+    [
+      "38-40",
+      "Đảng lãnh đạo Nhà nước bằng cách bao biện, làm thay mọi công việc cụ thể của Nhà nước.",
+      false,
+      "The Party leads by lines and policies; the State manages by law and administration.",
+      "Sai. Đảng lãnh đạo bằng đường lối, chủ trương; không bao biện làm thay."
+    ],
+    [
+      "42-45",
+      "Kiểm soát quyền lực nhà nước là cần thiết để bảo đảm Nhà nước vì nhân dân và phòng ngừa lạm quyền.",
+      true,
+      "Controlling state power is necessary to ensure it serves the people and prevent abuse.",
+      "Đúng. Kiểm soát quyền lực giúp Nhà nước vận hành đúng bản chất của dân, do dân, vì dân."
+    ],
+    [
+      "44-46",
+      "Xây dựng Nhà nước trong sạch, vững mạnh cần gắn với phòng, chống tham nhũng, lãng phí, quan liêu và nâng cao trách nhiệm phục vụ nhân dân của cán bộ.",
+      true,
+      "Building a clean, strong state requires combating corruption, waste and bureaucracy while enhancing officials' responsibility to serve the people.",
+      "Đúng. Đây là yêu cầu vận dụng tư tưởng Hồ Chí Minh về Nhà nước trong bối cảnh hiện nay."
+    ]
+  ],
+  "sa": [
+    [
+      "2-19",
+      "Nêu quan điểm của Hồ Chí Minh về bản chất, vai trò và yêu cầu xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh.",
+      "Đảng Cộng sản Việt Nam là Đảng của giai cấp công nhân, nhân dân lao động và dân tộc; ra đời từ sự kết hợp Mác - Lênin với phong trào công nhân và phong trào yêu nước. Đảng là lực lượng lãnh đạo cách mạng. Đảng cầm quyền phải trong sạch, vững mạnh: kiên định nền tảng tư tưởng, tập trung dân chủ, tự phê bình và phê bình, gắn bó mật thiết với nhân dân, có đội ngũ cán bộ đức-tài, chống tham ô, lãng phí, quan liêu.",
+      [
+        "Nêu bản chất/ra đời của Đảng",
+        "Nêu vai trò lãnh đạo của Đảng",
+        "Nêu các yêu cầu xây dựng Đảng trong sạch, vững mạnh",
+        "Nêu chống tiêu cực, gắn bó nhân dân, coi trọng cán bộ"
+      ],
+      "Hồ Chí Minh coi xây dựng Đảng là nhiệm vụ then chốt, nhất là khi Đảng cầm quyền."
+    ],
+    [
+      "20-30",
+      "Trình bày tư tưởng Hồ Chí Minh về Nhà nước của nhân dân, do nhân dân, vì nhân dân.",
+      "Nhà nước của nhân dân: mọi quyền lực thuộc về nhân dân. Do nhân dân: dân lập ra, bầu ra, kiểm soát, bãi miễn cơ quan/đại biểu không xứng đáng. Vì nhân dân: phục vụ lợi ích nhân dân, cán bộ là công bộc, không đặc quyền đặc lợi. Nhà nước phải dân chủ, đồng thời quản lý bằng pháp luật.",
+      [
+        "Nêu ý nghĩa Nhà nước của nhân dân",
+        "Nêu ý nghĩa Nhà nước do nhân dân",
+        "Nêu ý nghĩa Nhà nước vì nhân dân",
+        "Liên hệ vai trò công bộc của cán bộ/cơ quan nhà nước"
+      ],
+      "Ba nội dung của dân, do dân, vì dân thống nhất với nhau, thể hiện bản chất dân chủ của Nhà nước."
+    ],
+    [
+      "32-45",
+      "Vì sao Hồ Chí Minh coi tham ô, lãng phí, quan liêu là “giặc nội xâm” và nêu biện pháp phòng, chống?",
+      "Tham ô, lãng phí, quan liêu làm suy yếu Nhà nước, mất lòng tin của nhân dân, phá hoại sự nghiệp cách mạng nên Hồ Chí Minh gọi là giặc nội xâm. Biện pháp phòng chống: giáo dục đạo đức cách mạng, nêu gương cán bộ; hoàn thiện pháp luật và xử lý nghiêm minh; phát huy dân chủ, kiểm soát của nhân dân, báo chí; cải tiến bộ máy, thủ tục hành chính.",
+      [
+        "Giải thích được vì sao là giặc nội xâm/nguy hiểm",
+        "Nêu biện pháp giáo dục đạo đức, nêu gương",
+        "Nêu biện pháp pháp luật, kiểm soát, xử lý nghiêm",
+        "Nêu vai trò giám sát của nhân dân/cơ quan dân cử"
+      ],
+      "Phòng chống tiêu cực vừa là xây dựng con người vừa là xây dựng thể chế và kiểm soát quyền lực."
+    ]
+  ]
+}

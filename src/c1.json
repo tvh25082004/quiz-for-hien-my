@@ -1,95 +1,312 @@
-{"mcq":[
-["2,4","Which topic is NOT one of the five chapters of the Financial Derivatives unit?","Asset securitisation","Forward contracts","Futures contracts","Swaps","Môn học gồm 5 chương: Introduction, Forwards, Futures, Swaps, Options. Chứng khoán hoá tài sản (securitisation) không nằm trong nội dung môn."],
-["5,6","A derivative is best defined as a financial instrument whose value:","depends on the values of other, more basic, underlying variables","depends only on the creditworthiness of the firm that issued it","is fixed on the trade date and stays constant until maturity","is set by the central bank according to monetary policy","Phái sinh là công cụ tài chính có giá trị phụ thuộc (bắt nguồn) từ giá trị của các biến cơ sở (underlying variables)."],
-["7","According to the slides, the variables underlying derivatives are very often:","the prices of traded assets","the profits of listed firms","the ratings of issuers","the fees of brokers","Biến cơ sở thường là giá của các tài sản được giao dịch (hàng hoá, cổ phiếu, trái phiếu, tiền tệ…)."],
-["7","Which group contains ONLY financial underlying assets?","Stocks, bonds, interest rates, currencies","Copper, gold, stocks, crude oil","Oil, currencies, agricultural products","Gold, bonds, wheat, interest rates","Tài sản tài chính: cổ phiếu, trái phiếu, lãi suất, tiền tệ. Dầu, đồng, vàng, nông sản là hàng hoá (commodity)."],
-["7","Which statement about underlying variables is correct?","They can include weather, electricity, credit and insurance","They must be physical goods that can be stored in a warehouse","They are limited to shares and bonds listed on an exchange","They exclude interest rates because rates are not traded assets","Slide liệt kê cả lúa mì, nước cam, tín dụng, lãi suất, điện, thời tiết, bảo hiểm… nên biến cơ sở không chỉ giới hạn ở hàng hoá hay chứng khoán."],
-["8","Which derivative is traded on BOTH the exchange-traded market and the OTC market in the slide's diagram?","Options","Futures","Forwards","Swaps","Sơ đồ: sàn tập trung có Futures và Options; OTC có Forwards, Swaps và Options. Options xuất hiện ở cả hai."],
-["8","Which pair of instruments is traded ONLY over the counter?","Forwards and swaps","Futures and options","Futures and swaps","Forwards and futures","Forwards và Swaps giao dịch trên OTC; Futures trên sàn; Options có ở cả hai thị trường."],
-["9","A derivatives exchange is a market where individuals trade:","standardized contracts defined by the exchange","tailor-made contracts negotiated by the two parties","only shares of companies that issue derivatives","contracts whose terms are set by the clearing members","Sàn phái sinh là nơi giao dịch các hợp đồng được tiêu chuẩn hoá do sàn quy định."],
-["9","How does an exchange mitigate default risk by either party?","It requires both parties to put up an initial amount of cash (margin)","It requires only the buyer to pay the full contract value at once","It asks the central bank to guarantee every open contract","It lets only parties with an AAA credit rating trade contracts","Sàn đóng vai trò trung gian và yêu cầu CẢ HAI bên nộp một khoản tiền ban đầu (ký quỹ – margin) để giảm rủi ro vỡ nợ."],
-["10","Why was the Chicago Board of Trade (CBOT) established in 1848?","To bring farmers and merchants together","To trade call options on 16 stocks","To clear interest rate swaps for banks","To trade foreign currency contracts","CBOT thành lập năm 1848 để đưa nông dân và thương nhân đến với nhau. Quyền chọn mua trên 16 cổ phiếu là của CBOE (1973)."],
-["10","Which match between exchange and event is correct?","CBOE – started trading call options on 16 stocks in 1973","CME – was established in 1848 for farmers and merchants","CBOT – was established in 1919 to trade call options","CBOE – started trading put options on 16 stocks in 1919","CBOT 1848; CME 1919; CBOE bắt đầu giao dịch call option trên 16 cổ phiếu năm 1973."],
-["11","Which feature belongs to the OTC market?","Counterparty credit risk","A clearing house","Clear visibility of prices","A central trading facility","OTC là thị trường phi tập trung, điều khoản do hai bên thoả thuận nên có rủi ro tín dụng đối tác. Ba đặc điểm còn lại thuộc thị trường tập trung."],
-["11","Why is there practically no counterparty credit risk on an exchange-traded market?","A clearing house stands between parties and margins are required","Every contract is privately negotiated between two trusted parties","Prices, start dates and counterparties are kept confidential","Contracts are only traded by governments and central banks","Có trung tâm bù trừ (clearing house) và ký quỹ (margins) nên rủi ro đối tác hầu như được loại bỏ."],
-["12","Which is NOT a characteristic of the derivatives market?","It is less liquid and flexible than other markets","Its size is huge","It has various types of trading assets","It has various types of participants","Slide nêu thị trường phái sinh thanh khoản và linh hoạt HƠN các thị trường khác; quy mô lớn, đa dạng tài sản và người tham gia."],
-["13,14","A forward contract is an agreement to buy or sell an asset:","at a certain future time for a certain price","today at the current spot price","at any time the buyer chooses, for a premium","at a future time for the price ruling then","Forward: thoả thuận mua/bán tài sản tại một thời điểm xác định trong tương lai với giá xác định trước."],
-["14","What distinguishes a spot contract from a forward contract?","A spot contract is an agreement to buy or sell the asset today","A spot contract fixes a price today for delivery in the future","A spot contract gives a right without any obligation to trade","A spot contract always requires marking to market every day","Hợp đồng giao ngay (spot) là thoả thuận mua/bán tài sản ngay hôm nay, còn forward là trong tương lai."],
-["15","In a forward contract, the party holding the long position:","agrees to buy the asset on a specified future date at a specified price","agrees to sell the asset on a specified future date at a specified price","has the right to cancel the purchase if the price falls at maturity","receives a premium today for accepting the delivery risk later","Long = bên mua, cam kết mua tài sản cơ sở vào ngày xác định với giá xác định. Short = bên bán."],
-["16","Which is a characteristic of forward contracts?","They are usually held to maturity by both parties","They are standardized and listed on an exchange","They are marked to market at the end of each day","They are normally closed before the expiration date","Forward là thoả thuận song phương, giao dịch OTC, giữ đến khi đáo hạn và lãi/lỗ xác định tại đáo hạn. Các ý còn lại là đặc điểm của futures."],
-["16","When is the payoff of a forward contract determined?","At maturity of the contract","At the end of every trading day","When the contract is signed","Whenever margin is called","Payoff của forward được xác định tại thời điểm đáo hạn, không thanh toán hằng ngày như futures."],
-["17,18","Which feature distinguishes a futures contract from a forward contract?","It is traded on an exchange with standardized terms","It is an agreement to trade an asset at a future time","It has one party with a long and one with a short position","It fixes the price at which the asset will be traded","Cả hai đều là thoả thuận mua/bán trong tương lai với giá xác định và có long/short. Khác biệt: futures giao dịch trên sàn, điều khoản chuẩn hoá, mark to market hằng ngày."],
-["18","The term ‘marked to market’ means that a futures contract:","has its value adjusted daily according to the market price","is advertised to all traders before being listed for trading","can be settled only by physical delivery at market price","is priced once at signature and once again at maturity","Marked to market: giá trị hợp đồng được điều chỉnh hằng ngày theo giá thị trường."],
-["18,19","What usually happens to a futures contract?","It is terminated before the expiration date","It is held until delivery by both parties","It is converted into an option at expiry","It is extended for one more delivery month","Futures thường được đóng (tất toán) trước ngày đáo hạn thay vì giữ đến khi giao hàng."],
-["19","Which specification does NOT need to be defined for a futures contract?","Who the final individual buyer will be","What can be delivered","Where it can be delivered","When it can be delivered","Phải xác định: giao cái gì, ở đâu, khi nào. Đối tác cụ thể không cần xác định vì trung tâm bù trừ đứng giữa."],
-["20","The first swap contracts were negotiated in the early 1980s between:","IBM and the World Bank","IBM and British Petroleum","Microsoft and Intel","CBOT and CME","Slide 20: hợp đồng hoán đổi đầu tiên đầu thập niên 1980 giữa IBM và World Bank. Các cặp khác chỉ là ví dụ minh hoạ ở chương Swaps."],
-["20","A swap is an agreement to:","exchange cash flows on several future dates","buy an asset once on a single future date","obtain the right to sell an asset at a strike","borrow a principal for a specified future period","Swap: thoả thuận trao đổi các dòng tiền vào nhiều ngày trong tương lai (forward chỉ một ngày)."],
-["21,32","Why do large financial institutions act as market makers in derivatives?","Two firms rarely want exactly opposite positions at the same time","Firms are legally forbidden to sign any contract with each other","Exchanges require every swap to have three counterparties","They can guarantee that market prices will never fluctuate","Thực tế khó có hai công ty cùng lúc muốn vị thế đối ứng hoàn toàn khớp nhau, nên các định chế lớn làm nhà tạo lập thị trường."],
-["21","How do market makers in swaps generate income?","From the difference between interest paid and interest received","From a fixed annual subsidy paid by the derivatives exchange","From dividends on the shares of the two swap counterparties","From the notional principal transferred at the end of the swap","Thu nhập đến từ chênh lệch giữa lãi trả và lãi nhận trong các hợp đồng swap."],
-["32","A market maker is prepared to enter into a derivatives contract:","without having an offsetting contract with another counterparty","only after an exactly offsetting contract has been signed","only when the exchange has guaranteed a riskless profit","without quoting any price until the contract has matured","Nhà tạo lập thị trường sẵn sàng tham gia hợp đồng ngay cả khi chưa có hợp đồng đối ứng với bên khác."],
-["22","The holder of an option:","has the right to decide whether to exercise and pays a premium","has the obligation to exercise and receives a premium","has the right to exercise and does not pay any premium","has the obligation to exercise but only if the price rises","Người nắm giữ quyền chọn có QUYỀN thực hiện hoặc không, đổi lại phải trả phí (premium)."],
-["23","What is the key difference between options and forward/futures contracts?","Options give a right; forwards and futures give an obligation","Options give an obligation; forwards and futures give a right","Options concern only stocks; forwards and futures only goods","Options have no fixed price; forwards and futures have one","Options cho người nắm giữ quyền; forward/futures tạo nghĩa vụ mua/bán tài sản cơ sở với giá xác định."],
-["24","The price at which an option can be exercised is called the:","strike price","spot price","premium","margin","Exercise price/strike price là giá thực hiện. Spot price là giá thị trường hiện tại; premium là phí mua quyền chọn."],
-["24","The option premium is:","the price the buyer pays to buy the option","the price at which the asset is delivered","the profit earned when exercising the option","the deposit that the seller pays to the buyer","Premium là khoản tiền bên mua trả để sở hữu quyền chọn."],
-["25","An option to sell a certain asset by a certain date for a certain price is a:","put option","call option","short forward","long futures","Put = quyền bán; Call = quyền mua."],
-["26","A European option can be exercised:","only at maturity","at any time during its life","only on the day it is bought","only when traded in Europe","Quyền chọn kiểu Âu chỉ thực hiện vào ngày đáo hạn; kiểu Mỹ thực hiện bất cứ lúc nào trong thời hạn. Tên gọi không liên quan địa lý."],
-["27","Which item is NOT part of the specification of an options contract?","The credit rating of the option holder","The underlying asset and trading volume","The expiration (maturity) date","The exercise (strike) price","Đặc tả quyền chọn: tài sản cơ sở và khối lượng, ngày đáo hạn, call/put, premium, giá thực hiện."],
-["28,29","Hedgers are traders who:","use derivatives to reduce exposure to price fluctuations","take positions in order to profit from price movements","lock in riskless profits across two or more markets","quote both bid and ask prices to earn trading fees","Hedger (người phòng ngừa) dùng phái sinh để giảm/hạn chế rủi ro biến động giá; về bản chất là nhà đầu tư ngại rủi ro."],
-["30","A trader without any exposure buys oil futures because they expect oil prices to rise. This trader is a:","speculator","hedger","arbitrageur","clearing member","Không có rủi ro cần phòng ngừa mà mở vị thế để kiếm lời theo dự báo giá → nhà đầu cơ; phái sinh là đòn bẩy đặc biệt."],
-["31","Arbitrage involves:","locking in a riskless profit by trading simultaneously in two or more markets","buying an asset today and hoping to resell it at a higher price in the future","reducing an existing exposure by taking an offsetting futures position","lending money at a floating rate while borrowing the same sum at a fixed rate","Kinh doanh chênh lệch giá: khoá lợi nhuận phi rủi ro bằng cách đồng thời giao dịch trên từ hai thị trường trở lên."],
-["31","Why are arbitrageurs not regarded as investors or speculators?","Because they bear no risk","Because they trade only once","Because they use no capital","Because they own the assets","Slide 31: arbitrageur không phải nhà đầu tư hay đầu cơ vì họ không chịu rủi ro."],
-["33","Which list gives the four purposes of derivatives trading in the slides?","Hedging, speculating, trading, transforming asset–liability","Hedging, lending, trading, issuing shares to the public","Speculating, insuring, clearing, transforming asset–liability","Trading, clearing, margining, delivering the underlying","4 mục đích: phòng ngừa rủi ro, đầu cơ, kinh doanh (trading), chuyển đổi tài sản – nợ."],
-["34","With the ‘trading’ purpose, financial institutions:","provide derivatives to customers or intermediate, earning fees/premiums","buy derivatives for themselves only, to eliminate balance-sheet risk","convert fixed-rate assets into floating-rate liabilities with no fee","hold the physical commodities on behalf of the exchange’s clients","Mục đích trading: cung cấp phái sinh cho khách hàng hoặc làm trung gian và thu phí."],
-["35","A bank has a 1-year loan at 10% and a 2-year deposit at Libor + 2%. It adds a swap: receive Libor + 3%, pay fixed 8%. What are the asset-side and liability-side rates after the swap?","Libor + 13% and Libor + 10%","Libor + 7% and Libor + 6%","Libor + 10% and Libor + 13%","Libor + 5% and Libor + 8%","Tài sản: 10% + (Libor + 3%) = Libor + 13%. Nợ: (Libor + 2%) + 8% = Libor + 10%. Chênh lệch cố định 3% dù Libor biến động."],
-["36,37,38","An amount A is invested for n years at rate R compounded m times per year. Its terminal value is:","A(1 + R/m)^(m×n)","A(1 + R×m)^n","A(1 + R/n)^(m)","A × e^(R×m×n)","Công thức ghép lãi m lần/năm: V = A(1 + Rm/m)^(m×n)."],
-["37","$100 is invested for one year at 10% with semiannual compounding. Its value at year-end is:","$110.25","$110.00","$110.38","$110.52","100 × (1 + 0.10/2)² = 110.25. 110.00 là ghép năm, 110.38 ghép quý, 110.52 ghép ngày."],
-["37,39","Holding the stated annual rate constant, increasing the compounding frequency:","raises the terminal value, but by smaller and smaller amounts","raises the terminal value without any upper limit","lowers the terminal value, as each payment is smaller","leaves the terminal value of the investment unchanged","Giá trị cuối kỳ tăng nhưng tăng chậm dần và hội tụ về giới hạn ghép lãi liên tục (e^R)."],
-["39,40","$1 earns 100% interest for one year. As compounding becomes continuous, its value approaches:","2.7182818","2.4414","2.0000","3.0000","Khi m → ∞, (1 + 1/m)^m → e = 2.7182818."],
-["41","Which formula gives the terminal value with continuous compounding at rate Rc for n years?","V = A × e^(Rc×n)","V = A × (1 + Rc)^n","V = A × ln(Rc×n)","V = A × (1 + Rc×n)","Ghép lãi liên tục: V = A·e^(Rc·n)."],
-["42","Which formula converts a rate Rm (compounded m times a year) into an equivalent continuous rate Rc?","Rc = m × ln(1 + Rm/m)","Rc = m × (e^(Rm/m) − 1)","Rc = ln(1 + Rm) / m","Rc = (1 + Rm/m)^m − 1","Rc = m·ln(1 + Rm/m). Công thức m(e^(Rc/m) − 1) là chiều ngược lại (tìm Rm)."],
-["42","A rate of 10% per annum with semiannual compounding is equivalent to a continuously compounded rate of about:","9.76%","10.25%","10.00%","10.52%","Rc = 2 × ln(1 + 0.10/2) = 2 × ln(1.05) = 9.758%. Lãi suất liên tục tương đương luôn nhỏ hơn."],
-["43","A zero rate (spot rate) for maturity T is the rate earned on an investment that:","provides a payoff only at time T","pays coupons until time T","starts at time T in the future","pays no interest at all until T","Zero rate là lãi suất của khoản đầu tư chỉ có một dòng tiền duy nhất tại thời điểm T (không có coupon trung gian)."],
-["44,45","Zero rates (continuous) are 5.0% (0.5y), 5.8% (1y), 6.4% (1.5y), 6.8% (2y). What is the price of a 2-year, $1,000 bond paying a 6% coupon semiannually?","About $983.85","About $1,000.00","About $1,060.00","About $956.35","Mỗi kỳ coupon 30: 30e^(−0.05×0.5) + 30e^(−0.058×1) + 30e^(−0.064×1.5) + 1030e^(−0.068×2) = 983.85."],
-["45","To compute the cash price of a bond, each cash flow should be discounted at:","the zero rate matching its own maturity","the coupon rate of that particular bond","the zero rate of the longest maturity only","the forward rate for the final year only","Mỗi dòng tiền được chiết khấu bằng zero rate tương ứng với kỳ hạn của chính nó."],
-["46,47","A forward interest rate is:","the future zero rate implied by today’s term structure","the zero rate that was observed one year earlier","the spot rate that will certainly occur in the future","the average of all zero rates quoted in the market","Forward rate là lãi suất zero trong tương lai hàm ý từ cấu trúc kỳ hạn lãi suất hôm nay, không phải lãi suất chắc chắn xảy ra."],
-["47","Investing for two years at R[0,2] should give the same result as:","investing one year at R[0,1], then one year at R[1,2]","investing one year at R[0,1] and keeping cash in year 2","investing two years at R[1,2] starting from the end of year 1","investing one year at R[0,2], then one year at R[0,1]","Hai cách phải tương đương: đầu tư 2 năm ở R[0,2] = đầu tư 1 năm ở R[0,1] rồi tái đầu tư năm 2 ở lãi suất kỳ hạn R[1,2]."],
-["48,49","The 3-year and 4-year zero rates are 4.6% and 5.0% (continuous). What is the forward rate for year 4?","6.2%","5.4%","4.8%","5.8%","(5.0×4 − 4.6×3)/(4 − 3) = 20 − 13.8 = 6.2%."],
-["49","The formula (R2T2 − R1T1)/(T2 − T1) is exact when the rates are:","continuously compounded","annually compounded","quoted as simple interest","semiannually compounded","Công thức chính xác khi ghép lãi liên tục; với các cách ghép lãi khác chỉ là xấp xỉ."]
-],"tf":[
-["6,7","The value of a derivative is independent of the price of its underlying asset.",false,"A derivative derives its value from underlying variables, very often the prices of traded assets.","Sai. Giá trị phái sinh phụ thuộc vào biến cơ sở, thường là giá tài sản được giao dịch."],
-["8","Forward contracts and swaps are traded on organized exchanges.",false,"They are OTC instruments; futures and some options trade on exchanges.","Sai. Forwards và swaps giao dịch OTC; futures và một phần options giao dịch trên sàn."],
-["9","On an exchange, only the buyer has to deposit margin.",false,"Both parties must put up an initial amount of cash, because either of them could default.","Sai. Cả hai bên đều phải ký quỹ vì bên nào cũng có thể vỡ nợ."],
-["11","In the OTC market, terms and conditions are agreed between the counterparties only.",true,"OTC is decentralized: contracts are customized by the two parties, who also bear counterparty credit risk.","Đúng. OTC phi tập trung, điều khoản do hai bên tự thoả thuận và tự chịu rủi ro đối tác."],
-["10","The CME was established before the CBOT.",false,"The CBOT was established in 1848 and the CME in 1919.","Sai. CBOT ra đời năm 1848, CME năm 1919."],
-["12","The derivatives market is described as more liquid and flexible than other markets.",true,"This is one of its characteristics, together with huge size and various assets and participants.","Đúng. Đây là một đặc điểm của thị trường phái sinh theo slide."],
-["15,17","In both forwards and futures, the short position agrees to sell the underlying asset.",true,"Short means seller and long means buyer in both contracts.","Đúng. Trong cả hai loại hợp đồng, short là bên bán, long là bên mua."],
-["16,18","Forward contracts are marked to market daily, just like futures.",false,"Only futures are settled daily; a forward’s payoff is determined at maturity.","Sai. Chỉ futures thanh toán hằng ngày; payoff của forward xác định khi đáo hạn."],
-["21,32","A market maker needs an offsetting contract in place before it can sign a swap with a client.",false,"Market makers are prepared to trade without an offsetting contract with another counterparty.","Sai. Nhà tạo lập thị trường sẵn sàng ký dù chưa có hợp đồng đối ứng."],
-["22,23","An option holder is obliged to exercise the option at maturity.",false,"The holder has a right, not an obligation, and pays a premium for it.","Sai. Người nắm giữ có quyền chứ không có nghĩa vụ thực hiện, và trả phí cho quyền đó."],
-["26","An American option can be exercised at any time during its life.",true,"A European option, by contrast, can be exercised only at maturity.","Đúng. Kiểu Mỹ thực hiện bất cứ lúc nào; kiểu Âu chỉ vào ngày đáo hạn."],
-["29,30","Hedgers use derivatives to increase their exposure in order to make profit.",false,"That describes speculators; hedgers want to reduce or limit exposure to price fluctuations.","Sai. Đó là nhà đầu cơ. Hedger muốn giảm rủi ro biến động giá."],
-["31","Arbitrageurs lock in a riskless profit by trading in two or more markets simultaneously.",true,"Because the transactions are simultaneous and offsetting, no risk is borne.","Đúng. Các giao dịch thực hiện đồng thời và bù trừ nhau nên không chịu rủi ro."],
-["37","At the same stated annual rate, quarterly compounding gives a higher year-end value than semiannual compounding.",true,"$100 at 10% grows to 110.38 quarterly, against 110.25 semiannually.","Đúng. 100 USD ở 10%: ghép quý 110.38 > ghép nửa năm 110.25."],
-["39,40","If $1 earns 100% a year, its value can grow without limit as compounding becomes more frequent.",false,"It converges to e ≈ 2.71828, the continuous-compounding limit.","Sai. Giá trị hội tụ về e ≈ 2.71828."],
-["42","The continuously compounded rate is higher than the equivalent rate compounded m times per year.",false,"For a positive rate, Rc = m·ln(1 + Rm/m) is lower than Rm; e.g. 10% semiannual equals 9.76% continuous.","Sai. Với lãi suất dương, Rc < Rm; ví dụ 10% ghép nửa năm ≈ 9.76% liên tục."],
-["43","A zero rate applies to an investment with no intermediate payments before maturity.",true,"The entire payoff is received at time T only.","Đúng. Toàn bộ khoản thu chỉ nhận tại T."],
-["45","A coupon bond should be priced by discounting every cash flow at the same zero rate, regardless of timing.",false,"Each cash flow is discounted at the zero rate for its own maturity.","Sai. Mỗi dòng tiền chiết khấu bằng zero rate của kỳ hạn tương ứng."],
-["48","If the 1-year and 2-year zero rates are 3% and 4% (continuous), the forward rate for year 2 is 5%.",true,"(4% × 2 − 3% × 1)/(2 − 1) = 5%.","Đúng. (4×2 − 3×1)/1 = 5%."],
-["48","When zero rates increase with maturity, the forward rate for year n is below the n-year zero rate.",false,"With an upward-sloping curve the forward rate is above the zero rate, e.g. 6.5% against 5.3% in year 5.","Sai. Đường cong dốc lên thì forward rate cao hơn zero rate (năm 5: 6.5% so với 5.3%)."],
-["35","After the swap in the slide’s balance-sheet example, the bank’s 3% margin no longer depends on Libor.",true,"Asset side Libor + 13% minus liability side Libor + 10% equals a fixed 3%.","Đúng. (Libor + 13%) − (Libor + 10%) = 3%, Libor triệt tiêu."],
-["29,30","A rice exporter who will harvest in four months and sells a forward contract now to fix the price is acting as a speculator.",false,"The exporter is a hedger: the position reduces an existing price exposure instead of creating a new one.","Sai. Người này là hedger: dùng phái sinh để giảm rủi ro giá của hàng mình có, không phải để đầu cơ kiếm lời."],
-["30","A trader with no exposure to gold who buys gold futures because they expect the price to rise is a speculator.",true,"A speculator takes a position in the market in order to make a profit.","Đúng. Không có rủi ro sẵn có, chủ động mở vị thế để kiếm lời là speculator."],
-["22,25","A firm that buys a call option on oil must buy the oil at the strike price even if the market price falls below it.",false,"A call gives the right, not the obligation; the firm lets it expire and buys at the lower market price, losing only the premium.","Sai. Quyền chọn cho quyền chứ không bắt buộc. Giá thị trường thấp hơn thì bỏ quyền, chỉ mất premium."],
-["11,16","A company that needs a contract for an unusual amount and date is better served by an OTC forward than by an exchange-traded futures contract.",true,"Forward terms are agreed between the two parties, while futures are standardized; the price of this flexibility is counterparty credit risk.","Đúng. Forward (OTC) được thiết kế theo nhu cầu; đổi lại có rủi ro đối tác."],
-["31","A share trades at USD 172 in New York and GBP 100 in London, and the exchange rate is USD 1.75 per GBP. An arbitrageur should buy it in London and sell it in New York.",false,"GBP 100 = USD 175, so London is more expensive: buy in New York and sell in London for USD 3 per share.","Sai. London = 100 × 1,75 = 175 USD, đắt hơn New York (172). Phải mua ở New York, bán ở London, lãi 3 USD/cổ phiếu."],
-["35","A bank that lends at a fixed 10% and is funded at Libor + 2% gains when Libor rises.",false,"Its interest income is fixed while its funding cost goes up with Libor, so the margin shrinks.","Sai. Thu lãi cố định, chi phí theo Libor: Libor tăng thì biên lãi giảm."]
-],"sa":[
-["29,14","A Vietnamese airline knows that it will have to buy 1 million gallons of jet fuel in six months. What risk does it face, and what can it do to hedge this risk?","Risk: price risk – the fuel price may rise in the next six months, which increases the airline's cost and lowers its profit.\nHedge: take a LONG position now in a forward (or futures) contract to buy fuel in six months at a price fixed today. It could also buy a call option on fuel.\nResult: the purchase cost is locked in; the airline gives up the benefit if the price falls (with a call option it keeps that benefit but pays a premium).",["Nêu rủi ro giá nhiên liệu TĂNG (price risk)","Nói hậu quả: chi phí tăng, lợi nhuận giảm","Chọn vị thế LONG forward/futures (hoặc mua call)","Nêu kết quả: khoá được giá mua, mất lợi ích nếu giá giảm"],"Hãng sẽ phải MUA trong tương lai nên sợ giá tăng → mua forward/futures (long) để khoá giá; hoặc mua call nếu muốn vẫn hưởng lợi khi giá giảm."],
-["29,15,30","A farming cooperative will harvest 500 tonnes of rice in four months and will sell it at the market price at that time. What risk does it face, and what can it do to hedge this risk?","Risk: price risk – the rice price may fall before the harvest is sold, so revenue may not cover production costs.\nHedge: take a SHORT position in a forward (or futures) contract to sell 500 tonnes in four months at a price fixed today, or buy a put option on rice.\nResult: the selling price is fixed, so revenue is certain; the cooperative is a hedger, not a speculator.",["Nêu rủi ro giá gạo GIẢM","Nói hậu quả: doanh thu giảm, có thể không đủ bù chi phí","Chọn vị thế SHORT forward/futures (hoặc mua put)","Nêu kết quả: khoá được giá bán, doanh thu chắc chắn"],"Sẽ BÁN trong tương lai nên sợ giá giảm → bán forward/futures (short) hoặc mua put."],
-["22,23,24","A company must pay USD 500,000 to a supplier in three months. It wants to be protected if the dollar rises, but still to benefit if the dollar falls. What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – the USD may appreciate against the VND, so the company needs more VND to pay.\nHedge: BUY a CALL option on USD 500,000 with a three-month maturity, paying a premium.\nResult: if the USD rises above the strike price, it exercises and buys at the strike; if the USD falls, it lets the option expire and buys at the cheaper spot rate. A forward or futures would not allow this, because it is an obligation.",["Nêu rủi ro tỷ giá: USD TĂNG giá so với VND","Chọn MUA CALL option USD (trả premium)","Giải thích: USD tăng thì thực hiện quyền, USD giảm thì bỏ quyền","So sánh: forward/futures là nghĩa vụ nên không hưởng lợi khi USD giảm"],"Muốn vừa được bảo vệ vừa giữ phần lợi → phải dùng QUYỀN CHỌN (quyền, không phải nghĩa vụ). Phải trả USD nên mua call."],
-["28,29,30","An investor owns no gold but strongly expects the gold price to rise in the next three months, and buys gold futures. What type of trader is this investor, what risk is taken, and how could the loss be limited?","Type: speculator – the investor takes a position to make a profit, not to reduce an existing exposure.\nRisk: if the gold price falls, the long futures position loses money, and leverage (only a margin is deposited) magnifies the loss.\nLimit the loss: buy a call option on gold instead; the maximum loss is then the premium paid, while the gain if gold rises is kept.",["Xác định đúng là speculator","Nêu rủi ro: giá vàng giảm thì long futures bị lỗ","Nêu đòn bẩy làm lỗ bị khuếch đại","Đề xuất mua call: lỗ tối đa bằng premium"],"Không có tài sản hay nghĩa vụ sẵn mà vẫn mở vị thế để kiếm lời = đầu cơ. Muốn giới hạn lỗ thì dùng call thay cho futures."],
-["31","A share is quoted at USD 172 in New York and at GBP 100 in London. The exchange rate is USD 1.75 per GBP. Is there a riskless profit opportunity, and what should a trader do?","London price in dollars: 100 × 1.75 = USD 175, which is higher than USD 172 in New York, so there is an arbitrage opportunity.\nAction: simultaneously buy the share in New York, sell it in London and convert the pounds into dollars.\nProfit: USD 3 per share (before transaction costs). The trader is an arbitrageur and bears no risk; such trades soon push the two prices together.",["Quy đổi giá London ra USD = 175","Mua ở New York, bán ở London cùng lúc","Tính lãi 3 USD/cổ phiếu","Gọi đúng arbitrageur: lãi không rủi ro, giá sẽ sớm cân bằng"],"Arbitrage = khoá lãi không rủi ro bằng cách giao dịch đồng thời ở hai thị trường."],
-["35","A bank has a VND 100 billion one-year loan at a fixed 10%, funded by a two-year deposit paying Libor + 2% (equal amounts). What risk does the bank face, and how can it use a swap to remove it? A swap is available in which the bank receives Libor + 3% and pays 8% fixed.","Risk: interest rate risk – if Libor rises, the deposit cost (Libor + 2%) rises while loan income stays at 10%; the margin 8% − Libor shrinks and becomes a loss if Libor > 8%.\nHedge: enter the swap: receive floating Libor + 3%, pay fixed 8%.\nResult: income = 10% + Libor + 3% = Libor + 13%; cost = Libor + 2% + 8% = Libor + 10%; net margin = 3%, whatever Libor is.",["Nêu rủi ro lãi suất: Libor TĂNG","Giải thích: thu cố định 10%, chi thả nổi nên biên lãi giảm","Swap: nhận thả nổi Libor+3%, trả cố định 8%","Tính biên lãi ròng cố định 3%"],"Thu 10% + (Libor+3%) = Libor+13%; chi (Libor+2%) + 8% = Libor+10%; chênh lệch luôn là 3%."],
-["11,16,23","A small firm will receive exactly EUR 735,000 on a date 47 days from now and wants to fix the exchange rate. Should it use an exchange-traded futures contract or an OTC forward, and what risk does that choice carry?","Choice: an OTC forward contract (sell EUR forward), because the amount and date can be tailored exactly, whereas futures have standard sizes and delivery months.\nRisk of the forward: counterparty (default) credit risk, and low liquidity – it is hard to close out or find another counterparty.\nContrast: futures are guaranteed by a clearing house with margins, but would leave part of the amount or period unhedged.",["Chọn OTC forward (bán EUR kỳ hạn)","Lý do: tuỳ chỉnh đúng số tiền và ngày","Nêu rủi ro đối tác (default risk) và thanh khoản thấp","So sánh: futures chuẩn hoá, có clearing house và ký quỹ"],"Forward linh hoạt nhưng có rủi ro đối tác; futures an toàn hơn nhưng chuẩn hoá."],
-["46,47,48,49","A company knows it will borrow money in one year's time for one year. The 1-year zero rate is 3% and the 2-year zero rate is 4% (continuously compounded). What risk does it face, and what rate can it expect to lock in today?","Risk: interest rate risk – rates may rise before the company borrows, increasing its interest cost.\nRate to lock in: the forward rate for year 2 = (R2×T2 − R1×T1)/(T2 − T1) = (4%×2 − 3%×1)/1 = 5%.\nHedge: enter a forward rate agreement today (long FRA) near 5% for that year.",["Nêu rủi ro lãi suất TĂNG","Viết đúng công thức forward rate","Tính ra 5%","Đề xuất long FRA để khoá lãi suất"],"Forward rate = (4×2 − 3×1)/(2 − 1) = 5%. Người đi vay sợ lãi tăng → long FRA."]
-]}
+{
+  "mcq": [
+    [
+      "2-3",
+      "Theo Đại hội XI của Đảng (2011), tư tưởng Hồ Chí Minh là gì?",
+      "Một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam",
+      "Một hệ tư tưởng triết học tổng quát về quy luật phát triển của tự nhiên và xã hội",
+      "Một học thuyết kinh tế về con đường công nghiệp hóa, hiện đại hóa đất nước",
+      "Một cương lĩnh hành động trước mắt của Đảng Cộng sản Việt Nam trong giai đoạn mới",
+      "Đại hội XI nêu: tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam."
+    ],
+    [
+      "2-3",
+      "Giá trị cốt lõi được nêu trong nội hàm tư tưởng Hồ Chí Minh là gì?",
+      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "Phát triển kinh tế thị trường định hướng tư bản chủ nghĩa",
+      "Mở rộng hợp tác quốc tế thay cho mục tiêu độc lập dân tộc",
+      "Xây dựng nhà nước phong kiến tập quyền hiện đại",
+      "Tư tưởng Hồ Chí Minh xác định mục tiêu và con đường: độc lập dân tộc gắn liền với chủ nghĩa xã hội."
+    ],
+    [
+      "3",
+      "Theo khái niệm của Đại hội XI, cơ sở lý luận quan trọng nhất hình thành tư tưởng Hồ Chí Minh là gì?",
+      "Chủ nghĩa Mác - Lênin",
+      "Chủ nghĩa thực dụng phương Tây",
+      "Chủ nghĩa duy tâm khách quan",
+      "Học thuyết Tam dân của Tôn Trung Sơn",
+      "Khái niệm nêu rõ: cơ sở hình thành tư tưởng Hồ Chí Minh là chủ nghĩa Mác - Lênin, đồng thời kế thừa truyền thống dân tộc và tinh hoa văn hóa nhân loại."
+    ],
+    [
+      "3",
+      "Theo khái niệm tư tưởng Hồ Chí Minh, nguồn gốc nào sau đây cũng góp phần hình thành tư tưởng Hồ Chí Minh?",
+      "Các giá trị truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại",
+      "Chỉ truyền thống văn hóa phong kiến phương Đông",
+      "Chỉ kinh nghiệm cách mạng của các nước tư bản phát triển",
+      "Chỉ tư tưởng tôn giáo truyền thống của một vùng địa phương",
+      "Tư tưởng Hồ Chí Minh bắt nguồn từ chủ nghĩa Mác - Lênin, kế thừa truyền thống tốt đẹp của dân tộc và tiếp thu tinh hoa văn hóa nhân loại."
+    ],
+    [
+      "4",
+      "Văn kiện nào được coi là thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh ngay khi Đảng ra đời?",
+      "Cương lĩnh chính trị đầu tiên của Đảng",
+      "Hiến pháp năm 1946",
+      "Luận cương chính trị tháng 10/1930",
+      "Điều lệ Đảng năm 2011",
+      "Ngay khi ra đời, Đảng đã thông qua Cương lĩnh chính trị đầu tiên; văn kiện này thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "4-5",
+      "Đại hội nào của Đảng (2/1951) khẳng định: “Đường lối chính trị, nền nếp làm việc và đạo đức cách mạng của Đảng ta... là đường lối, tác phong và đạo đức Hồ Chủ tịch”?",
+      "Đại hội II của Đảng",
+      "Đại hội I của Đảng",
+      "Đại hội VI của Đảng",
+      "Đại hội VII của Đảng",
+      "Đại hội II (2/1951) nêu rõ toàn Đảng phải học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch."
+    ],
+    [
+      "5-6",
+      "Đại hội VII của Đảng (1991) có đóng góp nổi bật nào đối với việc khẳng định tư tưởng Hồ Chí Minh?",
+      "Khẳng định Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động",
+      "Lần đầu tiên nêu tên Đảng Cộng sản Việt Nam trong văn kiện chính thức",
+      "Quyết định đổi tên nước thành Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "Thông qua Cương lĩnh chính trị đầu tiên của cách mạng Việt Nam",
+      "Đại hội VII (1991) khẳng định: Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động."
+    ],
+    [
+      "6-7",
+      "Văn bản pháp lý nào đã ghi nhận việc lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng?",
+      "Cương lĩnh 1991 (bổ sung, phát triển 2011) và Hiến pháp 1992 (sửa đổi, bổ sung 2013)",
+      "Chỉ thị Hồ Chí Minh năm 1948 và Sắc lệnh năm 1945",
+      "Hiệp định Genève năm 1954 và Hiến pháp năm 1959",
+      "Cương lĩnh chính trị đầu tiên năm 1930 và Luận cương tháng 10/1930",
+      "Đại hội VII cho biết việc này được ghi nhận trong Cương lĩnh 1991 (bổ sung 2011) và Hiến pháp 1992 (sửa đổi, bổ sung 2013)."
+    ],
+    [
+      "7",
+      "Đại hội IX của Đảng (2001) bổ sung nhận thức nào về tư tưởng Hồ Chí Minh?",
+      "Nêu rõ tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc... kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại",
+      "Khẳng định tư tưởng Hồ Chí Minh chỉ là kinh nghiệm thực tiễn, không phải hệ thống quan điểm",
+      "Chỉ nhấn mạnh yếu tố truyền thống dân tộc, bỏ qua chủ nghĩa Mác - Lênin",
+      "Khẳng định tư tưởng Hồ Chí Minh chỉ áp dụng cho giai đoạn kháng chiến",
+      "Đại hội IX (2001) nêu khái niệm đầy đủ hơn về tư tưởng Hồ Chí Minh, nhấn mạnh sự kế thừa truyền thống dân tộc và tinh hoa văn hóa nhân loại."
+    ],
+    [
+      "8",
+      "Đại hội XIII của Đảng (2021) nêu quan điểm chỉ đạo nào liên quan đến tư tưởng Hồ Chí Minh?",
+      "Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh",
+      "Thay thế chủ nghĩa Mác - Lênin bằng các học thuyết hiện đại khác",
+      "Chỉ học tập tư tưởng Hồ Chí Minh trong lĩnh vực văn hóa",
+      "Xem tư tưởng Hồ Chí Minh là tài liệu lịch sử, không còn giá trị chỉ đạo",
+      "Đại hội XIII khẳng định: “Kiên định và vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh”."
+    ],
+    [
+      "9",
+      "UNESCO ra Nghị quyết 24C/18.6.5 (1987) tôn vinh Hồ Chí Minh là gì?",
+      "Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam",
+      "Nhà kinh tế học xuất sắc của châu Á thế kỷ XX",
+      "Lãnh tụ quân sự của phong trào không liên kết thế giới",
+      "Nhà khoa học tự nhiên tiêu biểu của các nước thuộc địa",
+      "UNESCO ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam."
+    ],
+    [
+      "9-10",
+      "Đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh là gì?",
+      "Toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người và quá trình vận động, hiện thực hóa các quan điểm đó",
+      "Chỉ các sự kiện tiểu sử của Hồ Chí Minh trước năm 1930",
+      "Chỉ những bài thơ và tác phẩm văn học của Hồ Chí Minh",
+      "Chỉ lịch sử phong trào công nhân quốc tế thế kỷ XIX",
+      "Đối tượng nghiên cứu gồm hệ thống quan điểm của Hồ Chí Minh trong di sản của Người và quá trình hiện thực hóa hệ thống quan điểm đó trong thực tiễn."
+    ],
+    [
+      "10-11",
+      "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+      "Thế giới quan và phương pháp luận của chủ nghĩa Mác - Lênin",
+      "Phương pháp quan sát thực nghiệm của khoa học tự nhiên",
+      "Phương pháp suy diễn thuần túy của triết học duy tâm",
+      "Phương pháp kinh nghiệm chủ nghĩa tách rời lý luận",
+      "Phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh dựa trên thế giới quan, phương pháp luận của chủ nghĩa Mác - Lênin."
+    ],
+    [
+      "11",
+      "Nguyên tắc “thống nhất tính đảng và tính khoa học” trong nghiên cứu tư tưởng Hồ Chí Minh có nghĩa là gì?",
+      "Đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin và quan điểm của Đảng, đồng thời bảo đảm tính khách quan, khoa học",
+      "Chỉ cần tính đảng mà không cần cơ sở khoa học",
+      "Chỉ cần thu thập sự kiện mà không cần quan điểm lập trường",
+      "Thay thế quan điểm Đảng bằng cảm tính cá nhân",
+      "Nguyên tắc này yêu cầu đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin, quan điểm của Đảng và bảo đảm tính khách quan, khoa học."
+    ],
+    [
+      "11-12",
+      "Nguyên tắc “thống nhất lý luận và thực tiễn” đòi hỏi điều gì?",
+      "Nghiên cứu tư tưởng Hồ Chí Minh phải gắn với thực tiễn cách mạng Việt Nam và thực tiễn học tập, rèn luyện",
+      "Chỉ học lý luận chung, không cần gắn với thực tiễn",
+      "Chỉ chú ý kinh nghiệm thực tiễn, bỏ qua lý luận",
+      "Chờ thực tiễn tự vận động, không cần lý luận chỉ đạo",
+      "Phải thống nhất lý luận và thực tiễn: gắn học tập tư tưởng Hồ Chí Minh với thực tiễn cách mạng và thực tiễn của bản thân."
+    ],
+    [
+      "13",
+      "Quan điểm “lịch sử - cụ thể” trong nghiên cứu tư tưởng Hồ Chí Minh yêu cầu gì?",
+      "Xem xét sự vật, hiện tượng trong bối cảnh lịch sử cụ thể, đúng hoàn cảnh, thời gian, không gian",
+      "Áp dụng một công thức chung cho mọi giai đoạn lịch sử",
+      "Chỉ đánh giá sự kiện theo cảm xúc của người nghiên cứu",
+      "Tách sự kiện khỏi hoàn cảnh lịch sử để so sánh tùy tiện",
+      "Quan điểm lịch sử - cụ thể đòi hỏi xem xét sự vật, hiện tượng gắn với điều kiện lịch sử, hoàn cảnh cụ thể."
+    ],
+    [
+      "13-14",
+      "Quan điểm “toàn diện và hệ thống” khi nghiên cứu tư tưởng Hồ Chí Minh nghĩa là gì?",
+      "Phải thấy sự gắn kết các quan điểm của Hồ Chí Minh quanh hạt nhân cốt lõi là độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "Chỉ cần nghiên cứu một vài câu nói nổi tiếng của Hồ Chí Minh",
+      "Chỉ nghiên cứu riêng lĩnh vực quân sự, bỏ qua các lĩnh vực khác",
+      "Tách từng quan điểm khỏi mối liên hệ chung của hệ thống",
+      "Tư tưởng Hồ Chí Minh là hệ thống toàn diện; nghiên cứu phải thấy mối liên hệ các yếu tố quanh hạt nhân độc lập dân tộc gắn với CNXH."
+    ],
+    [
+      "14-15",
+      "Quan điểm “kế thừa và phát triển” trong nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi gì?",
+      "Kế thừa, vận dụng và phát triển sáng tạo tư tưởng Hồ Chí Minh trong điều kiện lịch sử mới",
+      "Giữ nguyên mọi nhận định cụ thể mà không xét điều kiện mới",
+      "Phủ nhận toàn bộ giá trị của tư tưởng Hồ Chí Minh",
+      "Chỉ kế thừa hình thức, bỏ qua nội dung tư tưởng",
+      "Quan điểm kế thừa và phát triển yêu cầu vận dụng sáng tạo tư tưởng Hồ Chí Minh trong bối cảnh mới, không tuyệt đối hóa hay phủ nhận."
+    ],
+    [
+      "15-16",
+      "Một phương pháp cụ thể quan trọng khi nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+      "Kết hợp phương pháp logic với phương pháp lịch sử",
+      "Chỉ dùng phương pháp thống kê định lượng",
+      "Chỉ dùng phương pháp so sánh văn học",
+      "Chỉ dùng phương pháp thực nghiệm phòng thí nghiệm",
+      "Giáo trình nêu phương pháp logic, phương pháp lịch sử và sự kết hợp hai phương pháp này trong nghiên cứu tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "16-17",
+      "Vì sao phải kết hợp nghiên cứu tác phẩm của Hồ Chí Minh với nghiên cứu hoạt động thực tiễn của Người?",
+      "Vì tư tưởng Hồ Chí Minh thể hiện cả trong văn bản và trong thực tiễn hoạt động cách mạng, đời sống hằng ngày của Người",
+      "Vì các tác phẩm của Hồ Chí Minh đều không có giá trị lý luận",
+      "Vì chỉ thực tiễn mới quan trọng, văn bản không cần nghiên cứu",
+      "Vì hoạt động thực tiễn của Người tách rời hoàn toàn với tư tưởng",
+      "Di sản của Hồ Chí Minh gồm cả tác phẩm và toàn bộ cuộc đời hoạt động; nhiều nội dung tư tưởng thể hiện trong thực tiễn chỉ đạo."
+    ],
+    [
+      "18-19",
+      "Một ý nghĩa của việc học tập môn Tư tưởng Hồ Chí Minh là gì?",
+      "Góp phần nâng cao năng lực tư duy lý luận về cách mạng Việt Nam",
+      "Thay thế hoàn toàn việc học các môn khoa học tự nhiên",
+      "Chỉ nhằm ghi nhớ niên biểu cuộc đời Hồ Chí Minh",
+      "Chỉ phục vụ việc nghiên cứu văn học nghệ thuật",
+      "Môn học góp phần trang bị tri thức khoa học về hệ thống quan điểm của Hồ Chí Minh, nâng cao năng lực tư duy lý luận."
+    ],
+    [
+      "19-20",
+      "Học tập môn Tư tưởng Hồ Chí Minh góp phần bồi dưỡng phẩm chất nào cho sinh viên?",
+      "Đạo đức cách mạng, tình yêu nước, niềm tin khoa học gắn với rèn luyện bản thân",
+      "Thói quen làm việc tách rời lợi ích tập thể",
+      "Quan điểm coi nhẹ trách nhiệm công dân",
+      "Thái độ thờ ơ với mục tiêu độc lập dân tộc và chủ nghĩa xã hội",
+      "Môn học giúp giáo dục đạo đức cách mạng, củng cố niềm tin khoa học, bồi dưỡng lòng yêu nước và trách nhiệm công dân."
+    ]
+  ],
+  "tf": [
+    [
+      "2-3",
+      "Tư tưởng Hồ Chí Minh chỉ là tập hợp một số kinh nghiệm hoạt động thực tiễn, chưa thành hệ thống quan điểm.",
+      false,
+      "It is a comprehensive and profound system of views on the fundamental issues of the Vietnamese revolution.",
+      "Sai. Đại hội XI khẳng định tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc."
+    ],
+    [
+      "3",
+      "Chủ nghĩa Mác - Lênin là giá trị cơ bản nhất trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh.",
+      true,
+      "Marxism-Leninism is the most fundamental value in the formation and development of Ho Chi Minh's thought.",
+      "Đúng. Khái niệm nêu rõ chủ nghĩa Mác - Lênin là giá trị cơ bản nhất trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "4",
+      "Cương lĩnh chính trị đầu tiên của Đảng đã thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh.",
+      true,
+      "The Party's first Political Platform reflected the very basic contents of Ho Chi Minh's thought.",
+      "Đúng. Giáo trình nêu Cương lĩnh chính trị đầu tiên thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "6",
+      "Đại hội VII của Đảng (1991) khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.",
+      true,
+      "The 7th National Party Congress affirmed Marxism-Leninism and Ho Chi Minh's thought as the ideological foundation and guideline for action.",
+      "Đúng. Đây là mốc lớn tại Đại hội VII (1991)."
+    ],
+    [
+      "9",
+      "UNESCO đã ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam.",
+      true,
+      "UNESCO recognized Ho Chi Minh as a Hero of National Liberation and a Great Man of Culture of Viet Nam.",
+      "Đúng. Nghị quyết 24C/18.6.5 (1987) của UNESCO ghi nhận danh hiệu này."
+    ],
+    [
+      "9-10",
+      "Đối tượng nghiên cứu môn Tư tưởng Hồ Chí Minh chỉ giới hạn ở các tác phẩm văn bản do Hồ Chí Minh viết.",
+      false,
+      "It includes Ho Chi Minh's whole system of views in his legacy and the process of realizing those views in practice.",
+      "Sai. Đối tượng nghiên cứu gồm cả hệ thống quan điểm trong di sản và quá trình hiện thực hóa trong thực tiễn."
+    ],
+    [
+      "11-12",
+      "Trong nghiên cứu tư tưởng Hồ Chí Minh, có thể tuyệt đối hóa lý luận và xem nhẹ thực tiễn.",
+      false,
+      "Theory and practice must be unified; neither side should be absolutized.",
+      "Sai. Giáo trình yêu cầu thống nhất lý luận và thực tiễn, không tuyệt đối hóa mặt nào."
+    ],
+    [
+      "13-14",
+      "Quan điểm toàn diện và hệ thống đòi hỏi phải thấy hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+      true,
+      "A comprehensive and systemic view requires seeing the core: national independence associated with socialism.",
+      "Đúng. Các quan điểm của Người gắn kết quanh hạt nhân cốt lõi độc lập dân tộc gắn liền với CNXH."
+    ],
+    [
+      "15",
+      "Khi nghiên cứu tư tưởng Hồ Chí Minh, chỉ cần phương pháp lịch sử mà không cần phương pháp logic.",
+      false,
+      "The logical and historical methods must be closely combined.",
+      "Sai. Giáo trình nhấn mạnh phải kết hợp chặt chẽ phương pháp logic và phương pháp lịch sử."
+    ],
+    [
+      "18-21",
+      "Học tập môn Tư tưởng Hồ Chí Minh có ý nghĩa góp phần nâng cao năng lực tư duy lý luận, bồi dưỡng đạo đức cách mạng và rèn luyện phương pháp công tác.",
+      true,
+      "Studying Ho Chi Minh's thought helps improve theoretical thinking, revolutionary ethics, and working methods.",
+      "Đúng. Đây là các ý nghĩa chính của môn học được nêu ở chương 1."
+    ]
+  ],
+  "sa": [
+    [
+      "2-3",
+      "Trình bày ngắn gọn nội hàm khái niệm tư tưởng Hồ Chí Minh theo Đại hội XI của Đảng (2011).",
+      "Theo Đại hội XI (2011), tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam; là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi.",
+      [
+        "Nêu đúng: hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam",
+        "Nêu cơ sở: vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin; kế thừa truyền thống dân tộc; tiếp thu tinh hoa văn hóa nhân loại",
+        "Nêu ý nghĩa: tài sản tinh thần to lớn, quý giá của Đảng và dân tộc, soi đường cho cách mạng",
+        "Trình bày rõ ràng, đủ các ý chính của khái niệm"
+      ],
+      "Khái niệm Đại hội XI gồm 3 ý: nội dung/bản chất (hệ thống quan điểm toàn diện, sâu sắc), cơ sở hình thành (Mác - Lênin + truyền thống dân tộc + tinh hoa nhân loại), và ý nghĩa/giá trị."
+    ],
+    [
+      "10-15",
+      "Nêu đối tượng nghiên cứu và một số nguyên tắc phương pháp luận cơ bản khi nghiên cứu môn Tư tưởng Hồ Chí Minh.",
+      "Đối tượng nghiên cứu là toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người và quá trình hệ thống quan điểm đó vận động, hiện thực hóa trong thực tiễn cách mạng Việt Nam. Các nguyên tắc phương pháp luận cơ bản gồm: thống nhất tính đảng và tính khoa học; thống nhất lý luận và thực tiễn; quan điểm lịch sử - cụ thể; quan điểm toàn diện và hệ thống; quan điểm kế thừa và phát triển.",
+      [
+        "Nêu đối tượng: hệ thống quan điểm trong di sản của Hồ Chí Minh",
+        "Nêu đối tượng: quá trình vận động/hiện thực hóa trong thực tiễn",
+        "Nêu được ít nhất 3 nguyên tắc phương pháp luận đúng",
+        "Giải thích ngắn gọn được yêu cầu của các nguyên tắc"
+      ],
+      "Môn học nghiên cứu cả hệ thống quan điểm và sự vận động của nó trong thực tiễn; phương pháp luận dựa trên Mác - Lênin và phải bảo đảm các nguyên tắc nêu trên."
+    ],
+    [
+      "18-21",
+      "Vì sao việc học tập môn Tư tưởng Hồ Chí Minh có ý nghĩa quan trọng đối với sinh viên?",
+      "Học tập môn Tư tưởng Hồ Chí Minh giúp sinh viên nâng cao năng lực tư duy lý luận, hiểu hệ thống quan điểm của Hồ Chí Minh về cách mạng Việt Nam; góp phần giáo dục đạo đức cách mạng, củng cố niềm tin khoa học, bồi dưỡng lòng yêu nước; đồng thời giúp xây dựng, rèn luyện phương pháp và phong cách tư duy, làm việc, ứng xử phù hợp với điều kiện thực tiễn.",
+      [
+        "Nêu ý nghĩa nâng cao năng lực tư duy lý luận/tri thức khoa học",
+        "Nêu ý nghĩa giáo dục đạo đức cách mạng, niềm tin, yêu nước",
+        "Nêu ý nghĩa rèn luyện phương pháp/phong cách công tác, học tập",
+        "Liên hệ được với trách nhiệm rèn luyện của sinh viên"
+      ],
+      "Chương 1 nêu 3 ý nghĩa: nâng cao năng lực tư duy lý luận; giáo dục đạo đức cách mạng, củng cố niềm tin, bồi dưỡng lòng yêu nước; xây dựng, rèn luyện phương pháp và phong cách công tác."
+    ]
+  ]
+}

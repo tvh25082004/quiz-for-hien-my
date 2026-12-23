@@ -1,92 +1,335 @@
-{"mcq":[
-["2,4","A forward contract is best contrasted with a spot contract because the spot contract:","is an agreement to buy or sell an asset today","is an agreement to buy or sell an asset next month","gives the holder a right rather than an obligation","is always settled through a clearing house","Spot là mua/bán ngay hôm nay; forward là tại một thời điểm xác định trong tương lai với giá xác định."],
-["5","In a forward contract, the party that agrees to sell the asset on the agreed date holds:","a short position","a long position","a spot position","a neutral position","Seller = short position; Buyer = long position."],
-["6","Which statement about forward contracts is correct?","They are bilateral agreements traded in the OTC market","They are multilateral agreements traded on an exchange","They are settled every day through a margin account","They are standardized by the exchange’s clearing house","Forward là thoả thuận song phương, giao dịch OTC, giữ đến đáo hạn, payoff xác định khi đáo hạn."],
-["7","With delivery price K and spot price ST at maturity, the payoff of a LONG forward is:","ST − K","K − ST","Max(ST − K, 0)","K × ST","Bên mua trả K để nhận tài sản trị giá ST → payoff = ST − K (có thể âm). Max(ST − K, 0) là của quyền chọn mua."],
-["7","A trader is SHORT a forward with delivery price $50. At maturity the spot price is $46. The payoff per unit is:","+$4","−$4","+$46","$0","Short forward: K − ST = 50 − 46 = +4."],
-["7","The payoff line of a long forward position is:","upward sloping, crossing zero at ST = K","downward sloping, crossing zero at ST = K","flat until ST = K and upward sloping afterwards","upward sloping, crossing zero at ST = 0","Payoff ST − K tăng theo ST và bằng 0 khi ST = K. Dạng nằm ngang rồi dốc lên là của call option."],
-["8","Which is an ADVANTAGE of a forward contract?","No collateral is required and terms are flexible","It is highly liquid and a counterparty is easy to find","It has no default risk because of the clearing house","It is marked to market so that losses never accumulate","Ưu điểm của forward: không cần tài sản bảo đảm, linh hoạt. Nhược điểm: rủi ro đối tác và thanh khoản kém."],
-["8","Which pair lists the main DISADVANTAGES of a forward contract?","Default risk and lack of liquidity","Daily settlement and high margins","Collateral needs and rigid terms","Standard sizes and price limits","Nhược điểm: rủi ro vỡ nợ của đối tác (cần thông tin để sàng lọc) và thiếu thanh khoản (khó tìm đối tác)."],
-["10","For an asset that provides no income, the forward price is:","F0 = S0 × e^(rT)","F0 = S0 × e^(−rT)","F0 = S0 × (1 − rT)","F0 = S0 + e^(rT)","Tài sản không có thu nhập: F0 = S0·e^(rT), trong đó r là lãi suất phi rủi ro kỳ hạn T."],
-["10","In F0 = S0·e^(rT), r denotes:","the risk-free interest rate for maturity T","the expected return on the underlying asset","the coupon rate paid by the underlying bond","the storage cost as a percentage of the price","r là lãi suất phi rủi ro cho kỳ hạn T, không phải lợi suất kỳ vọng của tài sản."],
-["11","A non-dividend stock trades at $40, the 3-month rate is 5% p.a. (continuous) and the 3-month forward price is $43. What is the arbitrage strategy?","Borrow $40, buy the stock, and sell the forward at $43","Short the stock, lend $40, and buy the forward at $43","Buy the forward at $43 and keep $40 in cash meanwhile","Sell the stock today and also sell the forward at $43","Giá lý thuyết = 40e^(0.05×0.25) = 40.50 < 43 → forward đang bị định giá cao: vay tiền mua cổ phiếu, bán forward."],
-["11","In the same example (S0 = $40, forward $43, 3 months, 5%), the riskless profit per share at maturity is about:","$2.50","$3.00","$0.50","$2.00","Trả nợ 40e^(0.0125) = 40.50, nhận 43 → lãi 43 − 40.50 ≈ 2.50 USD."],
-["12","A zero-coupon bond maturing in 1 year costs $930. With a 4-month risk-free rate of 6% (continuous), the 4-month forward price is about:","$948.79","$985.80","$930.00","$911.58","F0 = 930 × e^(0.06×4/12) = 930 × e^0.02 = 948.79. Dùng T = 4 tháng (kỳ hạn forward), không phải 1 năm."],
-["12","In the forward contract on the $930 zero-coupon bond, which T should be used in the formula?","4 months, the life of the forward contract","12 months, the remaining life of the bond","8 months, the bond’s life after delivery","16 months, the two lives added together","T là thời gian đến ngày giao hàng của hợp đồng forward (4/12 năm), không phải kỳ hạn trái phiếu."],
-["13","When an asset provides a known cash income with present value I, the forward price is:","(S0 − I) × e^(rT)","(S0 + I) × e^(rT)","S0 × e^(rT) − I","S0 × e^((r+I)T)","F0 = (S0 − I)e^(rT), I là giá trị hiện tại của thu nhập trong thời hạn hợp đồng."],
-["13","A bond costs $900 and pays income whose present value is $40 during a 1-year forward. With r = 4% (continuous), the forward price is about:","$895.10","$978.36","$936.73","$860.00","F0 = (900 − 40) × e^0.04 = 860 × 1.04081 = 895.10."],
-["14","For an asset with a known average yield q (continuous), the forward price is:","S0 × e^((r − q)T)","S0 × e^((r + q)T)","S0 × e^((q − r)T)","(S0 − q) × e^(rT)","F0 = S0·e^((r−q)T). Lợi suất tài sản làm giảm giá kỳ hạn."],
-["15","U is the present value of storage costs. The forward price of a commodity is:","(S0 + U) × e^(rT)","(S0 − U) × e^(rT)","S0 × e^(rT) − U","S0 × e^((r − U)T)","Chi phí lưu kho giống như thu nhập âm nên được cộng: F0 = (S0 + U)e^(rT)."],
-["15,16","Storage cost is u per annum as a proportion of the commodity’s value. Which formula follows cost-of-carry logic (slide 15)?","F0 = S0 × e^((r + u)T)","F0 = S0 × e^((r − u)T)","F0 = S0 × e^((u − r)T)","F0 = (S0 − u) × e^(rT)","Chi phí lưu kho làm TĂNG giá kỳ hạn: e^((r+u)T) như slide 15. Lưu ý: slide 16 in dấu trừ (r − u), nhiều khả năng là lỗi gõ vì mâu thuẫn với slide 15 và với (S0 + U)."],
-["16","Everything else equal, which change LOWERS the forward price of an asset?","A higher income or yield on the asset","A higher risk-free interest rate","A higher storage cost of the asset","A higher spot price of the asset","Thu nhập/lợi suất (I, q) làm giảm F0; r, U và S0 tăng làm F0 tăng."],
-["18,19","In a forward foreign currency contract, the exchange rate is agreed:","at the initial time, when the contract is signed","at maturity, using the spot rate of that day","daily, according to the exchange’s settlement","by the central bank on the day of delivery","Tỷ giá kỳ hạn được thoả thuận ngay tại thời điểm ký hợp đồng, giao dịch diễn ra trong tương lai."],
-["20","The ‘outright rate’ is:","the exchange rate for the future-dated deal","the adjustment added to the spot rate","the spread between the bid and ask rates","the spot rate quoted to retail customers","Outright rate là tỷ giá áp dụng cho giao dịch trong tương lai; phần điều chỉnh so với spot là forward/swap points."],
-["20","If forward points are positive, the base currency is trading at:","a forward premium","a forward discount","par with the spot rate","a convenience yield","Điểm kỳ hạn dương → forward premium; âm → forward discount."],
-["21","Spot is 1.3000–1.3005 and 3-month points are 42–44. The 3-month outright rate is:","1.3042–1.3049","1.2958–1.2961","1.3044–1.3047","1.3420–1.3445","Điểm dương nên cộng: bid 1.3000 + 0.0042 = 1.3042; ask 1.3005 + 0.0044 = 1.3049."],
-["21","Spot is 1.3000–1.3005 and 9-month points are quoted 44–42. The outright rate is:","1.2956–1.2963","1.3044–1.3047","1.2958–1.2961","1.2560–1.2585","Điểm trái > điểm phải → discount, phải trừ: 1.3000 − 0.0044 = 1.2956; 1.3005 − 0.0042 = 1.2963."],
-["21","In the quotation table, how does the outright spread compare with the spot spread of 0.0005?","It is wider for every maturity shown","It is narrower for every maturity shown","It is identical for every maturity shown","It is wider only for the premium rows","Spread outright: 0.0007, 0.0008, 0.0007, 0.0008 – luôn rộng hơn spot 0.0005."],
-["22","The forward exchange rate under continuous compounding is (r domestic, rf foreign):","F0 = S0 × e^((r − rf)T)","F0 = S0 × e^((rf − r)T)","F0 = S0 × e^((r + rf)T)","F0 = S0 × (r − rf) × T","F0 = S0·e^((r − rf)T): ngoại tệ giống tài sản có lợi suất rf (q = rf)."],
-["23","The two investment alternatives behind the forward exchange rate formula are:","invest at rf abroad, or convert to domestic currency and invest at r","buy the currency forward, or buy a call option on the same currency","borrow at r at home, or borrow at rf abroad with no conversion","invest at r abroad, or convert to foreign currency and hold cash","Hai cách: đầu tư ngoại tệ với rf (rồi bán kỳ hạn) hoặc đổi sang nội tệ và đầu tư với r. Không có arbitrage thì hai cách bằng nhau."],
-["24","2-year rates are 3% in Australia and 1% in the US; spot is 0.9800 USD per AUD. The 2-year forward rate is about:","0.9416","1.0200","0.9606","0.9800","USD là đồng nội tệ (đồng định giá): F0 = 0.98 × e^((0.01 − 0.03)×2) = 0.98 × e^(−0.04) = 0.9416."],
-["22,24","If the domestic interest rate is higher than the foreign rate, the foreign currency trades at:","a forward premium","a forward discount","the same forward and spot rate","a rate fixed by arbitrageurs at zero","r > rf → e^((r−rf)T) > 1 → F0 > S0 → ngoại tệ có điểm kỳ hạn dương (premium)."],
-["25,26","Vinaconex must pay USD 1 million for imports in 3 months. What is its risk?","The USD appreciates against the VND","The USD depreciates against the VND","The price of coffee in USD falls","The exporter delivers goods too early","Nhà nhập khẩu phải trả USD (vị thế đoản USD) → rủi ro khi USD tăng giá."],
-["26","How should the importer Vinaconex hedge its USD 1 million payable due in 3 months?","Buy USD forward for 3 months","Sell USD forward for 3 months","Short a 3-month interest rate FRA","Sell USD on the spot market today","Cần USD trong tương lai → mua USD kỳ hạn để cố định tỷ giá."],
-["26","The bank quotes 3-month forward USD at 20,750–20,850 VND. How much VND will importer Vinaconex pay for USD 1 million if hedged?","20.85 billion","20.75 billion","20.70 billion","20.67 billion","Khách hàng mua USD theo giá bán (ask) của ngân hàng: 20,850 × 1 triệu = 20.85 tỷ VND."],
-["26","Vinacafe will receive USD 1 million in 3 months; the forward quote is 20,750–20,850. Its hedge locks in:","20.75 billion VND by selling USD forward","20.85 billion VND by selling USD forward","20.75 billion VND by buying USD forward","20.67 billion VND by selling USD forward","Nhà xuất khẩu bán USD kỳ hạn theo giá mua (bid) của ngân hàng: 20,750 → 20.75 tỷ VND. Rủi ro là USD giảm giá."],
-["27,28","A bank funds a 1,000bn VND loan (10%) and a USD loan worth 1,000bn VND (12%) with 2,000bn VND deposits (8%). S0 = S1 = 20,000. Its profit rate is:","3.0%","4.4%","1.6%","2.0%","Thu: 1,100 + 1,120 = 2,220; trả 2,160 → lãi 60/2,000 = 3.0%."],
-["27,28","In the same bank (USD loan funded with VND deposits), what happens if S1 falls to 19,500?","The profit rate falls to 1.6%","The profit rate rises to 4.4%","The profit rate stays at 3.0%","The profit rate falls to 2.47%","USD cho vay = 50 triệu, thu về 56 triệu × 19,500 = 1,092 tỷ. Lãi = 1,100 + 1,092 − 2,160 = 32 → 1.6%."],
-["27,28","The bank with the USD loan sells its USD 56 million proceeds forward at 20,200. Its locked-in profit rate is:","3.56%","3.00%","4.40%","2.47%","56 triệu × 20,200 = 1,131.2 tỷ; lãi = 1,100 + 1,131.2 − 2,160 = 71.2 → 3.56%."],
-["29,30","A bank holds only VND loans but has 1-year USD deposits. It is exposed to:","USD appreciation, hedged by buying USD forward","USD depreciation, hedged by selling USD forward","USD appreciation, hedged by selling USD forward","USD depreciation, hedged by buying USD forward","Nợ USD không có tài sản USD tương ứng → lo USD tăng giá → mua USD kỳ hạn."],
-["29,30","Assets: 2,000bn VND loan (10%). Liabilities: 1,000bn VND deposit (8%) and a USD deposit worth 1,000bn (6%), S0 = 20,000. What is the profit rate if S1 = 20,500?","1.675%","4.325%","3.000%","2.470%","USD phải trả 53 triệu × 20,500 = 1,086.5 tỷ. Lãi = 2,200 − 1,080 − 1,086.5 = 33.5 → 1.675%."],
-["29,30","That bank with USD deposits buys USD 53 million forward at 20,200. The hedged profit rate is:","2.47%","3.56%","3.00%","4.33%","53 triệu × 20,200 = 1,070.6 tỷ; lãi = 2,200 − 1,080 − 1,070.6 = 49.4 → 2.47%."],
-["32","In a forward-forward deposit (FFD), the long party:","agrees to borrow a principal during a specified future period","agrees to lend a principal during a specified future period","agrees to exchange fixed interest for floating interest only","agrees to buy a foreign currency on a specified future date","FFD: bên long cam kết đi vay, bên short cam kết cho vay một khoản gốc trong một khoảng thời gian tương lai."],
-["33,34","A key difference between an FFD and an FRA is that:","the FFD uses a real principal, the FRA a notional principal","the FFD uses a notional principal, the FRA a real principal","the FFD is a currency contract, the FRA an interest contract","the FFD has a floating rate, the FRA has no reference rate","FFD: gốc thực sự được giao nhận. FRA: gốc chỉ là danh nghĩa, chỉ thanh toán chênh lệch lãi."],
-["34","An FRA is equivalent to an agreement in which:","interest at rate RK is exchanged for interest at the market rate","principal in one currency is exchanged for another currency","a premium is exchanged for the right to borrow at rate RK","a fixed-rate bond is exchanged for a floating-rate deposit","FRA tương đương trao đổi lãi theo RK (cố định trước) lấy lãi theo lãi suất thị trường (ví dụ LIBOR)."],
-["35","In FRA terminology, RM is:","the market rate observed at T1 for the period T1–T2","the rate agreed at the start for the period T1–T2","the market rate observed at T2 for the period 0–T1","the maintenance rate required by the clearing house","RM: lãi suất thị trường thực tế quan sát tại T1 cho giai đoạn T1–T2. RK là lãi suất thoả thuận."],
-["36","If settled at T2, the cash flow to the LONG position in an FRA is:","L × (RM − RK) × (T2 − T1)","L × (RK − RM) × (T2 − T1)","L × (RM − RK) × T1","L × RK × (T2 − T1)","Long FRA nhận RM trả RK → L(RM − RK)(T2 − T1). Có lợi khi lãi suất thị trường tăng."],
-["37","Why is the FRA payoff divided by 1 + RM(T2 − T1) when settled at T1?","To discount the T2 amount back to T1 at the market rate","To convert the payoff into another currency at spot","To add a margin that compensates for default risk","To adjust the principal for the agreed fixed rate","FRA thường thanh toán tại T1 thay vì T2 nên phải chiết khấu về T1 theo RM."],
-["38","A company uses an FRA to receive a fixed 4% on $100 million for 3 months starting in 3 years. 3-month LIBOR turns out to be 4.5%. The outcome is:","a loss, because it receives 4% when the market rate is 4.5%","a gain, because the market rate is higher than the fixed rate","a loss, because it pays a fixed 4% and receives 4.5%","neither gain nor loss, because the principal is notional","Công ty nhận cố định = short FRA. RM > RK → lỗ."],
-["38","In that example, the cash flow to the company at 3 years (time T1) is about:","−$123,609","−$125,000","+$123,609","−$500,000","Tại T2: 100m × (4% − 4.5%) × 0.25 = −125,000. Chiết khấu về T1: −125,000/(1 + 0.045×0.25) = −123,609."],
-["39,40","Which position hedges against INCREASING interest rates?","Long FRA","Short FRA","Short forward on USD","Lending through an FFD","Long FRA có lãi khi lãi suất tăng, bù cho tổn thất từ rủi ro vốn có."],
-["40","The inherent exposure line of a bank hedged with a SHORT FRA shows profit that:","falls when interest rates fall","falls when interest rates rise","is unaffected by interest rates","rises when interest rates fall","Short FRA phòng ngừa lãi suất GIẢM: rủi ro vốn có là lợi nhuận giảm khi lãi suất giảm (đường dốc lên)."],
-["41","A bank has a 2-year fixed loan (10%) funded by a 1-year deposit (8%), both 100bn VND. What is its risk?","Rates rise after year 1, when the deposit must be refinanced","Rates fall after year 1, when the loan must be reinvested","Rates rise after year 2, when the loan has been repaid","Rates fall immediately, before the deposit has matured","Sau 1 năm phải huy động lại vốn để tài trợ khoản cho vay còn 1 năm → lo lãi suất tăng (rủi ro tái tài trợ)."],
-["41","How can that bank (2-year loan, 1-year deposit) hedge?","Borrow through an FFD or go long an FRA for year 2","Lend through an FFD or go short an FRA for year 2","Borrow through an FFD or go short an FRA for year 1","Lend through an FFD or go long an FRA for year 1","Cần cố định chi phí vay của năm 2 → long FFD (đi vay) hoặc long FRA giai đoạn 12–24 tháng."],
-["42","A bank has a 1-year loan (10%) funded by a 2-year deposit (8%). Which hedge is appropriate?","Short FRA, because it fears lower reinvestment rates","Long FRA, because it fears higher refinancing rates","Long FRA, because it fears lower reinvestment rates","Short FRA, because it fears higher refinancing rates","Sau 1 năm khoản vay được trả, phải tái đầu tư → lo lãi suất giảm → short FRA (hoặc cho vay FFD)."]
-],"tf":[
-["6","Forward contracts are normally closed out before maturity, like futures.",false,"Forwards are held to maturity by both parties; futures are normally terminated early.","Sai. Forward được cả hai bên giữ đến đáo hạn; futures mới thường đóng sớm."],
-["7","A long forward position can produce a negative payoff.",true,"The payoff is ST − K, which is negative when the spot price at maturity is below K.","Đúng. Payoff = ST − K, âm khi ST < K."],
-["7","If ST > K, the short position in a forward makes a gain.",false,"The short’s payoff is K − ST, which is negative when ST > K.","Sai. Payoff bên short = K − ST < 0 khi ST > K."],
-["8","A forward contract requires collateral from both parties.",false,"No collateral is one of its advantages; the cost is counterparty default risk.","Sai. Không cần tài sản bảo đảm là ưu điểm của forward, đổi lại có rủi ro đối tác."],
-["8","Lack of liquidity is a disadvantage of forward contracts.",true,"Contracts are customized, so it is hard to find a counterparty.","Đúng. Hợp đồng riêng biệt nên khó tìm đối tác."],
-["10","For a non-income asset and a positive interest rate, the forward price is above the spot price.",true,"F0 = S0·e^(rT) and e^(rT) > 1 when r > 0 and T > 0.","Đúng. e^(rT) > 1 khi r > 0 nên F0 > S0."],
-["11","If the market forward price is higher than S0·e^(rT), arbitrageurs buy the forward and short the asset.",false,"They sell the overpriced forward and buy the asset with borrowed money.","Sai. Forward bị định giá cao nên phải BÁN forward, vay tiền mua tài sản."],
-["13,14","Income paid by the underlying asset reduces its forward price.",true,"F0 = (S0 − I)e^(rT) or S0·e^((r−q)T): the forward buyer does not receive the income.","Đúng. Người mua forward không nhận thu nhập đó nên giá kỳ hạn thấp hơn."],
-["15","Storage costs reduce the forward price of a commodity.",false,"They raise it: F0 = (S0 + U)e^(rT), since holding the commodity costs more.","Sai. Chi phí lưu kho làm tăng giá kỳ hạn: F0 = (S0 + U)e^(rT)."],
-["19","In a currency forward, the exchange rate is fixed when the contract matures.",false,"The forward rate is contracted at the initial time; only the exchange happens later.","Sai. Tỷ giá được chốt ngay khi ký, việc trao đổi tiền mới diễn ra trong tương lai."],
-["20","Negative forward points mean the base currency trades at a forward discount.",true,"The points are subtracted from spot, so the outright forward rate is below spot.","Đúng. Điểm âm bị trừ khỏi spot nên tỷ giá kỳ hạn thấp hơn giao ngay."],
-["22,24","A currency with a higher interest rate than the pricing currency has a forward rate below spot.",true,"F0 = S0·e^((r − rf)T); with rf > r the exponent is negative, e.g. AUD falls from 0.9800 to 0.9416.","Đúng. rf > r → số mũ âm → F0 < S0, ví dụ AUD từ 0.9800 xuống 0.9416."],
-["26","An exporter that will receive USD should buy USD forward to hedge.",false,"It should sell USD forward, because it loses if the USD depreciates.","Sai. Nhà xuất khẩu nên BÁN USD kỳ hạn vì lo USD giảm giá."],
-["27,28","A bank with USD loans funded by VND deposits gains if the USD appreciates.",true,"It has a long USD position; at 20,500 its profit rate rises from 3.0% to 4.4%.","Đúng. Ngân hàng trường USD; S1 = 20,500 thì tỷ suất tăng từ 3.0% lên 4.4%."],
-["33,35","Both the FFD and the FRA involve lending a real principal.",false,"The FFD has a real principal; the principal of an FRA is only notional.","Sai. FFD có gốc thực; FRA chỉ có gốc danh nghĩa."],
-["36","The long position in an FRA gains when the market rate RM is above the agreed rate RK.",true,"Its cash flow is L(RM − RK)(T2 − T1), which is positive when RM > RK.","Đúng. Dòng tiền L(RM − RK)(T2 − T1) > 0 khi RM > RK."],
-["37","FRAs are usually settled at T2, at the end of the interest period.",false,"They are usually settled at T1, so the payoff is discounted by 1 + RM(T2 − T1).","Sai. Thường thanh toán tại T1 nên payoff được chiết khấu."],
-["40","A short FRA is used to hedge against rising interest rates.",false,"A long FRA hedges rising rates; a short FRA hedges falling rates.","Sai. Long FRA phòng ngừa lãi suất tăng; short FRA phòng ngừa lãi suất giảm."],
-["42","A bank whose loan matures before its deposit is exposed to falling interest rates.",true,"It must reinvest the repaid loan, possibly at a lower rate, while still paying the fixed deposit rate.","Đúng. Phải tái đầu tư với lãi suất có thể thấp hơn trong khi vẫn trả lãi tiền gửi cố định."],
-["26","Trung Nguyen will receive USD 1 million for coffee exports in three months, so it faces the risk that the US dollar depreciates against the dong.",true,"A weaker dollar means the same USD 1 million is converted into fewer dong.","Đúng. Nhận USD trong tương lai nên sợ USD giảm giá so với VND."],
-["26","A Vietnamese importer that must pay USD 1 million in three months should sell USD forward.",false,"It needs dollars in the future, so it should BUY USD forward to protect itself against a rise in the dollar.","Sai. Phải trả USD → MUA USD kỳ hạn."],
-["21,26","With a 3-month forward quote of VND/USD 20,750 – 20,850, an exporter selling USD forward receives VND 20,850 per dollar.",false,"The bank buys dollars at its bid rate, 20,750; 20,850 is the rate at which the bank sells dollars.","Sai. Ngân hàng mua USD theo giá bid 20.750; 20.850 là giá ngân hàng bán ra."],
-["27,28","A bank that funds USD loans with VND deposits can hedge its exchange rate risk by selling USD forward.",true,"It has a long USD position, so selling the principal and interest forward fixes their value in dong.","Đúng. Đang giữ tài sản USD (long USD) → bán USD kỳ hạn cả gốc lẫn lãi."],
-["40,41","A bank with a 2-year fixed-rate loan funded by a 1-year deposit should take a long position in an FRA.",true,"It must refinance after one year and fears higher rates; a long FRA gains when rates rise.","Đúng. Sau 1 năm phải huy động lại, sợ lãi tăng → long FRA."],
-["40","A company that will deposit money in six months and fears lower interest rates should take a long FRA.",false,"It should take a short FRA, which pays off when the market rate falls below the agreed rate.","Sai. Sợ lãi giảm → short FRA."]
-],"sa":[
-["26","Trung Nguyen Coffee will export coffee to the United States in the next three months and will receive USD 1 million in three months' time. What risk will the company face, and what can it do to hedge this risk?","Risk: exchange rate (foreign currency) risk – if the USD depreciates against the VND over the next three months, the USD 1 million will be converted into fewer VND, reducing revenue and profit.\nHedge: enter into a 3-month forward contract now to SELL USD 1 million to a bank at the forward rate (take a short position in USD). Alternatives: sell USD futures, or buy a put option on USD.\nResult: the VND amount to be received is fixed today, whatever the spot rate in three months; the company gives up any gain if the USD appreciates.",["Gọi tên rủi ro tỷ giá (exchange rate risk)","Chỉ rõ: USD GIẢM giá so với VND → thu về ít VND hơn","Giải pháp: ký forward 3 tháng BÁN 1 triệu USD (hoặc futures / mua put)","Nêu kết quả: khoá được số VND nhận về, mất lợi nếu USD tăng"],"Công ty sẽ NHẬN USD nên sợ USD mất giá. Ký hợp đồng kỳ hạn bán 1 triệu USD kỳ hạn 3 tháng để chốt tỷ giá ngay hôm nay."],
-["26","Vinaconex has imported equipment worth USD 1 million, payable in three months. Spot VND/USD is 20,670 – 20,700 and the 3-month forward rate is 20,750 – 20,850. What risk does it face, and what can it do to hedge this risk? Show the amount in VND.","Risk: exchange rate risk – if the USD appreciates, Vinaconex needs more VND to pay USD 1 million.\nHedge: BUY USD 1 million 3-month forward at the bank's selling (ask) rate, 20,850.\nResult: the cost is fixed at 1,000,000 × 20,850 = VND 20.85 billion, whatever the spot rate in three months.",["Nêu rủi ro: USD TĂNG giá → tốn nhiều VND hơn","Giải pháp: MUA USD kỳ hạn 3 tháng","Dùng đúng tỷ giá bán của ngân hàng 20.850","Tính chi phí 20,85 tỷ VND"],"Nhà nhập khẩu mua USD nên dùng giá ngân hàng bán (ask) = 20.850."],
-["26","Vinacafe has exported coffee worth USD 1 million, payable in three months. Spot VND/USD is 20,670 – 20,700 and the 3-month forward rate is 20,750 – 20,850. What risk does it face, and what can it do to hedge this risk? Show the amount in VND.","Risk: exchange rate risk – if the USD depreciates, the USD 1 million will be worth fewer VND.\nHedge: SELL USD 1 million 3-month forward at the bank's buying (bid) rate, 20,750.\nResult: revenue is fixed at 1,000,000 × 20,750 = VND 20.75 billion, whatever the spot rate in three months.",["Nêu rủi ro: USD GIẢM giá → thu về ít VND hơn","Giải pháp: BÁN USD kỳ hạn 3 tháng","Dùng đúng tỷ giá mua của ngân hàng 20.750","Tính doanh thu 20,75 tỷ VND"],"Nhà xuất khẩu bán USD nên dùng giá ngân hàng mua (bid) = 20.750."],
-["27,28","A bank has a VND 1,000 billion domestic loan (1 year, 10%) and a VND 1,000 billion-equivalent USD loan (1 year, 12%), funded by VND 2,000 billion of deposits (1 year, 8%). S0 = 20,000 VND/USD and the 1-year forward rate is 20,200. What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – the bank holds a USD asset funded in VND, so it loses if the USD depreciates.\nHedge: SELL forward the USD principal and interest: USD 50 million × 1.12 = USD 56 million at 20,200 = VND 1,131.2 billion.\nResult: receipts 1,100 + 1,131.2 = 2,231.2; deposit repayment 2,160; profit VND 71.2 billion = 3.56%, fixed. (Unhedged at S1 = 19,500 the profit rate would be only 1.6%.)",["Nêu rủi ro: USD giảm giá (tài sản USD, nguồn vốn VND)","Bán kỳ hạn cả gốc và lãi: USD 56 triệu","Tính số VND thu về 1.131,2 tỷ","Lợi nhuận cố định 71,2 tỷ (3,56%)"],"USD vay ra: 1.000 tỷ / 20.000 = 50 triệu; cuối năm 56 triệu. 56 × 20.200 = 1.131,2 tỷ; cộng 1.100 tỷ, trừ 2.160 tỷ còn 71,2 tỷ."],
-["29,30","A bank has a VND 2,000 billion domestic loan (1 year, 10%), funded by a VND 1,000 billion deposit (1 year, 8%) and a USD deposit worth VND 1,000 billion (1 year, 6%). S0 = 20,000 VND/USD and the 1-year forward rate is 20,200. What risk does it face, and what can it do to hedge this risk?","Risk: exchange rate risk – the bank owes USD but lends in VND, so it loses if the USD appreciates.\nHedge: BUY forward the USD needed to repay: USD 50 million × 1.06 = USD 53 million at 20,200 = VND 1,070.6 billion.\nResult: receipts 2,200; payments 1,080 + 1,070.6 = 2,150.6; profit VND 49.4 billion = 2.47%, fixed.",["Nêu rủi ro: USD TĂNG giá (nợ USD, cho vay VND)","Mua kỳ hạn cả gốc và lãi: USD 53 triệu","Tính số VND phải trả 1.070,6 tỷ","Lợi nhuận cố định 49,4 tỷ (2,47%)"],"USD huy động 50 triệu, phải trả 53 triệu. 53 × 20.200 = 1.070,6 tỷ. Lãi = 2.200 − 1.080 − 1.070,6 = 49,4 tỷ."],
-["41,33,40","A bank has a VND 100 billion loan for 2 years at 10%, funded by a VND 100 billion 1-year deposit at 8%. What risk does the bank face, when does it arise, and how can it hedge using an FRA or a forward-forward deposit?","Risk: interest rate (refinancing) risk at the end of year 1: the deposit matures before the loan, so if rates rise the bank must raise new funds at a higher cost in year 2.\nHedge with FRA: take a LONG FRA on VND 100 billion for year 2; if the market rate is above the agreed rate, the FRA pays the difference.\nHedge with FFD: take the LONG (borrowing) side of a forward-forward deposit, agreeing today to borrow VND 100 billion in year 2 at a fixed rate.",["Rủi ro: lãi suất TĂNG","Thời điểm: cuối năm 1, khi phải huy động lại","FRA: long FRA cho năm thứ 2","FFD: thoả thuận đi vay (long) năm thứ 2 với lãi cố định"],"Huy động ngắn, cho vay dài → sợ lãi tăng → long FRA hoặc long FFD."],
-["42,33,40","A bank has a VND 100 billion loan for 1 year at 10%, funded by a VND 100 billion 2-year deposit at 8%. What risk does the bank face, when does it arise, and how can it hedge using an FRA or a forward-forward deposit?","Risk: interest rate (reinvestment) risk at the end of year 1: the loan is repaid while the deposit still costs 8%, so if rates fall the bank must relend at a lower rate.\nHedge with FRA: take a SHORT FRA on VND 100 billion for year 2; it pays when the market rate is below the agreed rate.\nHedge with FFD: take the SHORT (lending) side of a forward-forward deposit, agreeing today to lend VND 100 billion in year 2 at a fixed rate.",["Rủi ro: lãi suất GIẢM","Thời điểm: cuối năm 1, khi phải cho vay lại","FRA: short FRA cho năm thứ 2","FFD: thoả thuận cho vay (short) năm thứ 2 với lãi cố định"],"Huy động dài, cho vay ngắn → sợ lãi giảm → short FRA hoặc short FFD."],
-["34,36,37,38","A company will borrow USD 100 million for 3 months, starting in 6 months, at Libor. What risk does it face, and how can an FRA hedge it? If the FRA rate is 4% and 3-month Libor turns out to be 4.5%, what is the cash flow?","Risk: interest rate risk – Libor may rise before the loan starts, raising the interest cost.\nHedge: take a LONG FRA on a notional USD 100 million for that 3-month period at 4%.\nCash flow: 100 million × (4.5% − 4%) × 0.25 = USD 125,000 received at T2, or 125,000 / (1 + 4.5% × 0.25) = USD 123,609 if settled at T1. The effective borrowing rate is 4%.",["Rủi ro: Libor TĂNG","Giải pháp: long FRA 100 triệu USD, lãi 4%","Công ty nhận 125.000 USD tại T2","Chiết khấu về T1 được khoảng 123.609 USD (lãi thực 4%)"],"L × (RM − RK) × (T2 − T1) = 100tr × 0,5% × 0,25 = 125.000; thanh toán tại T1 thì chia cho (1 + 4,5% × 0,25)."],
-["10,11","A non-dividend-paying share costs USD 40, the 3-month forward price is USD 43 and the 3-month interest rate is 5% per annum (continuously compounded). Is there an arbitrage opportunity, and what should a trader do?","Theoretical forward price: F0 = S0 × e^(rT) = 40 × e^(0.05 × 0.25) = USD 40.50. The market price of 43 is too high, so there is an arbitrage opportunity.\nAction: borrow USD 40 at 5%, buy the share now and SHORT a 3-month forward at 43.\nProfit after 3 months: 43 − 40.50 = USD 2.50 per share, with no risk.",["Tính F0 = 40,50 USD","Kết luận forward 43 bị định giá cao","Vay tiền, mua cổ phiếu, bán (short) forward","Lãi không rủi ro 2,50 USD/cổ phiếu"],"Forward thị trường > lý thuyết → cash-and-carry: vay, mua giao ngay, bán kỳ hạn."],
-["10,16","A jeweller needs 100 ounces of gold in one year. The spot price is USD 2,000 per ounce and the risk-free rate is 5% per annum (continuously compounded); ignore storage costs. What risk does it face, and what can it do to hedge this risk? What forward price would you expect?","Risk: price risk – gold may become more expensive during the year, raising production costs.\nHedge: take a LONG forward on 100 ounces for delivery in one year.\nForward price: F0 = 2,000 × e^0.05 = USD 2,102.54 per ounce, so the cost is fixed at about USD 210,254.",["Rủi ro giá vàng TĂNG","Giải pháp: long forward 100 ounce, 1 năm","Công thức F0 = S0·e^(rT)","F0 = 2.102,54 USD/ounce (tổng khoảng 210.254 USD)"],"Cần mua trong tương lai → long forward; F0 = 2000 × e^0,05."]
-]}
+{
+  "mcq": [
+    [
+      "2-6",
+      "Cơ sở thực tiễn nào trong nước tác động trực tiếp đến sự hình thành tư tưởng Hồ Chí Minh?",
+      "Thực tiễn Việt Nam cuối thế kỷ XIX đầu thế kỷ XX và thực tiễn cách mạng Việt Nam",
+      "Sự phát triển của phong trào công nghiệp hóa ở Bắc Mỹ giữa thế kỷ XIX",
+      "Cuộc cách mạng công nghiệp lần thứ tư ở châu Âu",
+      "Phong trào cải cách tôn giáo ở Tây Âu thế kỷ XVI",
+      "Chương 2 nêu cơ sở thực tiễn gồm thực tiễn Việt Nam cuối XIX đầu XX và thực tiễn cách mạng Việt Nam."
+    ],
+    [
+      "3-5",
+      "Bối cảnh xã hội Việt Nam cuối thế kỷ XIX đầu thế kỷ XX được mô tả như thế nào?",
+      "Xã hội thuộc địa nửa phong kiến, phong trào cứu nước theo hệ tư tưởng cũ thất bại",
+      "Xã hội tư bản chủ nghĩa phát triển ở trình độ cao, dân chủ đầy đủ",
+      "Xã hội phong kiến ổn định, không có xâm lược từ bên ngoài",
+      "Xã hội xã hội chủ nghĩa đã hình thành hoàn chỉnh",
+      "Giáo trình nêu Việt Nam trở thành thuộc địa nửa phong kiến; các phong trào cứu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại."
+    ],
+    [
+      "7-9",
+      "Tiền đề tư tưởng - lý luận quan trọng nhất quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh là gì?",
+      "Chủ nghĩa Mác - Lênin",
+      "Chủ nghĩa Tam dân",
+      "Tư tưởng Khổng Tử",
+      "Chủ nghĩa vô chính phủ",
+      "Chương 2 khẳng định chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất, quyết định bản chất tư tưởng Hồ Chí Minh."
+    ],
+    [
+      "8-9",
+      "Giá trị truyền thống tốt đẹp nào của dân tộc Việt Nam ảnh hưởng sâu sắc đến tư tưởng Hồ Chí Minh?",
+      "Chủ nghĩa yêu nước và truyền thống đoàn kết, nhân nghĩa, cần cù, hiếu học",
+      "Truyền thống bành trướng lãnh thổ và hiếu chiến",
+      "Truyền thống biệt lập, khép kín với các dân tộc khác",
+      "Truyền thống trọng thương mại hơn trọng đạo lý",
+      "Giáo trình nêu truyền thống yêu nước là giá trị hàng đầu; cùng với đó là đoàn kết, nhân ái, cần cù, hiếu học..."
+    ],
+    [
+      "9-11",
+      "Tinh hoa văn hóa phương Đông nào có ảnh hưởng đến Hồ Chí Minh?",
+      "Nho giáo, Phật giáo, Lão giáo và các tư tưởng tiến bộ phương Đông",
+      "Chỉ có tư tưởng pháp trị của La Mã cổ đại",
+      "Chỉ có chủ nghĩa kinh nghiệm của Anh",
+      "Chỉ có chủ nghĩa hiện sinh của Pháp",
+      "Hồ Chí Minh tiếp thu tinh hoa văn hóa phương Đông như Nho giáo (tu thân, hành đạo), Phật giáo (từ bi, cứu khổ), Lão giáo (sống hòa hợp) và tư tưởng tiến bộ khác."
+    ],
+    [
+      "11-12",
+      "Yếu tố nào thuộc nhân tố chủ quan giúp Nguyễn Ái Quốc hình thành tư tưởng Hồ Chí Minh?",
+      "Phẩm chất cá nhân, năng lực tư duy và hoạt động thực tiễn phong phú",
+      "Nguồn tài nguyên thiên nhiên phong phú của quê hương",
+      "Sự ủng hộ của chính quyền thực dân Pháp",
+      "Địa vị quý tộc trong triều đình nhà Nguyễn",
+      "Nhân tố chủ quan gồm phẩm chất đạo đức, ý chí, năng lực trí tuệ, cùng hoạt động thực tiễn, học tập ở trong và ngoài nước."
+    ],
+    [
+      "13-14",
+      "Mốc năm 1911 gắn với sự kiện nào trong cuộc đời Nguyễn Ái Quốc?",
+      "Nguyễn Tất Thành ra đi tìm đường cứu nước tại bến Nhà Rồng",
+      "Nguyễn Ái Quốc tham gia sáng lập Đảng Cộng sản Pháp",
+      "Nguyễn Ái Quốc đọc Sơ thảo luận cương của Lênin",
+      "Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng",
+      "Ngày 5/6/1911, Nguyễn Tất Thành rời bến Nhà Rồng ra đi tìm đường cứu nước."
+    ],
+    [
+      "15-16",
+      "Sự kiện nào đánh dấu bước ngoặt Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác - Lênin (1920)?",
+      "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin",
+      "Tham gia phong trào Đông Du cùng Phan Bội Châu",
+      "Viết bản Yêu sách của nhân dân An Nam gửi Hội nghị Véc-xai",
+      "Sáng lập Hội Việt Nam Cách mạng Thanh niên",
+      "Tháng 7/1920, Nguyễn Ái Quốc đọc Sơ thảo luận cương của Lênin và tìm thấy con đường cứu nước: con đường cách mạng vô sản."
+    ],
+    [
+      "16-18",
+      "Giai đoạn 1920-1930 có ý nghĩa gì trong quá trình hình thành tư tưởng Hồ Chí Minh?",
+      "Hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam",
+      "Chỉ khảo sát thực tiễn các nước tư bản phương Tây",
+      "Hoàn thiện đường lối đổi mới kinh tế thị trường",
+      "Chủ yếu hoạt động văn học nghệ thuật tại Paris",
+      "Giai đoạn 1920-1930, Nguyễn Ái Quốc truyền bá chủ nghĩa Mác - Lênin, chuẩn bị về chính trị, tư tưởng, tổ chức cho sự ra đời của Đảng."
+    ],
+    [
+      "17-18",
+      "Tác phẩm nào của Nguyễn Ái Quốc năm 1927 đã phê phán chủ nghĩa đế quốc và chuẩn bị tư tưởng cho cách mạng Việt Nam?",
+      "Đường Kách mệnh",
+      "Bản án chế độ thực dân Pháp",
+      "Nhật ký trong tù",
+      "Tuyên ngôn Độc lập",
+      "Đường Kách mệnh (1927) hệ thống quan điểm cách mạng, khẳng định con đường cách mạng vô sản và vai trò của Đảng."
+    ],
+    [
+      "18-19",
+      "Sự kiện ngày 3/2/1930 có ý nghĩa gì?",
+      "Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam",
+      "Khởi nghĩa Yên Thế bùng nổ",
+      "Cách mạng Tháng Tám thành công",
+      "Đại hội VII quốc tế Cộng sản khai mạc",
+      "Ngày 3/2/1930, Nguyễn Ái Quốc chủ trì hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam."
+    ],
+    [
+      "20-21",
+      "Trong giai đoạn 1930-1941, Hồ Chí Minh đã làm gì để bảo vệ quan điểm đúng đắn của mình?",
+      "Kiên trì giữ vững quan điểm cách mạng đúng đắn, vượt qua thử thách và khuynh hướng tả khuynh",
+      "Từ bỏ chủ nghĩa Mác - Lênin để theo chủ nghĩa cải lương",
+      "Chấp nhận đường lối chỉ đấu tranh giai cấp, bỏ qua vấn đề dân tộc",
+      "Ngừng hoạt động cách mạng và ở lại Liên Xô",
+      "Giai đoạn này Hồ Chí Minh vượt qua thử thách, kiên trì lập trường cách mạng, giữ vững đường lối độc lập dân tộc gắn với cách mạng vô sản."
+    ],
+    [
+      "22-24",
+      "Hội nghị Trung ương VIII (5/1941) do Nguyễn Ái Quốc chủ trì có quyết định quan trọng nào?",
+      "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Việt Minh",
+      "Quyết định tiến hành cải cách ruộng đất ngay lập tức",
+      "Xác định công nghiệp nặng là nhiệm vụ trung tâm",
+      "Thông qua Hiến pháp năm 1946",
+      "Hội nghị Trung ương VIII (5/1941) nêu rõ giải phóng dân tộc là nhiệm vụ bức thiết nhất, chủ trương thành lập Mặt trận Việt Minh."
+    ],
+    [
+      "24-26",
+      "Giai đoạn 1941-1969 được đánh giá là gì trong sự phát triển tư tưởng Hồ Chí Minh?",
+      "Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho cách mạng Việt Nam đi tới thắng lợi",
+      "Giai đoạn tư tưởng Hồ Chí Minh ngừng phát triển",
+      "Giai đoạn chỉ tập trung viết văn học",
+      "Giai đoạn Hồ Chí Minh rút khỏi hoạt động chính trị",
+      "Từ 1941 đến 1969, tư tưởng Hồ Chí Minh tiếp tục phát triển và soi đường cho Cách mạng Tháng Tám, kháng chiến và xây dựng CNXH ở miền Bắc."
+    ],
+    [
+      "27-28",
+      "Giá trị của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam là gì?",
+      "Là nền tảng tư tưởng và kim chỉ nam cho hành động của cách mạng Việt Nam",
+      "Chỉ là tài liệu tham khảo cho nghiên cứu lịch sử",
+      "Chỉ có giá trị trong lĩnh vực văn hóa",
+      "Chỉ áp dụng cho phong trào thanh niên một thời kỳ",
+      "Tư tưởng Hồ Chí Minh soi đường cho thắng lợi của cách mạng Việt Nam, là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng."
+    ],
+    [
+      "28-30",
+      "Giá trị của tư tưởng Hồ Chí Minh đối với sự phát triển tiến bộ của nhân loại thể hiện ở điểm nào?",
+      "Góp phần mở ra con đường giải phóng dân tộc, chống chủ nghĩa thực dân và vì hòa bình, hữu nghị, tiến bộ",
+      "Khuyến khích chiến tranh xâm lược giữa các dân tộc",
+      "Đề cao chủ nghĩa biệt lập dân tộc cực đoan",
+      "Ủng hộ chế độ phân biệt chủng tộc",
+      "Tư tưởng Hồ Chí Minh góp phần vào cuộc đấu tranh chung của nhân loại vì độc lập dân tộc, dân chủ, hòa bình và tiến bộ xã hội."
+    ],
+    [
+      "12-13",
+      "Nội dung nào thể hiện nhân tố chủ quan Hồ Chí Minh về phẩm chất cá nhân?",
+      "Lý tưởng yêu nước, thương dân; ý chí kiên cường; bản lĩnh tư duy độc lập, tự chủ, sáng tạo",
+      "Sự thừa hưởng ngai vàng và quyền lực phong kiến",
+      "Sự giàu có về tài sản cá nhân",
+      "Lợi thế quân sự từ một cường quốc bảo hộ",
+      "Hồ Chí Minh có lý tưởng yêu nước, thương dân, ý chí kiên định, tư duy độc lập sáng tạo, ham học hỏi, khiêm tốn."
+    ],
+    [
+      "7-8",
+      "Tại sao chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất của tư tưởng Hồ Chí Minh?",
+      "Vì nó trang bị thế giới quan, phương pháp luận khoa học và con đường giải phóng cho giai cấp công nhân, nhân dân lao động",
+      "Vì nó chủ trương duy trì chế độ thuộc địa",
+      "Vì nó phủ nhận vai trò của cách mạng",
+      "Vì nó tách rời lý luận khỏi thực tiễn đấu tranh",
+      "Mác - Lênin cung cấp thế giới quan, phương pháp luận cách mạng khoa học, giúp Hồ Chí Minh tìm ra con đường cứu nước đúng đắn."
+    ],
+    [
+      "23-24",
+      "Cách mạng Tháng Tám năm 1945 thành công gắn với vai trò nào của tư tưởng Hồ Chí Minh?",
+      "Soi đường cho đường lối khởi nghĩa giành chính quyền đúng đắn, kịp thời",
+      "Làm trì hoãn việc giành chính quyền độc lập",
+      "Chủ trương thỏa hiệp với thực dân Pháp",
+      "Chỉ tập trung vào cải cách văn hóa, không quan tâm chính quyền",
+      "Tư tưởng Hồ Chí Minh về giải phóng dân tộc, đại đoàn kết, khởi nghĩa giành chính quyền đã soi đường cho thắng lợi Cách mạng Tháng Tám 1945."
+    ],
+    [
+      "10-11",
+      "Tinh hoa văn hóa phương Tây nào ảnh hưởng tới Hồ Chí Minh?",
+      "Các giá trị Tự do - Bình đẳng - Bác ái và tư tưởng dân chủ tiến bộ",
+      "Tư tưởng duy trì chế độ nô lệ",
+      "Chủ nghĩa phân biệt chủng tộc",
+      "Học thuyết bảo thủ phản dân chủ",
+      "Hồ Chí Minh tiếp thu tinh hoa văn hóa phương Tây, đặc biệt các giá trị tự do, bình đẳng, bác ái và tư tưởng dân chủ tiến bộ."
+    ],
+    [
+      "31-33",
+      "Theo Hồ Chí Minh, phẩm chất đạo đức nào là nền tảng cho người cách mạng trong mọi hoàn cảnh?",
+      "Cần, kiệm, liêm, chính, chí công vô tư",
+      "Chỉ cần thông minh, không cần đạo đức",
+      "Chỉ cần lòng dũng cảm nhất thời",
+      "Chỉ cần kỹ năng giao tiếp",
+      "Các phẩm chất cần, kiệm, liêm, chính, chí công vô tư là nền tảng đạo đức cho người cách mạng."
+    ],
+    [
+      "33-36",
+      "Một bài học lớn từ quá trình hình thành tư tưởng Hồ Chí Minh là gì?",
+      "Phải biết kết hợp sức mạnh dân tộc với sức mạnh thời đại",
+      "Chỉ dựa vào sức mạnh bên ngoài",
+      "Chỉ dựa vào truyền thống mà không cần học cái mới",
+      "Tách cách mạng Việt Nam khỏi cách mạng thế giới",
+      "Hồ Chí Minh luôn kết hợp sức mạnh dân tộc với sức mạnh thời đại, nội lực với ngoại lực."
+    ],
+    [
+      "36-39",
+      "Giá trị tư tưởng Hồ Chí Minh được khẳng định trong thực tiễn cách mạng Việt Nam như thế nào?",
+      "Dẫn đường cho thắng lợi của Cách mạng Tháng Tám, kháng chiến và công cuộc đổi mới",
+      "Chỉ có giá trị trong một giai đoạn lịch sử ngắn",
+      "Không còn phù hợp với công cuộc đổi mới",
+      "Chỉ có ý nghĩa trong lĩnh vực quân sự",
+      "Thực tiễn cho thấy tư tưởng Hồ Chí Minh soi đường cho nhiều thắng lợi lịch sử của dân tộc."
+    ],
+    [
+      "39-41",
+      "Nội dung nào thể hiện việc vận dụng tư tưởng Hồ Chí Minh trong giai đoạn hiện nay?",
+      "Kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, đồng thời phát triển sáng tạo phù hợp bối cảnh mới",
+      "Ngừng đổi mới để giữ nguyên mọi phương thức cũ",
+      "Từ bỏ mục tiêu xã hội chủ nghĩa",
+      "Chỉ tập trung phát triển kinh tế, bỏ qua định hướng chính trị",
+      "Vận dụng tư tưởng Hồ Chí Minh là kiên định mục tiêu, sáng tạo trong phương thức thực hiện."
+    ]
+  ],
+  "tf": [
+    [
+      "2-4",
+      "Cơ sở thực tiễn hình thành tư tưởng Hồ Chí Minh chỉ gồm bối cảnh quốc tế, không liên quan thực tiễn Việt Nam.",
+      false,
+      "Both Vietnamese realities and international context formed the practical basis of Ho Chi Minh's thought.",
+      "Sai. Giáo trình nêu cả thực tiễn Việt Nam và thực tiễn thế giới là cơ sở thực tiễn."
+    ],
+    [
+      "7-9",
+      "Chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh.",
+      true,
+      "Marxism-Leninism is the most important theoretical premise shaping the revolutionary and scientific nature of Ho Chi Minh's thought.",
+      "Đúng. Đây là luận điểm trọng tâm của chương 2."
+    ],
+    [
+      "13-14",
+      "Năm 1911, Nguyễn Tất Thành ra đi tìm đường cứu nước là bước ngoặt mở đầu hành trình hình thành tư tưởng Hồ Chí Minh.",
+      true,
+      "In 1911, Nguyen Tat Thanh went abroad to seek a path to save the nation, opening a crucial journey in forming his thought.",
+      "Đúng. Sự kiện 5/6/1911 tại bến Nhà Rồng mở đầu quá trình tìm đường cứu nước mới."
+    ],
+    [
+      "15-16",
+      "Năm 1920, Nguyễn Ái Quốc tiếp nhận Sơ thảo luận cương của Lênin và tìm thấy con đường cứu nước cho dân tộc Việt Nam.",
+      true,
+      "In 1920 he embraced Lenin's theses and found the revolutionary path for Viet Nam.",
+      "Đúng. Đây là bước ngoặt đến chủ nghĩa Mác - Lênin."
+    ],
+    [
+      "18-19",
+      "Đảng Cộng sản Việt Nam ra đời năm 1930 là kết quả của quá trình chuẩn bị về tư tưởng, chính trị và tổ chức do Nguyễn Ái Quốc chủ trì.",
+      true,
+      "The founding of the Communist Party of Viet Nam in 1930 resulted from ideological, political and organizational preparation led by Nguyen Ai Quoc.",
+      "Đúng. Hội nghị hợp nhất 3/2/1930 do Nguyễn Ái Quốc chủ trì thành lập Đảng."
+    ],
+    [
+      "22-24",
+      "Hội nghị Trung ương VIII (5/1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+      true,
+      "The 8th Central Conference (May 1941) placed national liberation as the top priority.",
+      "Đúng. Hội nghị do Nguyễn Ái Quốc chủ trì xác định giải phóng dân tộc là nhiệm vụ bức thiết nhất."
+    ],
+    [
+      "24-26",
+      "Giai đoạn 1941-1969, tư tưởng Hồ Chí Minh tiếp tục phát triển và soi đường cho cách mạng Việt Nam.",
+      true,
+      "From 1941 to 1969, Ho Chi Minh's thought continued to develop and guide the Vietnamese revolution.",
+      "Đúng. Đây là giai đoạn tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho thắng lợi cách mạng."
+    ],
+    [
+      "28-30",
+      "Tư tưởng Hồ Chí Minh chỉ có giá trị đối với Việt Nam, không có ý nghĩa đối với nhân loại.",
+      false,
+      "Ho Chi Minh's thought has value for Viet Nam and also contributes to humanity's progressive development.",
+      "Sai. Giáo trình nêu giá trị đối với cách mạng Việt Nam và đối với sự phát triển tiến bộ của nhân loại."
+    ],
+    [
+      "34-38",
+      "Tư tưởng Hồ Chí Minh vẫn giữ nguyên giá trị định hướng đối với sự nghiệp đổi mới, xây dựng và bảo vệ Tổ quốc Việt Nam hiện nay.",
+      true,
+      "Ho Chi Minh's thought continues to guide renovation, national construction and defense.",
+      "Đúng. Giá trị tư tưởng Hồ Chí Minh tiếp tục soi đường cho sự nghiệp cách mạng Việt Nam trong giai đoạn hiện nay."
+    ]
+  ],
+  "sa": [
+    [
+      "13-19",
+      "Nêu các mốc lớn của quá trình hình thành và phát triển tư tưởng Hồ Chí Minh trước năm 1930.",
+      "Các mốc lớn: Trước 1911 hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới; 1911-1920 khảo sát thực tiễn, xác định con đường cứu nước theo cách mạng vô sản (1920 tiếp cận luận cương Lênin); 1920-1930 hình thành nội dung cơ bản tư tưởng về cách mạng Việt Nam, truyền bá Mác - Lênin, chuẩn bị tổ chức và sáng lập Đảng Cộng sản Việt Nam (3/2/1930).",
+      [
+        "Nêu mốc trước 1911: yêu nước, chí hướng tìm đường cứu nước mới",
+        "Nêu mốc 1911-1920: ra đi tìm đường cứu nước, đến với chủ nghĩa Mác - Lênin",
+        "Nêu mốc 1920-1930: hình thành nội dung cơ bản tư tưởng cách mạng Việt Nam",
+        "Nêu sự kiện thành lập Đảng 3/2/1930 như kết quả quan trọng"
+      ],
+      "Quá trình hình thành tư tưởng Hồ Chí Minh gắn với hoạt động thực tiễn của Người qua từng giai đoạn lịch sử."
+    ],
+    [
+      "2-12",
+      "Phân tích các cơ sở hình thành tư tưởng Hồ Chí Minh.",
+      "Cơ sở hình thành gồm: cơ sở thực tiễn (thực tiễn Việt Nam cuối XIX đầu XX và thực tiễn thế giới/cách mạng Việt Nam); cơ sở lý luận (giá trị truyền thống dân tộc, tinh hoa văn hóa nhân loại, chủ nghĩa Mác - Lênin là tiền đề quan trọng nhất); nhân tố chủ quan (phẩm chất cá nhân, năng lực trí tuệ và hoạt động thực tiễn của Hồ Chí Minh).",
+      [
+        "Nêu cơ sở thực tiễn trong nước và bối cảnh thời đại",
+        "Nêu cơ sở lý luận: truyền thống dân tộc, tinh hoa văn hóa nhân loại, Mác - Lênin",
+        "Nêu nhân tố chủ quan Hồ Chí Minh",
+        "Làm rõ Mác - Lênin là tiền đề lý luận quyết định"
+      ],
+      "Tư tưởng Hồ Chí Minh là sản phẩm của điều kiện khách quan và nhân tố chủ quan; thiếu một trong các cơ sở này sẽ không giải thích đầy đủ."
+    ],
+    [
+      "27-30",
+      "Nêu giá trị của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam và đối với nhân loại.",
+      "Đối với cách mạng Việt Nam, tư tưởng Hồ Chí Minh soi đường, là nền tảng tư tưởng và kim chỉ nam cho thắng lợi cách mạng, xây dựng và bảo vệ Tổ quốc. Đối với nhân loại, tư tưởng Hồ Chí Minh góp phần làm phong phú chủ nghĩa Mác - Lênin, cổ vũ đấu tranh giải phóng dân tộc, vì hòa bình, hữu nghị, hợp tác và phát triển.",
+      [
+        "Nêu giá trị soi đường/lãnh đạo cách mạng Việt Nam",
+        "Nêu giá trị là nền tảng tư tưởng, kim chỉ nam hành động",
+        "Nêu giá trị đối với phong trào giải phóng dân tộc/nhân loại tiến bộ",
+        "Trình bày cân đối cả hai mặt trong nước và quốc tế"
+      ],
+      "Giá trị tư tưởng Hồ Chí Minh vừa mang tính dân tộc sâu sắc vừa có ý nghĩa thời đại."
+    ],
+    [
+      "27-41",
+      "Vì sao tư tưởng Hồ Chí Minh có giá trị lâu bền đối với cách mạng Việt Nam?",
+      "Tư tưởng Hồ Chí Minh phản ánh đúng quy luật cách mạng Việt Nam, kết hợp nhuần nhuyễn độc lập dân tộc với CNXH, sức mạnh dân tộc với sức mạnh thời đại. Thực tiễn đã chứng minh nó soi đường cho Cách mạng Tháng Tám, kháng chiến thắng lợi và công cuộc đổi mới. Trong bối cảnh mới, tiếp tục kiên định và vận dụng sáng tạo tư tưởng Hồ Chí Minh là yêu cầu bảo đảm thành công sự nghiệp xây dựng và bảo vệ Tổ quốc.",
+      [
+        "Nêu giá trị lý luận/thực tiễn của tư tưởng Hồ Chí Minh",
+        "Nêu các thắng lợi thực tiễn đã chứng minh",
+        "Nêu yêu cầu kiên định và vận dụng sáng tạo hiện nay",
+        "Trình bày mạch lạc, có kết luận"
+      ],
+      "Giá trị lâu bền thể hiện ở tính khoa học, cách mạng và khả năng định hướng thực tiễn."
+    ]
+  ]
+}

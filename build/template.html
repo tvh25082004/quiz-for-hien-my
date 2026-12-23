@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiz Financial Derivatives – Hà Hiền My</title>
+<title>Quiz Tư tưởng Hồ Chí Minh</title>
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f4f1ec">
 <style>
@@ -129,13 +129,13 @@ textarea:focus{outline:2px solid var(--pri2);outline-offset:1px}
 <div id="upd">🔔 Đã có bản quiz mới! Hiền My ơi, hãy tải lại trang để xem bản mới nhất nhé. <button onclick="location.reload()">Tải lại trang</button></div>
 <div class="wrap">
   <header class="top">
-    <div><h1>📘 Financial Derivatives – Quiz</h1><small>Quiz của <b>Hà Hiền My</b> · Banking Academy of Vietnam</small></div>
+    <div><h1>📘 Tư tưởng Hồ Chí Minh – Quiz</h1><small>Ôn tập môn <b>Tư tưởng Hồ Chí Minh</b> · Hệ không chuyên</small></div>
     <button class="link" id="homeBtn" style="display:none">Về trang chủ</button>
   </header>
   <section class="hero3d" id="hero">
     <div class="floaties" aria-hidden="true"><i>💗</i><i>✨</i><i>🌸</i><i>^^</i><i>🍀</i><i>💕</i><i>⭐</i><i>🎀</i></div>
     <div class="hero-txt">
-      <h2>Chúc Hiền My thi tốt ^^</h2>
+      <h2>Chúc bạn ôn thi tốt ^^</h2>
       <p class="cheer" aria-hidden="true"><span>💗</span><span>🍀</span><span>✨</span><span>🌸</span><span>🎀</span></p>
       <p class="kao" aria-hidden="true">(๑˃ᴗ˂)ﻭ</p>
     </div>
@@ -156,20 +156,21 @@ function checkUpdate(){
 checkUpdate();setInterval(checkUpdate,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});
 const TOPICS = {
- 1:"Chapter 1 – Introduction to Derivatives",
- 2:"Chapter 2 – Forward Contracts",
- 3:"Chapter 3 – Futures Contracts",
- 4:"Chapter 4 – Swaps",
- 5:"Chapter 5 – Options"
+ 1:"Chương 1 – Khái niệm, đối tượng, phương pháp nghiên cứu và ý nghĩa học tập môn Tư tưởng Hồ Chí Minh",
+ 2:"Chương 2 – Cơ sở, quá trình hình thành và phát triển tư tưởng Hồ Chí Minh",
+ 3:"Chương 3 – Tư tưởng Hồ Chí Minh về độc lập dân tộc và chủ nghĩa xã hội",
+ 4:"Chương 4 – Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân",
+ 5:"Chương 5 – Tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
+ 6:"Chương 6 – Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người"
 };
 const PARTS = {
- theory:{name:"Part 1 – Trắc nghiệm (Multiple choice)",desc:"4 lựa chọn A–D: lý thuyết, công thức và bài tính của cả 5 chương"},
- short:{name:"Part 2A – Agree / Disagree",desc:"Đọc nhận định / tình huống, chọn Agree hoặc Disagree rồi xem giải thích"},
- essay:{name:"Part 2B – Short answer (1 điểm)",desc:"Tình huống công ty, ngân hàng: nêu rủi ro và cách phòng ngừa, so với đáp án mẫu"}
+ theory:{name:"Part 1 – Trắc nghiệm (Multiple choice)",desc:"4 lựa chọn A–D: kiến thức trọng tâm của 6 chương giáo trình Tư tưởng Hồ Chí Minh"},
+ short:{name:"Part 2A – Đúng / Sai (Agree / Disagree)",desc:"Đọc nhận định, chọn Đúng (Agree) hoặc Sai (Disagree) rồi xem giải thích"},
+ essay:{name:"Part 2B – Trả lời ngắn (1 điểm)",desc:"Câu hỏi vận dụng ngắn: trình bày nội dung chính, tự chấm theo 4 ý"}
 };
 const app = document.getElementById('app');
 const homeBtn = document.getElementById('homeBtn');
-const KEY = 'hhm_derivatives_history_v1';
+const KEY = 'tthcm_quiz_history_v1';
 let S = null; // session state (luyện tập)
 let X = null, timer = null; // thi thử
 let cfg = {part:'theory', topics:new Set(), count:'all', order:'random', ex:{seed:'1', n1:40, n2:20, min:60}};
@@ -272,10 +273,10 @@ function renderEssay(){
   const it=S.list[S.i],n=S.list.length,a=S.ans[S.i]||(S.ans[S.i]={text:'',shown:false,ticks:[]});
   app.innerHTML=`
   <div class="card">
-    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Chapter ${it.q.t}</span><span class="tag pg">Slide ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Điểm: <b id="total">${num(S.score)}</b></span></div>
+    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Chapter ${it.q.t}</span><span class="tag pg">Trang ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Điểm: <b id="total">${num(S.score)}</b></span></div>
     <div class="bar"><i style="width:${(S.i+(a.shown?1:0))*100/n}%"></i></div>
     <div class="q sa">${esc(it.q.q)}</div>
-    <textarea id="txt" placeholder="Viết câu trả lời của bạn (Risk → Hedge → Result)…">${esc(a.text)}</textarea>
+    <textarea id="txt" placeholder="Viết câu trả lời của bạn (nêu ý chính, ngắn gọn, đủ các luận điểm)…">${esc(a.text)}</textarea>
     <div id="fb">${a.shown?modelHtml(it.q,a.ticks):''}</div>
     <div class="nav"><button class="btn sec" id="show" ${a.shown?'hidden':''}>Xem đáp án mẫu</button><button class="btn" id="next" style="margin-left:auto;visibility:${a.shown?'visible':'hidden'}">${S.i+1<n?'Câu tiếp →':'Xem kết quả'}</button></div>
   </div>`;
@@ -304,7 +305,7 @@ function resultEssay(){
     ${S.list.map((it,i)=>`<details><summary>${num(points(S.ans[i].ticks))}/1 · ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
       <p><b>Đề:</b> ${esc(it.q.q)}</p>
       <p style="white-space:pre-line"><b>Bạn viết:</b> ${S.ans[i].text.trim()?esc(S.ans[i].text):'<i>(chưa viết)</i>'}</p>
-      <div class="model"><b>Đáp án mẫu</b>\n${esc(it.q.m)}</div><p>${esc(it.q.e)}</p><p class="hint">Chapter ${it.q.t} · slide ${esc(it.q.p)}</p></details>`).join('')}
+      <div class="model"><b>Đáp án mẫu</b>\n${esc(it.q.m)}</div><p>${esc(it.q.e)}</p><p class="hint">Chapter ${it.q.t} · trang ${esc(it.q.p)}</p></details>`).join('')}
   </div>`;
   const r=document.getElementById('redo');
   if(r)r.onclick=()=>begin(shuffle(weak.map(x=>x.q)),S.label+' (làm lại)');
@@ -318,7 +319,7 @@ function render(){
   const L=letters(it);
   app.innerHTML=`
   <div class="card">
-    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Chapter ${it.q.t}</span><span class="tag pg">Slide ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Đúng: ${S.score}</span></div>
+    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Chapter ${it.q.t}</span><span class="tag pg">Trang ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Đúng: ${S.score}</span></div>
     <div class="bar"><i style="width:${(S.i+(done?1:0))*100/n}%"></i></div>
     <div class="q">${esc(it.q.q)}</div>
     <div class="opts ${it.q.v!==undefined?'tf':''}">
@@ -355,7 +356,7 @@ function result(){
   saveHist({date:new Date().toLocaleString('vi-VN'),part:S.label,score:S.score,total:n});
   const by={};S.list.forEach((it,i)=>{const t=it.q.t;by[t]=by[t]||{c:0,n:0};by[t].n++;if(S.ans[i]===it.correct)by[t].c++});
   const wrong=S.list.map((it,i)=>({it,i})).filter(x=>S.ans[x.i]!==x.it.correct);
-  const msg=pct>=90?'Xuất sắc! 🎉':pct>=70?'Khá tốt, ôn thêm vài chỗ nhé 👍':pct>=50?'Cần ôn lại các phần sai bên dưới 📖':'Hãy xem lại slide và thử lại 💪';
+  const msg=pct>=90?'Xuất sắc! 🎉':pct>=70?'Khá tốt, ôn thêm vài chỗ nhé 👍':pct>=50?'Cần ôn lại các phần sai bên dưới 📖':'Hãy xem lại giáo trình và thử lại 💪';
   app.innerHTML=`
   <div class="card" style="text-align:center">
     <div class="hint">${esc(S.label)}</div>
@@ -375,7 +376,7 @@ function result(){
     ${wrong.map(({it,i})=>`<details><summary>${esc(it.q.q)}</summary>
       <p><b>Bạn chọn:</b> ${esc(it.opts[S.ans[i]])}</p>
       <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
-      <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chapter ${it.q.t} · slide ${esc(it.q.p)}</p></details>`).join('')}
+      <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chapter ${it.q.t} · trang ${esc(it.q.p)}</p></details>`).join('')}
   </div>`:''}`;
   const r=document.getElementById('redo');
   if(r)r.onclick=()=>begin(shuffle(wrong.map(x=>x.it.q)),S.label+' (làm lại câu sai)');
@@ -437,7 +438,7 @@ function renderExam(){
   <div class="card">
     <div class="meta"><span class="tag">Part ${['','1','2A','2B'][it.part]}</span><span class="tag pg">Chapter ${it.q.t}</span><span style="margin-left:auto">Câu ${X.cur+1}/${n}</span></div>
     <div class="q ${isSa?'sa':''}">${esc(it.q.q)}</div>
-    ${isSa?`<textarea id="txt" placeholder="Viết câu trả lời của bạn (Risk → Hedge → Result)…">${esc(X.ans[X.cur]||'')}</textarea>`
+    ${isSa?`<textarea id="txt" placeholder="Viết câu trả lời của bạn (nêu ý chính, ngắn gọn, đủ các luận điểm)…">${esc(X.ans[X.cur]||'')}</textarea>`
     :`<div class="opts ${it.part===2?'tf':''}">${it.opts.map((o,k)=>`<button class="opt ${X.ans[X.cur]===k?'sel':''}" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>`}
     <div class="nav"><button class="btn sec" id="prev" ${X.cur===0?'disabled':''}>← Câu trước</button>
       <button class="btn sec" id="flag">${X.flag.has(X.cur)?'⚑ Bỏ đánh dấu':'⚐ Đánh dấu xem lại'}</button>
@@ -475,12 +476,12 @@ function resultExam(){
   const wrong=X.list.map((it,i)=>({it,i})).filter(x=>x.i<es&&!ok[x.i]);
   const right=X.list.map((it,i)=>({it,i})).filter(x=>ok[x.i]);
   saveHist({date:new Date().toLocaleString('vi-VN'),part:X.label+' (điểm thang 10)',score:Math.round(obj*100)/100,total:10});
-  const msg=()=>{const g=obj+points(X.ticks);return g>=8.5?'Xuất sắc! 🎉':g>=7?'Khá tốt 👍':g>=5?'Đạt, nhưng cần ôn lại các phần sai 📖':'Chưa đạt – xem lại slide và thử lại 💪'};
+  const msg=()=>{const g=obj+points(X.ticks);return g>=8.5?'Xuất sắc! 🎉':g>=7?'Khá tốt 👍':g>=5?'Đạt, nhưng cần ôn lại các phần sai 📖':'Chưa đạt – xem lại giáo trình và thử lại 💪'};
   const det=({it,i})=>`<details><summary>Câu ${i+1} (Part ${it.part===2?'2A':it.part}, Chapter ${it.q.t}) – ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
     <p style="white-space:pre-line"><b>Đề:</b> ${esc(it.q.q)}</p>
     <p><b>Bạn chọn:</b> ${X.ans[i]===null?'<i>(không trả lời)</i>':esc(it.opts[X.ans[i]])}</p>
     <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
-    <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chapter ${it.q.t} · slide ${esc(it.q.p)}</p></details>`;
+    <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chapter ${it.q.t} · trang ${esc(it.q.p)}</p></details>`;
   app.innerHTML=`
   <div class="card" style="text-align:center">
     <div class="hint">${esc(X.label)} · thời gian làm: ${fmt(X.used)} / ${X.min}:00</div>
@@ -494,7 +495,7 @@ function resultExam(){
       <button class="btn sec" id="goHome">Về trang chủ</button>
     </div>
   </div>
-  <div class="card exam"><h3 style="margin-top:0">Part 2B – Short answer (1 điểm) · Chapter ${eq.t} · slide ${esc(eq.p)}</h3>
+  <div class="card exam"><h3 style="margin-top:0">Part 2B – Short answer (1 điểm) · Chapter ${eq.t} · trang ${esc(eq.p)}</h3>
     <div class="q sa">${esc(eq.q)}</div>
     <p style="white-space:pre-line"><b>Bạn viết:</b> ${X.ans[es]===null?'<i>(không trả lời)</i>':esc(X.ans[es])}</p>
     ${modelHtml(eq,X.ticks)}

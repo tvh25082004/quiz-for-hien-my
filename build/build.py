@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Ghép src/c1-c5.json thành 1 file HTML duy nhất + kiểm tra dữ liệu + độ phủ trang slide."""
+"""Ghép src/c1-c6.json thành 1 file HTML duy nhất + kiểm tra dữ liệu + độ phủ trang."""
 import base64, collections, hashlib, json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
-OUT = ROOT / "HaHienMy_Quiz_Financial_Derivatives.html"
+OUT = ROOT / "TuTuongHoChiMinh_Quiz.html"
 
-# chương: (tổng số trang, trang bìa / mục lục / tiêu đề phần / 'Thank you')
+# chương: (tổng số trang trong phạm vi chương, trang bìa chương miễn kiểm tra phủ)
+# PDF gốc: Giáo trình Tư tưởng Hồ Chí Minh (không chuyên) - 273 trang
 CHAPTERS = {
-    1: (50, {1, 3, 50}),
-    2: (43, {1, 2, 3, 9, 17, 31, 43}),
-    3: (40, {1, 29, 40}),
-    4: (40, {1, 2, 40}),
-    5: (65, {1, 2, 65}),
+    1: (21, {1}),   # p10-30
+    2: (41, {1}),   # p31-71
+    3: (50, {1}),   # p72-121
+    4: (46, {1}),   # p122-167
+    5: (36, {1}),   # p168-203
+    6: (64, {1}),   # p204-267
 }
 
 
