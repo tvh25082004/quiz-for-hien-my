@@ -1,454 +1,52 @@
-{
-  "mcq": [
-    [
-      "2-5",
-      "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là sự kết hợp của các nhân tố nào?",
-      "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
-      "Chủ nghĩa tư bản với phong trào nông dân tự phát",
-      "Phong trào phong kiến với phong trào cải lương",
-      "Chủ nghĩa thực dân với phong trào công nhân",
-      "Hồ Chí Minh nêu quy luật ra đời Đảng: chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước."
-    ],
-    [
-      "5-7",
-      "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng của ai?",
-      "Đảng của giai cấp công nhân, của nhân dân lao động và của dân tộc Việt Nam",
-      "Đảng của một tầng lớp địa chủ",
-      "Đảng của giới chủ tư bản bản xứ",
-      "Đảng chỉ đại diện cho trí thức thành thị",
-      "Hồ Chí Minh khẳng định Đảng là Đảng của giai cấp công nhân, đồng thời của nhân dân lao động và của dân tộc."
-    ],
-    [
-      "7-9",
-      "Mục đích hoạt động của Đảng theo tư tưởng Hồ Chí Minh là gì?",
-      "Lãnh đạo cách mạng giải phóng dân tộc, xây dựng CNXH, vì lợi ích của Tổ quốc và nhân dân",
-      "Mưu lợi ích cho một nhóm đảng viên",
-      "Duy trì địa vị đặc quyền của cán bộ",
-      "Tìm kiếm lợi ích riêng cho giai cấp thống trị mới",
-      "Đảng không có lợi ích riêng ngoài lợi ích của Tổ quốc và nhân dân."
-    ],
-    [
-      "9-11",
-      "Theo Hồ Chí Minh, Đảng cầm quyền phải làm gì để giữ vững vai trò lãnh đạo?",
-      "Giữ Đảng thật trong sạch, vững mạnh; chống quan liêu, tham ô, lãng phí",
-      "Tăng cường đặc quyền đặc lợi cho đảng viên",
-      "Tách Đảng ra khỏi quần chúng nhân dân",
-      "Chỉ chú trọng tuyên truyền mà không cần tự chỉnh đốn",
-      "Hồ Chí Minh đặc biệt coi trọng xây dựng Đảng trong sạch, vững mạnh khi Đảng cầm quyền."
-    ],
-    [
-      "11-13",
-      "Tư tưởng Hồ Chí Minh về “Đảng là đạo đức, là văn minh” hàm ý điều gì?",
-      "Đảng phải tiêu biểu cho đạo đức, trí tuệ, văn minh của dân tộc; hoạt động vì lợi ích nhân dân",
-      "Đảng chỉ cần có tổ chức chặt chẽ, không cần đạo đức",
-      "Đảng được phép đứng trên dân tộc",
-      "Đảng chỉ chú trọng hình thức lễ nghi",
-      "Đảng là đạo đức, là văn minh nghĩa là đội tiên phong tiêu biểu về đạo đức và văn minh, vì dân vì nước."
-    ],
-    [
-      "13-15",
-      "Nguyên tắc tổ chức cơ bản của Đảng theo Hồ Chí Minh là gì?",
-      "Tập trung dân chủ",
-      "Tự do tuyệt đối không kỷ luật",
-      "Tập quyền quan liêu",
-      "Phân tán, không thống nhất",
-      "Nguyên tắc tổ chức nền tảng của Đảng là tập trung dân chủ."
-    ],
-    [
-      "15-17",
-      "Theo Hồ Chí Minh, tự phê bình và phê bình là gì đối với Đảng?",
-      "Quy luật phát triển và là vũ khí sắc bén để làm Đảng trong sạch, vững mạnh",
-      "Biện pháp chỉ dùng để xử lý kỷ luật",
-      "Hình thức gây chia rẽ nội bộ",
-      "Việc làm không cần thiết khi Đảng đã cầm quyền",
-      "Hồ Chí Minh coi tự phê bình và phê bình là việc cần thường xuyên như mỗi ngày phải rửa mặt."
-    ],
-    [
-      "17-19",
-      "Theo Hồ Chí Minh, công tác cán bộ có vị trí như thế nào?",
-      "Cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại đều do cán bộ tốt hoặc kém”",
-      "Cán bộ không ảnh hưởng đến kết quả công việc",
-      "Cán bộ chỉ là người thực hiện thủ tục hành chính",
-      "Cán bộ chỉ cần lý thuyết, không cần thực tiễn",
-      "Hồ Chí Minh nhấn mạnh cán bộ là gốc của mọi công việc."
-    ],
-    [
-      "20-23",
-      "Theo Hồ Chí Minh, Nhà nước của nhân dân nghĩa là gì?",
-      "Nhà nước do nhân dân lập ra, quyền lực thuộc về nhân dân",
-      "Nhà nước do thiểu số thống trị",
-      "Nhà nước chỉ phục vụ giới chủ",
-      "Nhà nước đứng trên nhân dân và không chịu kiểm soát",
-      "Nhà nước của nhân dân là nhà nước mà mọi quyền lực thuộc về nhân dân."
-    ],
-    [
-      "23-25",
-      "Theo Hồ Chí Minh, Nhà nước do nhân dân có nghĩa là gì?",
-      "Nhân dân là chủ, Nhà nước là đầy tớ trung thành của nhân dân, do dân bầu ra",
-      "Nhà nước tự phong quyền lực, không cần dân bầu",
-      "Chỉ cán bộ mới có quyền quyết định mọi vấn đề",
-      "Nhân dân chỉ có nghĩa vụ, không có quyền",
-      "Nhà nước do nhân dân: dân bầu ra, dân có quyền kiểm soát, bãi miễn đại biểu không xứng đáng."
-    ],
-    [
-      "25-27",
-      "Theo Hồ Chí Minh, Nhà nước vì nhân dân nghĩa là gì?",
-      "Nhà nước phục vụ lợi ích và quyền lợi của nhân dân, không có đặc quyền đặc lợi",
-      "Nhà nước ưu tiên lợi ích của quan lại",
-      "Nhà nước chỉ bảo vệ quyền lợi của người giàu",
-      "Nhà nước hoạt động vì mục tiêu đối ngoại là chính",
-      "Nhà nước vì dân là phục vụ nhân dân, chăm lo đời sống, không đặc quyền đặc lợi."
-    ],
-    [
-      "27-30",
-      "Nhà nước pháp quyền theo Hồ Chí Minh có đặc điểm nào?",
-      "Quản lý xã hội bằng Hiến pháp và pháp luật, mọi người đều bình đẳng trước pháp luật",
-      "Quản lý bằng mệnh lệnh tùy tiện của cá nhân",
-      "Pháp luật chỉ áp dụng cho nhân dân, không áp dụng cho cán bộ",
-      "Nhà nước đứng trên pháp luật",
-      "Hồ Chí Minh chủ trương nhà nước hợp hiến, hợp pháp; thượng tôn pháp luật."
-    ],
-    [
-      "30-32",
-      "Theo Hồ Chí Minh, để xây dựng Nhà nước pháp quyền cần làm gì?",
-      "Xây dựng pháp luật dân chủ, nghiêm minh; giáo dục pháp luật cho nhân dân",
-      "Ban hành thật nhiều luật nhưng không cần thực thi",
-      "Để cán bộ tự quyết theo cảm tính",
-      "Giảm quyền giám sát của nhân dân đối với Nhà nước",
-      "Cần hoàn thiện pháp luật, tổ chức thực thi nghiêm minh, nâng cao ý thức pháp luật."
-    ],
-    [
-      "32-35",
-      "Hồ Chí Minh coi những tiêu cực nào là “giặc nội xâm”?",
-      "Tham ô, lãng phí, quan liêu",
-      "Thiếu hụt tài nguyên thiên nhiên",
-      "Khó khăn do thiên tai",
-      "Sự khác biệt văn hóa vùng miền",
-      "Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là giặc nội xâm, nguy hiểm như giặc ngoại xâm."
-    ],
-    [
-      "35-37",
-      "Theo Hồ Chí Minh, biện pháp chống tham ô, lãng phí, quan liêu là gì?",
-      "Nâng cao đạo đức cán bộ, hoàn thiện pháp luật, phát huy dân chủ và kiểm soát của nhân dân",
-      "Giấu kín sai phạm để giữ uy tín",
-      "Chỉ xử lý người dân, không xử lý cán bộ",
-      "Bỏ qua kiểm soát để cán bộ tự do hành động",
-      "Người nhấn mạnh phòng ngừa bằng giáo dục đạo đức, đồng thời xử lý nghiêm minh, tăng cường kiểm soát."
-    ],
-    [
-      "38-40",
-      "Mối quan hệ giữa Đảng và Nhà nước theo tư tưởng Hồ Chí Minh là gì?",
-      "Đảng lãnh đạo bằng đường lối, chủ trương; Nhà nước quản lý bằng pháp luật, chính sách; cả hai vì nhân dân",
-      "Đảng thay thế hoàn toàn Nhà nước trong mọi việc hành chính",
-      "Nhà nước lãnh đạo Đảng",
-      "Đảng và Nhà nước đứng trên nhân dân",
-      "Đảng lãnh đạo, Nhà nước quản lý; phương thức lãnh đạo phải phù hợp, không bao biện làm thay."
-    ],
-    [
-      "40-42",
-      "Yêu cầu vận dụng tư tưởng Hồ Chí Minh về Đảng cầm quyền hiện nay là gì?",
-      "Xây dựng Đảng trong sạch, vững mạnh, gắn bó với nhân dân, chống suy thoái",
-      "Giảm vai trò tự phê bình của Đảng",
-      "Nới lỏng kỷ luật và trách nhiệm cán bộ",
-      "Tách Đảng khỏi kiểm soát của nhân dân",
-      "Phải tiếp tục xây dựng, chỉnh đốn Đảng, phòng chống tham nhũng, suy thoái, nâng cao năng lực lãnh đạo."
-    ],
-    [
-      "42-45",
-      "Theo Hồ Chí Minh, kiểm soát quyền lực nhà nước có ý nghĩa gì?",
-      "Bảo đảm Nhà nước thật sự của dân, do dân, vì dân, phòng chống lạm quyền",
-      "Làm giảm hiệu lực quản lý của Nhà nước",
-      "Chỉ gây cản trở hoạt động của cán bộ",
-      "Không cần thiết trong nhà nước dân chủ",
-      "Kiểm soát quyền lực giúp ngăn tha hóa, bảo đảm quyền lực thuộc về nhân dân."
-    ],
-    [
-      "25-28",
-      "Một biểu hiện của Nhà nước vì dân theo Hồ Chí Minh là gì?",
-      "Cán bộ phải gần dân, trọng dân, hiểu dân, học dân và chịu trách nhiệm trước dân",
-      "Cán bộ được hưởng đặc quyền đặc lợi",
-      "Cán bộ xa rời đời sống nhân dân",
-      "Cán bộ chỉ lo báo cáo, không giải quyết việc dân",
-      "Hồ Chí Minh yêu cầu cán bộ là đầy tớ của dân, phải hết lòng phục vụ nhân dân."
-    ],
-    [
-      "20-22",
-      "Theo Hồ Chí Minh, bản chất giai cấp công nhân của Nhà nước được thể hiện ở đâu?",
-      "Ở việc Nhà nước do Đảng Cộng sản lãnh đạo và trung thành với lợi ích của giai cấp công nhân, nhân dân lao động",
-      "Ở việc Nhà nước đứng ngoài mọi lợi ích giai cấp",
-      "Ở việc Nhà nước chỉ phục vụ lợi ích tư sản",
-      "Ở việc Nhà nước không cần vai trò lãnh đạo của Đảng",
-      "Nhà nước ta mang bản chất giai cấp công nhân nhưng đồng thời có tính nhân dân và tính dân tộc sâu sắc."
-    ],
-    [
-      "44-46",
-      "Một yêu cầu vận dụng tư tưởng Hồ Chí Minh về Nhà nước hiện nay là gì?",
-      "Hoàn thiện Nhà nước pháp quyền XHCN, kiểm soát quyền lực, phòng chống tham nhũng",
-      "Tăng đặc quyền cho cán bộ nhà nước",
-      "Giảm sự tham gia của nhân dân",
-      "Buông lỏng kỷ luật, kỷ cương",
-      "Vận dụng tư tưởng Hồ Chí Minh đòi hỏi xây dựng Nhà nước pháp quyền trong sạch, vững mạnh, kiểm soát quyền lực."
-    ],
-    [
-      "2",
-      "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là một tất yếu như thế nào?",
-      "Là tất yếu lịch sử của phong trào cách mạng Việt Nam và phong trào cách mạng thế giới",
-      "Là sự ngẫu nhiên do một cá nhân quyết định",
-      "Chỉ do ảnh hưởng bên ngoài, không có cơ sở trong nước",
-      "Chỉ do phong trào nông dân tự phát",
-      "Sự ra đời của Đảng là kết quả phát triển của phong trào công nhân, yêu nước và chủ nghĩa Mác - Lênin."
-    ],
-    [
-      "3",
-      "Phong trào công nhân Việt Nam phát triển mạnh vào giai đoạn nào?",
-      "Những năm 1920, đặc biệt sau cuộc bãi công Ba Son (1925)",
-      "Thế kỷ XVII",
-      "Sau năm 2000",
-      "Trước khi thực dân Pháp xâm lược",
-      "Phong trào công nhân lớn mạnh dần, thể hiện tính tự giác và trở thành cơ sở xã hội cho Đảng."
-    ],
-    [
-      "4",
-      "Vai trò của Nguyễn Ái Quốc đối với việc thành lập Đảng là gì?",
-      "Chuẩn bị tư tưởng, chính trị, tổ chức và chủ trì hợp nhất các tổ chức cộng sản",
-      "Chỉ tham gia với tư cách quan sát viên",
-      "Phản đối việc thành lập Đảng",
-      "Chỉ đóng góp tài chính",
-      "Nguyễn Ái Quốc truyền bá Mác - Lênin, đào tạo cán bộ, chuẩn bị điều kiện thành lập Đảng."
-    ],
-    [
-      "6",
-      "Theo Hồ Chí Minh, Đảng cầm quyền có nguy cơ gì?",
-      "Có thể xa dân, mắc quan liêu, tham ô, lãng phí nếu không tự chỉnh đốn",
-      "Không có nguy cơ nào",
-      "Tự động trở nên hoàn hảo",
-      "Chỉ nguy cơ từ bên ngoài",
-      "Khi cầm quyền, Đảng phải đề phòng thoái hóa, xa rời nhân dân."
-    ],
-    [
-      "8",
-      "Đảng phải thường xuyên tự đổi mới, chỉnh đốn để làm gì?",
-      "Nâng cao năng lực lãnh đạo và sức chiến đấu, giữ vững vai trò tiên phong",
-      "Để thay đổi mục tiêu cách mạng",
-      "Để giảm kỷ luật",
-      "Để tách khỏi quần chúng",
-      "Tự chỉnh đốn giúp Đảng trong sạch, vững mạnh, đáp ứng yêu cầu nhiệm vụ."
-    ],
-    [
-      "10",
-      "Theo Hồ Chí Minh, Đảng là đạo đức nghĩa là gì?",
-      "Mục đích hoạt động của Đảng là đấu tranh vì lợi ích dân tộc và nhân dân; đảng viên phải có đạo đức cách mạng",
-      "Đảng chỉ nói về đạo đức suông",
-      "Đảng đứng ngoài xã hội",
-      "Đảng không cần kỷ luật",
-      "Đảng là đạo đức, là văn minh vì đội tiên phong vì lợi ích nhân dân, tiêu biểu cho đạo đức và trí tuệ."
-    ],
-    [
-      "12",
-      "Nguyên tắc tập trung dân chủ yêu cầu gì?",
-      "Dân chủ trong thảo luận, tập trung trong hành động và chấp hành",
-      "Chỉ tập trung, không dân chủ",
-      "Chỉ dân chủ, không kỷ luật",
-      "Mọi người làm theo ý riêng",
-      "Tập trung dân chủ là nguyên tắc tổ chức cơ bản, bảo đảm thống nhất và phát huy sáng tạo."
-    ],
-    [
-      "14",
-      "Theo Hồ Chí Minh, kỷ luật của Đảng phải như thế nào?",
-      "Nghiêm minh, tự giác, công bằng, đi đôi với giáo dục",
-      "Tùy tiện theo cảm tính",
-      "Chỉ áp dụng cho quần chúng",
-      "Chỉ mang tính hình thức",
-      "Kỷ luật nghiêm minh giúp Đảng thống nhất ý chí và hành động."
-    ],
-    [
-      "16",
-      "Tự phê bình và phê bình phải được tiến hành như thế nào?",
-      "Thường xuyên, trung thực, thẳng thắn, có văn hóa, vì mục đích sửa chữa",
-      "Chỉ để bôi nhọ nhau",
-      "Chỉ khi bị cấp trên yêu cầu",
-      "Che giấu khuyết điểm",
-      "Hồ Chí Minh coi tự phê bình và phê bình là quy luật phát triển của Đảng."
-    ],
-    [
-      "18",
-      "Đảng phải gắn bó mật thiết với nhân dân vì sao?",
-      "Vì Đảng lấy dân làm gốc, sức mạnh của Đảng ở sự tin cậy của nhân dân",
-      "Vì dân chỉ là đối tượng quản lý",
-      "Vì Đảng không cần ý kiến nhân dân",
-      "Vì Đảng có quyền lực tự thân",
-      "Mất dân là mất tất cả; Đảng phải dựa vào dân, học dân, lắng nghe dân."
-    ],
-    [
-      "21",
-      "Nhà nước của dân theo Hồ Chí Minh khẳng định điều gì?",
-      "Mọi quyền lực nhà nước thuộc về nhân dân",
-      "Quyền lực thuộc về quan lại",
-      "Nhân dân chỉ là người bị trị",
-      "Nhà nước không cần dân chủ",
-      "Nhà nước của dân là tất cả quyền lực thuộc về nhân dân."
-    ],
-    [
-      "22",
-      "Nhà nước do dân thể hiện qua hình thức nào?",
-      "Nhân dân bầu ra cơ quan quyền lực, tham gia quản lý nhà nước và xã hội",
-      "Cán bộ tự bổ nhiệm lẫn nhau",
-      "Chỉ một đảng viên tự quyết định",
-      "Người dân không được giám sát",
-      "Dân bầu cử, giám sát, bãi miễn đại biểu; tham gia quản lý nhà nước."
-    ],
-    [
-      "24",
-      "Nhà nước vì dân đòi hỏi cán bộ phải thế nào?",
-      "Là công bộc của dân, tận tụy phục vụ, không đặc quyền đặc lợi",
-      "Là quan cách mạng đứng trên dân",
-      "Được hưởng quyền lợi đặc biệt",
-      "Xa rời đời sống nhân dân",
-      "Cán bộ phải “vừa là đầy tớ, vừa là người lãnh đạo” nhân dân."
-    ],
-    [
-      "26",
-      "Hồ Chí Minh chủ trương xây dựng pháp luật như thế nào?",
-      "Pháp luật phải dân chủ, công bằng, nghiêm minh, đúng và đủ",
-      "Pháp luật chỉ bảo vệ người có chức vụ",
-      "Pháp luật càng ít càng tùy tiện",
-      "Pháp luật không cần được công khai",
-      "Pháp luật phải bảo vệ quyền làm chủ của nhân dân và xử lý nghiêm vi phạm."
-    ],
-    [
-      "28",
-      "Nhà nước pháp quyền theo Hồ Chí Minh gắn với yêu cầu nào?",
-      "Thượng tôn Hiến pháp và pháp luật",
-      "Thượng tôn ý chí cá nhân",
-      "Làm theo kinh nghiệm tùy tiện",
-      "Bỏ qua kỷ luật hành chính",
-      "Mọi cơ quan, cá nhân phải tuân thủ Hiến pháp và pháp luật."
-    ],
-    [
-      "29",
-      "Một căn bệnh trong bộ máy nhà nước mà Hồ Chí Minh kịch liệt phê phán là gì?",
-      "Quan liêu, xa dân, hách dịch, cửa quyền",
-      "Gần dân, trọng dân",
-      "Cần kiệm liêm chính",
-      "Tự phê bình nghiêm túc",
-      "Quan liêu là bệnh nguy hiểm làm mất lòng tin của nhân dân."
-    ],
-    [
-      "31",
-      "Theo Hồ Chí Minh, muốn chống tham ô cần có điều kiện gì?",
-      "Phải nêu gương, giáo dục đạo đức, đồng thời có pháp luật nghiêm minh và giám sát",
-      "Chỉ cần khẩu hiệu",
-      "Chỉ cần họp nhiều",
-      "Chỉ trông chờ tự giác mà không kiểm soát",
-      "Chống tham ô cần kết hợp giáo dục, nêu gương, pháp luật và kiểm soát của dân."
-    ],
-    [
-      "33",
-      "Vai trò giám sát của nhân dân đối với nhà nước là gì?",
-      "Giúp phát hiện sai phạm, bảo đảm quyền lực thuộc về nhân dân",
-      "Gây rối bộ máy nhà nước",
-      "Không có tác dụng",
-      "Chỉ là hình thức",
-      "Hồ Chí Minh coi dân là chủ nên dân có quyền kiểm soát, phê bình cán bộ."
-    ],
-    [
-      "34",
-      "Theo Hồ Chí Minh, nâng cao hiệu lực quản lý nhà nước cần dựa vào yếu tố nào?",
-      "Pháp luật nghiêm minh, cán bộ có năng lực và đạo đức, sự tham gia của nhân dân",
-      "Chỉ dựa vào cảm tính",
-      "Chỉ dựa vào số lượng cán bộ",
-      "Chỉ dựa vào mệnh lệnh",
-      "Hiệu lực nhà nước gắn với pháp luật, cán bộ và dân chủ."
-    ],
-    [
-      "36",
-      "Đảng lãnh đạo Nhà nước bằng phương thức nào?",
-      "Bằng đường lối, chủ trương, quan điểm và giám sát việc thực hiện",
-      "Bằng cách làm thay mọi công việc hành chính",
-      "Bằng sắc lệnh cá nhân",
-      "Bằng cách đứng ngoài pháp luật",
-      "Đảng lãnh đạo bằng chủ trương, còn Nhà nước thể chế hóa và tổ chức thực hiện."
-    ],
-    [
-      "37",
-      "Mối quan hệ giữa Nhà nước và nhân dân theo Hồ Chí Minh là gì?",
-      "Nhà nước là công cụ của nhân dân để quản lý xã hội và phục vụ nhân dân",
-      "Nhà nước là chủ nhân, nhân dân là đầy tớ",
-      "Nhà nước đối lập với nhân dân",
-      "Nhân dân không liên quan đến Nhà nước",
-      "Nhà nước do dân lập ra để phục vụ lợi ích của dân."
-    ],
-    [
-      "39",
-      "Xây dựng đội ngũ cán bộ, công chức theo Hồ Chí Minh phải chú trọng điều gì?",
-      "Đức và tài, trong đó đức là gốc",
-      "Chỉ cần tài năng",
-      "Chỉ cần quan hệ",
-      "Chỉ cần thâm niên",
-      "Cán bộ phải vừa hồng vừa chuyên, có đạo đức cách mạng."
-    ],
-    [
-      "41",
-      "Một biểu hiện suy thoái mà Hồ Chí Minh cảnh báo trong Đảng cầm quyền là gì?",
-      "Chủ nghĩa cá nhân, quan liêu, xa dân",
-      "Gần dân, khiêm tốn",
-      "Tự phê bình, phê bình",
-      "Cần kiệm liêm chính",
-      "Chủ nghĩa cá nhân là nguồn gốc của nhiều bệnh nguy hiểm trong Đảng."
-    ],
-    [
-      "43",
-      "Để xây dựng Nhà nước trong sạch, vững mạnh, cần làm gì?",
-      "Kiện toàn bộ máy, đề cao pháp luật, kiểm soát quyền lực, chống tiêu cực",
-      "Tăng quyền lực không kiểm soát",
-      "Giảm vai trò pháp luật",
-      "Hạn chế dân tham gia",
-      "Nhà nước cần hiệu lực, hiệu quả, trong sạch, vì nhân dân."
-    ],
-    [
-      "45",
-      "Theo Hồ Chí Minh, cán bộ nhà nước phải giữ thái độ nào với nhân dân?",
-      "Kính trọng, lễ phép, học hỏi nhân dân",
-      "Há ch dịch, cửa quyền",
-      "Xa rời và coi thường nhân dân",
-      "Sợ dân và lẩn tránh dân",
-      "Hồ Chí Minh dạy phải trọng dân, gần dân, hiểu dân, học dân, có trách nhiệm với dân."
-    ],
-    [
-      "19",
-      "Mục tiêu xây dựng Đảng trong sạch, vững mạnh gắn với yêu cầu nào hiện nay?",
-      "Nâng cao năng lực lãnh đạo, cầm quyền và sức chiến đấu của Đảng",
-      "Giảm vai trò lãnh đạo của Đảng",
-      "Biến Đảng thành tổ chức hành chính",
-      "Tách Đảng khỏi Nhân dân",
-      "Xây dựng Đảng nhằm giữ vững bản chất cách mạng và vai trò lãnh đạo."
-    ],
-    [
-      "13",
-      "Trong tư tưởng Hồ Chí Minh, đoàn kết trong Đảng dựa trên cơ sở nào?",
-      "Cơ sở Cương lĩnh, đường lối, mục tiêu chung và kỷ luật của Đảng",
-      "Cơ sở lợi ích cục bộ",
-      "Cơ sở phe nhóm",
-      "Cơ sở quan hệ cá nhân",
-      "Đoàn kết là sức mạnh của Đảng, phải trên nền tảng nguyên tắc."
-    ],
-    [
-      "24",
-      "Cán bộ được gọi là “công bộc” của dân nghĩa là gì?",
-      "Người phục vụ lợi ích chung, làm việc vì dân",
-      "Người có đặc quyền cai trị",
-      "Người chỉ làm lợi cho cơ quan mình",
-      "Người đứng trên pháp luật",
-      "Công bộc là người làm việc công, phục vụ nhân dân."
-    ],
-    [
-      "27",
-      "Tại sao Hồ Chí Minh coi pháp luật là công cụ quản lý xã hội quan trọng?",
-      "Vì pháp luật tạo khuôn khổ chung, bảo đảm trật tự và quyền dân chủ",
-      "Vì pháp luật chỉ để trừng phạt dân",
-      "Vì pháp luật thay thế đạo đức hoàn toàn",
-      "Vì pháp luật không cần công bằng",
-      "Quản lý bằng pháp luật giúp nhà nước dân chủ, công bằng, minh bạch."
-    ]
-  ]
-}
+{"mcq":[
+["~125","Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là sự kết hợp của các nhân tố nào?","Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước","Chủ nghĩa tư bản với phong trào nông dân tự phát","Phong trào phong kiến với phong trào cải lương","Chủ nghĩa thực dân với phong trào công nhân","Hồ Chí Minh nêu quy luật ra đời Đảng: chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước."],
+["~158","Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng của ai?","Đảng của giai cấp công nhân, của nhân dân lao động và của dân tộc Việt Nam","Đảng của một tầng lớp địa chủ","Đảng của giới chủ tư bản bản xứ","Đảng chỉ đại diện cho trí thức thành thị","Hồ Chí Minh khẳng định Đảng là Đảng của giai cấp công nhân, đồng thời của nhân dân lao động và của dân tộc."],
+["~135","Mục đích hoạt động của Đảng theo tư tưởng Hồ Chí Minh là gì?","Lãnh đạo cách mạng giải phóng dân tộc, xây dựng CNXH, vì lợi ích của Tổ quốc và nhân dân","Mưu lợi ích cho một nhóm đảng viên","Duy trì địa vị đặc quyền của cán bộ","Tìm kiếm lợi ích riêng cho giai cấp thống trị mới","Đảng không có lợi ích riêng ngoài lợi ích của Tổ quốc và nhân dân."],
+["~160","Theo Hồ Chí Minh, Đảng cầm quyền phải làm gì để giữ vững vai trò lãnh đạo?","Giữ Đảng thật trong sạch, vững mạnh; chống quan liêu, tham ô, lãng phí","Tăng cường đặc quyền đặc lợi cho đảng viên","Tách Đảng ra khỏi quần chúng nhân dân","Chỉ chú trọng tuyên truyền mà không cần tự chỉnh đốn","Hồ Chí Minh đặc biệt coi trọng xây dựng Đảng trong sạch, vững mạnh khi Đảng cầm quyền."],
+["~127","Tư tưởng Hồ Chí Minh về “Đảng là đạo đức, là văn minh” hàm ý điều gì?","Đảng phải tiêu biểu cho đạo đức, trí tuệ, văn minh của dân tộc; hoạt động vì lợi ích nhân dân","Đảng chỉ cần có tổ chức chặt chẽ, không cần đạo đức","Đảng được phép đứng trên dân tộc","Đảng chỉ chú trọng hình thức lễ nghi","Đảng là đạo đức, là văn minh nghĩa là đội tiên phong tiêu biểu về đạo đức và văn minh, vì dân vì nước."],
+["~143","Nguyên tắc tổ chức cơ bản của Đảng theo Hồ Chí Minh là gì?","Tập trung dân chủ","Tự do tuyệt đối không kỷ luật","Tập quyền quan liêu","Phân tán, không thống nhất","Nguyên tắc tổ chức nền tảng của Đảng là tập trung dân chủ."],
+["~131","Theo Hồ Chí Minh, tự phê bình và phê bình là gì đối với Đảng?","Quy luật phát triển và là vũ khí sắc bén để làm Đảng trong sạch, vững mạnh","Biện pháp chỉ dùng để xử lý kỷ luật","Hình thức gây chia rẽ nội bộ","Việc làm không cần thiết khi Đảng đã cầm quyền","Hồ Chí Minh coi tự phê bình và phê bình là việc cần thường xuyên như mỗi ngày phải rửa mặt."],
+["~141","Theo Hồ Chí Minh, công tác cán bộ có vị trí như thế nào?","Cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại đều do cán bộ tốt hoặc kém”","Cán bộ không ảnh hưởng đến kết quả công việc","Cán bộ chỉ là người thực hiện thủ tục hành chính","Cán bộ chỉ cần lý thuyết, không cần thực tiễn","Hồ Chí Minh nhấn mạnh cán bộ là gốc của mọi công việc."],
+["~145","Theo Hồ Chí Minh, Nhà nước của nhân dân nghĩa là gì?","Nhà nước do nhân dân lập ra, quyền lực thuộc về nhân dân","Nhà nước do thiểu số thống trị","Nhà nước chỉ phục vụ giới chủ","Nhà nước đứng trên nhân dân và không chịu kiểm soát","Nhà nước của nhân dân là nhà nước mà mọi quyền lực thuộc về nhân dân."],
+["~147","Theo Hồ Chí Minh, Nhà nước do nhân dân có nghĩa là gì?","Nhân dân là chủ, Nhà nước là đầy tớ trung thành của nhân dân, do dân bầu ra","Nhà nước tự phong quyền lực, không cần dân bầu","Chỉ cán bộ mới có quyền quyết định mọi vấn đề","Nhân dân chỉ có nghĩa vụ, không có quyền","Nhà nước do nhân dân: dân bầu ra, dân có quyền kiểm soát, bãi miễn đại biểu không xứng đáng."],
+["~149","Theo Hồ Chí Minh, Nhà nước vì nhân dân nghĩa là gì?","Nhà nước phục vụ lợi ích và quyền lợi của nhân dân, không có đặc quyền đặc lợi","Nhà nước ưu tiên lợi ích của quan lại","Nhà nước chỉ bảo vệ quyền lợi của người giàu","Nhà nước hoạt động vì mục tiêu đối ngoại là chính","Nhà nước vì dân là phục vụ nhân dân, chăm lo đời sống, không đặc quyền đặc lợi."],
+["~151","Nhà nước pháp quyền theo Hồ Chí Minh có đặc điểm nào?","Quản lý xã hội bằng Hiến pháp và pháp luật, mọi người đều bình đẳng trước pháp luật","Quản lý bằng mệnh lệnh tùy tiện của cá nhân","Pháp luật chỉ áp dụng cho nhân dân, không áp dụng cho cán bộ","Nhà nước đứng trên pháp luật","Hồ Chí Minh chủ trương nhà nước hợp hiến, hợp pháp; thượng tôn pháp luật."],
+["~154","Theo Hồ Chí Minh, để xây dựng Nhà nước pháp quyền cần làm gì?","Xây dựng pháp luật dân chủ, nghiêm minh; giáo dục pháp luật cho nhân dân","Ban hành thật nhiều luật nhưng không cần thực thi","Để cán bộ tự quyết theo cảm tính","Giảm quyền giám sát của nhân dân đối với Nhà nước","Cần hoàn thiện pháp luật, tổ chức thực thi nghiêm minh, nâng cao ý thức pháp luật."],
+["~160","Hồ Chí Minh coi những tiêu cực nào là “giặc nội xâm”?","Tham ô, lãng phí, quan liêu","Thiếu hụt tài nguyên thiên nhiên","Khó khăn do thiên tai","Sự khác biệt văn hóa vùng miền","Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là giặc nội xâm, nguy hiểm như giặc ngoại xâm."],
+["~166","Theo Hồ Chí Minh, biện pháp chống tham ô, lãng phí, quan liêu là gì?","Nâng cao đạo đức cán bộ, hoàn thiện pháp luật, phát huy dân chủ và kiểm soát của nhân dân","Giấu kín sai phạm để giữ uy tín","Chỉ xử lý người dân, không xử lý cán bộ","Bỏ qua kiểm soát để cán bộ tự do hành động","Người nhấn mạnh phòng ngừa bằng giáo dục đạo đức, đồng thời xử lý nghiêm minh, tăng cường kiểm soát."],
+["~168","Mối quan hệ giữa Đảng và Nhà nước theo tư tưởng Hồ Chí Minh là gì?","Đảng lãnh đạo bằng đường lối, chủ trương; Nhà nước quản lý bằng pháp luật, chính sách; cả hai vì nhân dân","Đảng thay thế hoàn toàn Nhà nước trong mọi việc hành chính","Nhà nước lãnh đạo Đảng","Đảng và Nhà nước đứng trên nhân dân","Đảng lãnh đạo, Nhà nước quản lý; phương thức lãnh đạo phải phù hợp, không bao biện làm thay."],
+["~168","Yêu cầu vận dụng tư tưởng Hồ Chí Minh về Đảng cầm quyền hiện nay là gì?","Xây dựng Đảng trong sạch, vững mạnh, gắn bó với nhân dân, chống suy thoái","Giảm vai trò tự phê bình của Đảng","Nới lỏng kỷ luật và trách nhiệm cán bộ","Tách Đảng khỏi kiểm soát của nhân dân","Phải tiếp tục xây dựng, chỉnh đốn Đảng, phòng chống tham nhũng, suy thoái, nâng cao năng lực lãnh đạo."],
+["~158","Theo Hồ Chí Minh, kiểm soát quyền lực nhà nước có ý nghĩa gì?","Bảo đảm Nhà nước thật sự của dân, do dân, vì dân, phòng chống lạm quyền","Làm giảm hiệu lực quản lý của Nhà nước","Chỉ gây cản trở hoạt động của cán bộ","Không cần thiết trong nhà nước dân chủ","Kiểm soát quyền lực giúp ngăn tha hóa, bảo đảm quyền lực thuộc về nhân dân."],
+["~149","Một biểu hiện của Nhà nước vì dân theo Hồ Chí Minh là gì?","Cán bộ phải gần dân, trọng dân, hiểu dân, học dân và chịu trách nhiệm trước dân","Cán bộ được hưởng đặc quyền đặc lợi","Cán bộ xa rời đời sống nhân dân","Cán bộ chỉ lo báo cáo, không giải quyết việc dân","Hồ Chí Minh yêu cầu cán bộ là đầy tớ của dân, phải hết lòng phục vụ nhân dân."],
+["~143","Theo Hồ Chí Minh, bản chất giai cấp công nhân của Nhà nước được thể hiện ở đâu?","Ở việc Nhà nước do Đảng Cộng sản lãnh đạo và trung thành với lợi ích của giai cấp công nhân, nhân dân lao động","Ở việc Nhà nước đứng ngoài mọi lợi ích giai cấp","Ở việc Nhà nước chỉ phục vụ lợi ích tư sản","Ở việc Nhà nước không cần vai trò lãnh đạo của Đảng","Nhà nước ta mang bản chất giai cấp công nhân nhưng đồng thời có tính nhân dân và tính dân tộc sâu sắc."],
+["~168","Một yêu cầu vận dụng tư tưởng Hồ Chí Minh về Nhà nước hiện nay là gì?","Hoàn thiện Nhà nước pháp quyền XHCN, kiểm soát quyền lực, phòng chống tham nhũng","Tăng đặc quyền cho cán bộ nhà nước","Giảm sự tham gia của nhân dân","Buông lỏng kỷ luật, kỷ cương","Vận dụng tư tưởng Hồ Chí Minh đòi hỏi xây dựng Nhà nước pháp quyền trong sạch, vững mạnh, kiểm soát quyền lực."],
+["~125","Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là một tất yếu như thế nào?","Là tất yếu lịch sử của phong trào cách mạng Việt Nam và phong trào cách mạng thế giới","Là sự ngẫu nhiên do một cá nhân quyết định","Chỉ do ảnh hưởng bên ngoài, không có cơ sở trong nước","Chỉ do phong trào nông dân tự phát","Sự ra đời của Đảng là kết quả phát triển của phong trào công nhân, yêu nước và chủ nghĩa Mác - Lênin."],
+["124","Trong tác phẩm Đường cách mệnh (1927), Hồ Chí Minh khẳng định cách mạng trước hết phải có gì?","Đảng cách mệnh","Quân đội chính quy","Viện trợ quốc tế","Chính phủ liên hiệp","“Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng…”"],
+["~126","Vai trò của Nguyễn Ái Quốc đối với việc thành lập Đảng là gì?","Chuẩn bị tư tưởng, chính trị, tổ chức và chủ trì hợp nhất các tổ chức cộng sản","Chỉ tham gia với tư cách quan sát viên","Phản đối việc thành lập Đảng","Chỉ đóng góp tài chính","Nguyễn Ái Quốc truyền bá Mác - Lênin, đào tạo cán bộ, chuẩn bị điều kiện thành lập Đảng."],
+["~138","Theo Hồ Chí Minh, Đảng cầm quyền có nguy cơ gì?","Có thể xa dân, mắc quan liêu, tham ô, lãng phí nếu không tự chỉnh đốn","Không có nguy cơ nào","Tự động trở nên hoàn hảo","Chỉ nguy cơ từ bên ngoài","Khi cầm quyền, Đảng phải đề phòng thoái hóa, xa rời nhân dân."],
+["~133","Đảng phải thường xuyên tự đổi mới, chỉnh đốn để làm gì?","Nâng cao năng lực lãnh đạo và sức chiến đấu, giữ vững vai trò tiên phong","Để thay đổi mục tiêu cách mạng","Để giảm kỷ luật","Để tách khỏi quần chúng","Tự chỉnh đốn giúp Đảng trong sạch, vững mạnh, đáp ứng yêu cầu nhiệm vụ."],
+["~126","Theo Hồ Chí Minh, Đảng là đạo đức nghĩa là gì?","Mục đích hoạt động của Đảng là đấu tranh vì lợi ích dân tộc và nhân dân; đảng viên phải có đạo đức cách mạng","Đảng chỉ nói về đạo đức suông","Đảng đứng ngoài xã hội","Đảng không cần kỷ luật","Đảng là đạo đức, là văn minh vì đội tiên phong vì lợi ích nhân dân, tiêu biểu cho đạo đức và trí tuệ."],
+["~143","Nguyên tắc tập trung dân chủ yêu cầu gì?","Dân chủ trong thảo luận, tập trung trong hành động và chấp hành","Chỉ tập trung, không dân chủ","Chỉ dân chủ, không kỷ luật","Mọi người làm theo ý riêng","Tập trung dân chủ là nguyên tắc tổ chức cơ bản, bảo đảm thống nhất và phát huy sáng tạo."],
+["~132","Theo Hồ Chí Minh, kỷ luật của Đảng phải như thế nào?","Nghiêm minh, tự giác, công bằng, đi đôi với giáo dục","Tùy tiện theo cảm tính","Chỉ áp dụng cho quần chúng","Chỉ mang tính hình thức","Kỷ luật nghiêm minh giúp Đảng thống nhất ý chí và hành động."],
+["~131","Tự phê bình và phê bình phải được tiến hành như thế nào?","Thường xuyên, trung thực, thẳng thắn, có văn hóa, vì mục đích sửa chữa","Chỉ để bôi nhọ nhau","Chỉ khi bị cấp trên yêu cầu","Che giấu khuyết điểm","Hồ Chí Minh coi tự phê bình và phê bình là quy luật phát triển của Đảng."],
+["~136","Đảng phải gắn bó mật thiết với nhân dân vì sao?","Vì Đảng lấy dân làm gốc, sức mạnh của Đảng ở sự tin cậy của nhân dân","Vì dân chỉ là đối tượng quản lý","Vì Đảng không cần ý kiến nhân dân","Vì Đảng có quyền lực tự thân","Mất dân là mất tất cả; Đảng phải dựa vào dân, học dân, lắng nghe dân."],
+["~158","Nhà nước của dân theo Hồ Chí Minh khẳng định điều gì?","Mọi quyền lực nhà nước thuộc về nhân dân","Quyền lực thuộc về quan lại","Nhân dân chỉ là người bị trị","Nhà nước không cần dân chủ","Nhà nước của dân là tất cả quyền lực thuộc về nhân dân."],
+["~147","Nhà nước do dân thể hiện qua hình thức nào?","Nhân dân bầu ra cơ quan quyền lực, tham gia quản lý nhà nước và xã hội","Cán bộ tự bổ nhiệm lẫn nhau","Chỉ một đảng viên tự quyết định","Người dân không được giám sát","Dân bầu cử, giám sát, bãi miễn đại biểu; tham gia quản lý nhà nước."],
+["~150","Nhà nước vì dân đòi hỏi cán bộ phải thế nào?","Là công bộc của dân, tận tụy phục vụ, không đặc quyền đặc lợi","Là quan cách mạng đứng trên dân","Được hưởng quyền lợi đặc biệt","Xa rời đời sống nhân dân","Cán bộ phải “vừa là đầy tớ, vừa là người lãnh đạo” nhân dân."],
+["~163","Hồ Chí Minh chủ trương xây dựng pháp luật như thế nào?","Pháp luật phải dân chủ, công bằng, nghiêm minh, đúng và đủ","Pháp luật chỉ bảo vệ người có chức vụ","Pháp luật càng ít càng tùy tiện","Pháp luật không cần được công khai","Pháp luật phải bảo vệ quyền làm chủ của nhân dân và xử lý nghiêm vi phạm."],
+["~151","Nhà nước pháp quyền theo Hồ Chí Minh gắn với yêu cầu nào?","Thượng tôn Hiến pháp và pháp luật","Thượng tôn ý chí cá nhân","Làm theo kinh nghiệm tùy tiện","Bỏ qua kỷ luật hành chính","Mọi cơ quan, cá nhân phải tuân thủ Hiến pháp và pháp luật."],
+["~160","Một căn bệnh trong bộ máy nhà nước mà Hồ Chí Minh kịch liệt phê phán là gì?","Quan liêu, xa dân, hách dịch, cửa quyền","Gần dân, trọng dân","Cần kiệm liêm chính","Tự phê bình nghiêm túc","Quan liêu là bệnh nguy hiểm làm mất lòng tin của nhân dân."],
+["~163","Theo Hồ Chí Minh, muốn chống tham ô cần có điều kiện gì?","Phải nêu gương, giáo dục đạo đức, đồng thời có pháp luật nghiêm minh và giám sát","Chỉ cần khẩu hiệu","Chỉ cần họp nhiều","Chỉ trông chờ tự giác mà không kiểm soát","Chống tham ô cần kết hợp giáo dục, nêu gương, pháp luật và kiểm soát của dân."],
+["~147","Vai trò giám sát của nhân dân đối với nhà nước là gì?","Giúp phát hiện sai phạm, bảo đảm quyền lực thuộc về nhân dân","Gây rối bộ máy nhà nước","Không có tác dụng","Chỉ là hình thức","Hồ Chí Minh coi dân là chủ nên dân có quyền kiểm soát, phê bình cán bộ."],
+["~166","Theo Hồ Chí Minh, nâng cao hiệu lực quản lý nhà nước cần dựa vào yếu tố nào?","Pháp luật nghiêm minh, cán bộ có năng lực và đạo đức, sự tham gia của nhân dân","Chỉ dựa vào cảm tính","Chỉ dựa vào số lượng cán bộ","Chỉ dựa vào mệnh lệnh","Hiệu lực nhà nước gắn với pháp luật, cán bộ và dân chủ."],
+["~168","Đảng lãnh đạo Nhà nước bằng phương thức nào?","Bằng đường lối, chủ trương, quan điểm và giám sát việc thực hiện","Bằng cách làm thay mọi công việc hành chính","Bằng sắc lệnh cá nhân","Bằng cách đứng ngoài pháp luật","Đảng lãnh đạo bằng chủ trương, còn Nhà nước thể chế hóa và tổ chức thực hiện."],
+["~166","Mối quan hệ giữa Nhà nước và nhân dân theo Hồ Chí Minh là gì?","Nhà nước là công cụ của nhân dân để quản lý xã hội và phục vụ nhân dân","Nhà nước là chủ nhân, nhân dân là đầy tớ","Nhà nước đối lập với nhân dân","Nhân dân không liên quan đến Nhà nước","Nhà nước do dân lập ra để phục vụ lợi ích của dân."],
+["~141","Xây dựng đội ngũ cán bộ, công chức theo Hồ Chí Minh phải chú trọng điều gì?","Đức và tài, trong đó đức là gốc","Chỉ cần tài năng","Chỉ cần quan hệ","Chỉ cần thâm niên","Cán bộ phải vừa hồng vừa chuyên, có đạo đức cách mạng."],
+["~160","Một biểu hiện suy thoái mà Hồ Chí Minh cảnh báo trong Đảng cầm quyền là gì?","Chủ nghĩa cá nhân, quan liêu, xa dân","Gần dân, khiêm tốn","Tự phê bình, phê bình","Cần kiệm liêm chính","Chủ nghĩa cá nhân là nguồn gốc của nhiều bệnh nguy hiểm trong Đảng."],
+["~166","Để xây dựng Nhà nước trong sạch, vững mạnh, cần làm gì?","Kiện toàn bộ máy, đề cao pháp luật, kiểm soát quyền lực, chống tiêu cực","Tăng quyền lực không kiểm soát","Giảm vai trò pháp luật","Hạn chế dân tham gia","Nhà nước cần hiệu lực, hiệu quả, trong sạch, vì nhân dân."],
+["~158","Theo Hồ Chí Minh, cán bộ nhà nước phải giữ thái độ nào với nhân dân?","Kính trọng, lễ phép, học hỏi nhân dân","Há ch dịch, cửa quyền","Xa rời và coi thường nhân dân","Sợ dân và lẩn tránh dân","Hồ Chí Minh dạy phải trọng dân, gần dân, hiểu dân, học dân, có trách nhiệm với dân."],
+["~168","Mục tiêu xây dựng Đảng trong sạch, vững mạnh gắn với yêu cầu nào hiện nay?","Nâng cao năng lực lãnh đạo, cầm quyền và sức chiến đấu của Đảng","Giảm vai trò lãnh đạo của Đảng","Biến Đảng thành tổ chức hành chính","Tách Đảng khỏi Nhân dân","Xây dựng Đảng nhằm giữ vững bản chất cách mạng và vai trò lãnh đạo."],
+["~134","Trong tư tưởng Hồ Chí Minh, đoàn kết trong Đảng dựa trên cơ sở nào?","Cơ sở Cương lĩnh, đường lối, mục tiêu chung và kỷ luật của Đảng","Cơ sở lợi ích cục bộ","Cơ sở phe nhóm","Cơ sở quan hệ cá nhân","Đoàn kết là sức mạnh của Đảng, phải trên nền tảng nguyên tắc."],
+["~146","Cán bộ được gọi là “công bộc” của dân nghĩa là gì?","Người phục vụ lợi ích chung, làm việc vì dân","Người có đặc quyền cai trị","Người chỉ làm lợi cho cơ quan mình","Người đứng trên pháp luật","Công bộc là người làm việc công, phục vụ nhân dân."],
+["~153","Tại sao Hồ Chí Minh coi pháp luật là công cụ quản lý xã hội quan trọng?","Vì pháp luật tạo khuôn khổ chung, bảo đảm trật tự và quyền dân chủ","Vì pháp luật chỉ để trừng phạt dân","Vì pháp luật thay thế đạo đức hoàn toàn","Vì pháp luật không cần công bằng","Quản lý bằng pháp luật giúp nhà nước dân chủ, công bằng, minh bạch."]
+]}

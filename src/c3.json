@@ -1,454 +1,52 @@
-{
-  "mcq": [
-    [
-      "2-5",
-      "Theo Hồ Chí Minh, vấn đề độc lập dân tộc có ý nghĩa như thế nào?",
-      "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc",
-      "Độc lập dân tộc chỉ là quyền của các nước lớn, giàu mạnh",
-      "Độc lập dân tộc chỉ cần tự chủ kinh tế, không cần quyền chính trị",
-      "Độc lập dân tộc là nhượng bộ có điều kiện của thực dân",
-      "Hồ Chí Minh khẳng định độc lập, tự do là quyền thiêng liêng của tất cả các dân tộc."
-    ],
-    [
-      "5-7",
-      "Theo Hồ Chí Minh, độc lập dân tộc thực sự phải gắn với điều gì?",
-      "Dân được tự do, có cơm ăn áo mặc, có học hành; dân là chủ",
-      "Chỉ cần có cờ, quốc ca và tên nước",
-      "Chỉ cần chính phủ riêng nhưng kinh tế phụ thuộc nước ngoài",
-      "Chỉ cần thay đổi người đứng đầu nhưng giữ nguyên chế độ cũ",
-      "Độc lập phải gắn với hạnh phúc, tự do của nhân dân; nếu dân đói rét thì độc lập chưa có ý nghĩa đầy đủ."
-    ],
-    [
-      "7-9",
-      "Quan điểm “Không có gì quý hơn độc lập, tự do” của Hồ Chí Minh khẳng định điều gì?",
-      "Giá trị tối thượng của độc lập, tự do dân tộc phải được bảo vệ bằng mọi giá",
-      "Độc lập chỉ quan trọng trong thời bình",
-      "Có thể đánh đổi độc lập để đổi lấy viện trợ",
-      "Độc lập chỉ là khẩu hiệu tạm thời của cách mạng",
-      "Câu nói thể hiện quyết tâm bảo vệ độc lập, tự do đến cùng của dân tộc Việt Nam."
-    ],
-    [
-      "9-11",
-      "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?",
-      "Con đường cách mạng vô sản",
-      "Con đường cải lương ôn hòa với thực dân",
-      "Con đường lập hiến phong kiến",
-      "Con đường lệ thuộc vào đế quốc khác",
-      "Hồ Chí Minh xác định cách mạng giải phóng dân tộc phải theo con đường cách mạng vô sản."
-    ],
-    [
-      "11-13",
-      "Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là gì?",
-      "Toàn dân tộc, lấy liên minh công - nông làm nền tảng",
-      "Chỉ có giai cấp địa chủ phong kiến",
-      "Chỉ có tầng lớp tư sản mại bản",
-      "Chỉ có lực lượng quân đội chuyên nghiệp",
-      "Hồ Chí Minh chủ trương đoàn kết toàn dân, nòng cốt là liên minh công nhân - nông dân."
-    ],
-    [
-      "13-15",
-      "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc cần được tiến hành như thế nào?",
-      "Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc",
-      "Luôn phải chờ cách mạng ở chính quốc thắng lợi rồi mới bắt đầu",
-      "Chỉ dựa hoàn toàn vào viện trợ từ bên ngoài",
-      "Không cần chuẩn bị lực lượng trong nước",
-      "Hồ Chí Minh nêu luận điểm sáng tạo: cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc."
-    ],
-    [
-      "15-17",
-      "Hồ Chí Minh khẳng định mối quan hệ giữa cách mạng giải phóng dân tộc ở thuộc địa và cách mạng vô sản ở chính quốc như thế nào?",
-      "Có mối quan hệ khăng khít, bình đẳng, tác động lẫn nhau",
-      "Hoàn toàn tách rời, không liên quan",
-      "Cách mạng thuộc địa luôn phụ thuộc và phải phục tùng chính quốc",
-      "Cách mạng chính quốc không cần quan tâm thuộc địa",
-      "Hai bộ phận của cách mạng thế giới có quan hệ khăng khít, hỗ trợ nhau."
-    ],
-    [
-      "17-19",
-      "Theo Hồ Chí Minh, bạo lực cách mạng là gì?",
-      "Sử dụng sức mạnh tổng hợp của quần chúng, kết hợp đấu tranh chính trị và đấu tranh vũ trang",
-      "Chỉ dùng bạo lực quân sự, bỏ qua đấu tranh chính trị",
-      "Chỉ dùng đàm phán hòa bình trong mọi tình huống",
-      "Chỉ dựa vào khủng bố cá nhân",
-      "Hồ Chí Minh chủ trương bạo lực cách mạng của quần chúng, hình thức đấu tranh phù hợp hoàn cảnh, kết hợp chính trị và vũ trang."
-    ],
-    [
-      "20-22",
-      "Theo Hồ Chí Minh, tính chất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
-      "Là thời kỳ cải biến sâu sắc, phức tạp, lâu dài, khó khăn, gian khổ",
-      "Là giai đoạn ngắn, dễ dàng, có thể hoàn thành nhanh chóng",
-      "Là thời kỳ chỉ cần cải cách hành chính",
-      "Là thời kỳ quay lại chế độ phong kiến",
-      "Hồ Chí Minh chỉ rõ thời kỳ quá độ là quá trình cải biến sâu sắc nhất, lâu dài, khó khăn."
-    ],
-    [
-      "22-24",
-      "Đặc điểm lớn nhất của thời kỳ quá độ ở Việt Nam theo Hồ Chí Minh là gì?",
-      "Từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH, không trải qua giai đoạn phát triển tư bản chủ nghĩa",
-      "Từ một nước tư bản phát triển cao sang CNXH",
-      "Từ một nước công nghiệp hiện đại sang cộng sản nguyên thủy",
-      "Từ một nước thương nghiệp phát triển sang phong kiến",
-      "Đặc điểm lớn: Việt Nam đi lên CNXH từ nền nông nghiệp lạc hậu, bỏ qua chế độ TBCN."
-    ],
-    [
-      "24-26",
-      "Mục tiêu về chính trị trong chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh là gì?",
-      "Phải xây dựng được chế độ dân chủ, do nhân dân làm chủ",
-      "Tập trung mọi quyền lực vào một nhóm nhỏ",
-      "Duy trì chế độ chuyên chế phong kiến",
-      "Xóa bỏ vai trò quản lý của Nhà nước ngay lập tức",
-      "Hồ Chí Minh nhấn mạnh CNXH phải có chế độ dân chủ, nhân dân làm chủ."
-    ],
-    [
-      "26-28",
-      "Mục tiêu kinh tế của chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
-      "Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ",
-      "Nền kinh tế tự cung tự cấp, đóng cửa",
-      "Nền kinh tế chỉ dựa vào nông nghiệp thủ công",
-      "Nền kinh tế phụ thuộc hoàn toàn vào nước ngoài",
-      "CNXH phải có nền kinh tế phát triển cao, công nghiệp hiện đại, nông nghiệp phát triển."
-    ],
-    [
-      "28-30",
-      "Về văn hóa trong CNXH, Hồ Chí Minh chủ trương gì?",
-      "Nền văn hóa dân tộc, khoa học, đại chúng, tiếp thu tinh hoa văn hóa nhân loại",
-      "Bài bỏ toàn bộ văn hóa truyền thống dân tộc",
-      "Sao chép nguyên xi văn hóa phương Tây",
-      "Chỉ giữ văn hóa cung đình phong kiến",
-      "Hồ Chí Minh chủ trương văn hóa tiên tiến, đậm đà bản sắc dân tộc; dân tộc, khoa học, đại chúng."
-    ],
-    [
-      "30-32",
-      "Quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh là gì?",
-      "Độc lập dân tộc là cơ sở, tiền đề để tiến lên CNXH; CNXH bảo đảm độc lập dân tộc vững chắc",
-      "Độc lập dân tộc và CNXH tách rời nhau",
-      "Chỉ cần CNXH, không cần độc lập dân tộc",
-      "Chỉ cần độc lập dân tộc, không cần CNXH",
-      "Hai mục tiêu gắn bó chặt chẽ: độc lập dân tộc là tiền đề, CNXH là điều kiện bảo đảm độc lập vững chắc."
-    ],
-    [
-      "32-34",
-      "Theo Hồ Chí Minh, điều kiện để bảo đảm độc lập dân tộc gắn liền với CNXH là gì?",
-      "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản, củng cố khối đại đoàn kết, đoàn kết với cách mạng thế giới",
-      "Dựa vào viện trợ mà không cần nội lực",
-      "Xóa bỏ đoàn kết dân tộc",
-      "Từ bỏ vai trò lãnh đạo của Đảng Cộng sản",
-      "Hồ Chí Minh nêu các điều kiện: vai trò lãnh đạo của Đảng, đại đoàn kết dân tộc, đoàn kết quốc tế."
-    ],
-    [
-      "35-37",
-      "Theo Hồ Chí Minh, muốn xây dựng CNXH trước hết cần có gì?",
-      "Con người xã hội chủ nghĩa",
-      "Chỉ cần vốn đầu tư nước ngoài",
-      "Chỉ cần tài nguyên thiên nhiên",
-      "Chỉ cần máy móc hiện đại, không cần con người",
-      "Hồ Chí Minh coi con người là nhân tố quyết định: muốn xây dựng CNXH trước hết cần có con người xã hội chủ nghĩa."
-    ],
-    [
-      "38-40",
-      "Nguyên tắc phân phối trong CNXH theo Hồ Chí Minh là gì?",
-      "Làm theo năng lực, hưởng theo lao động; có tính đến hoàn cảnh đặc biệt",
-      "Chia đều bình quân, không cần lao động",
-      "Hưởng theo địa vị xã hội, không theo lao động",
-      "Chỉ phân phối theo vốn sở hữu",
-      "Hồ Chí Minh chủ trương làm theo năng lực, hưởng theo lao động, đồng thời có chế độ phúc lợi."
-    ],
-    [
-      "41-43",
-      "Động lực quan trọng của chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
-      "Nội lực dân tộc, sức mạnh đoàn kết toàn dân và lợi ích của nhân dân",
-      "Chỉ dựa vào áp lực từ bên ngoài",
-      "Chỉ dựa vào mệnh lệnh hành chính",
-      "Chỉ dựa vào một cá nhân lãnh đạo",
-      "Động lực bao gồm nội lực dân dân: lợi ích dân dân, dân chủ, đoàn kết, con người mới; đồng thời tranh thủ ngoại lực."
-    ],
-    [
-      "44-46",
-      "Để vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc và CNXH, yêu cầu quan trọng là gì?",
-      "Kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, vận dụng sáng tạo phù hợp thực tiễn",
-      "Từ bỏ mục tiêu CNXH khi gặp khó khăn",
-      "Thay đổi mục tiêu độc lập dân tộc theo lợi ích nước ngoài",
-      "Chỉ giữ mục tiêu kinh tế, bỏ mục tiêu chính trị",
-      "Phải kiên định mục tiêu, con đường Hồ Chí Minh đã xác định và vận dụng sáng tạo trong điều kiện mới."
-    ],
-    [
-      "47-50",
-      "Vì sao Hồ Chí Minh cho rằng chủ nghĩa xã hội là điều kiện để bảo đảm độc lập dân tộc vững chắc?",
-      "Vì CNXH tạo cơ sở kinh tế, chính trị, văn hóa, quốc phòng vững mạnh để giữ độc lập",
-      "Vì CNXH làm giảm vai trò của nhân dân",
-      "Vì CNXH cắt đứt quan hệ quốc tế",
-      "Vì CNXH không cần phát triển kinh tế",
-      "CNXH xây dựng đất nước mạnh về mọi mặt nên bảo đảm nền độc lập dân tộc lâu dài, vững chắc."
-    ],
-    [
-      "2",
-      "Tư tưởng yêu nước truyền thống của dân tộc Việt Nam được Hồ Chí Minh kế thừa và phát triển thành gì?",
-      "Chủ nghĩa yêu nước chân chính gắn với chủ nghĩa quốc tế vô sản",
-      "Chủ nghĩa dân tộc hẹp hòi, bài ngoại cực đoan",
-      "Chủ nghĩa bành trướng lãnh thổ",
-      "Chủ nghĩa cô lập với thế giới",
-      "Hồ Chí Minh nâng tầm yêu nước truyền thống thành chủ nghĩa yêu nước cách mạng, kết hợp với quốc tế vô sản."
-    ],
-    [
-      "3",
-      "Cách mạng Tháng Tám 1945 đã chứng minh điều gì trong tư tưởng Hồ Chí Minh về độc lập dân tộc?",
-      "Khi có đường lối đúng, dân tộc thuộc địa có thể vùng lên giành độc lập",
-      "Dân tộc thuộc địa không thể tự giải phóng",
-      "Chỉ có thể giành độc lập khi chính quốc cho phép",
-      "Độc lập chỉ có ý nghĩa hình thức",
-      "Thắng lợi Cách mạng Tháng Tám khẳng định đường lối giành độc lập dân tộc của Hồ Chí Minh là đúng đắn."
-    ],
-    [
-      "4",
-      "Theo Hồ Chí Minh, một dân tộc không tự do thì sao?",
-      "Không có gì đáng quý hơn; phải đấu tranh để giành độc lập",
-      "Nên chờ đợi sự ban phát từ bên ngoài",
-      "Có thể đổi tự do lấy kinh tế",
-      "Chỉ cần cải cách văn hóa",
-      "Hồ Chí Minh khẳng định không có gì quý hơn độc lập, tự do."
-    ],
-    [
-      "6",
-      "Trong Chánh cương vắn tắt (1930), Hồ Chí Minh nêu nhiệm vụ nào liên quan đến ruộng đất?",
-      "Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo",
-      "Trao ruộng đất cho thực dân quản lý",
-      "Duy trì chế độ chiếm hữu ruộng đất phong kiến",
-      "Cấm nông dân sở hữu ruộng đất",
-      "Chánh cương vắn tắt nêu rõ nhiệm vụ tịch thu ruộng đất đế quốc chia cho dân cày nghèo."
-    ],
-    [
-      "8",
-      "Khi nói “thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ”, Hồ Chí Minh thể hiện điều gì?",
-      "Ý chí quyết tâm bảo vệ độc lập dân tộc đến cùng",
-      "Sự thỏa hiệp với thực dân",
-      "Quan điểm trung lập chính trị",
-      "Tư tưởng bi quan trước kẻ thù",
-      "Câu nói thể hiện ý chí sắt đá bảo vệ độc lập, tự do của dân tộc."
-    ],
-    [
-      "10",
-      "Theo Hồ Chí Minh, độc lập dân tộc phải gắn với chủ nghĩa xã hội vì sao?",
-      "Vì chỉ CNXH mới bảo đảm quyền làm chủ thực sự, lâu dài cho nhân dân",
-      "Vì CNXH làm mất độc lập dân tộc",
-      "Vì CNXH không cần dân chủ",
-      "Vì CNXH chỉ phục vụ lợi ích một nhóm",
-      "Độc lập nếu không gắn CNXH thì chưa bảo đảm hạnh phúc bền vững cho nhân dân."
-    ],
-    [
-      "11",
-      "Hồ Chí Minh chỉ ra con đường giải phóng dân tộc cho Việt Nam dựa trên cơ sở nào?",
-      "Vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thuộc địa",
-      "Sao chép hoàn toàn cách mạng tư sản Mỹ",
-      "Áp dụng mô hình phong kiến Nhật Bản",
-      "Dựa vào kinh nghiệm cải lương",
-      "Người vận dụng sáng tạo Mác - Lênin vào điều kiện cụ thể Việt Nam và thuộc địa."
-    ],
-    [
-      "12",
-      "Vai trò lãnh đạo của Đảng Cộng sản trong cách mạng giải phóng dân tộc là gì?",
-      "Tổ chức, lãnh đạo quần chúng đấu tranh giành và giữ độc lập",
-      "Đứng ngoài phong trào quần chúng",
-      "Chỉ làm công tác tuyên truyền",
-      "Thay thế hoàn toàn quần chúng",
-      "Đảng là lực lượng lãnh đạo cách mạng, tổ chức và đưa quần chúng đến thắng lợi."
-    ],
-    [
-      "14",
-      "Theo Hồ Chí Minh, muốn cách mạng thắng lợi phải có gì?",
-      "Có Đảng lãnh đạo, có đường lối đúng, có lực lượng đoàn kết rộng rãi",
-      "Chỉ có vũ khí hiện đại",
-      "Chỉ có lãnh tụ cá nhân",
-      "Chỉ có sự giúp đỡ bên ngoài",
-      "Cách mạng cần đường lối đúng, tổ chức lãnh đạo và sức mạnh quần chúng."
-    ],
-    [
-      "16",
-      "Luận điểm “cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc” thể hiện điều gì?",
-      "Tính sáng tạo của Hồ Chí Minh trong vận dụng Mác - Lênin",
-      "Sự phủ nhận vai trò cách mạng ở chính quốc",
-      "Sự tách rời cách mạng thuộc địa khỏi thế giới",
-      "Quan điểm thụ động chờ đợi",
-      "Đây là luận điểm sáng tạo, khẳng định vai trò chủ động của cách mạng thuộc địa."
-    ],
-    [
-      "18",
-      "Hồ Chí Minh chủ trương kết hợp đấu tranh chính trị với đấu tranh vũ trang nhằm gì?",
-      "Dùng sức mạnh tổng hợp của quần chúng để giành và giữ chính quyền",
-      "Chỉ dùng bạo lực vũ trang",
-      "Chỉ dùng đấu tranh nghị trường",
-      "Từ bỏ mọi hình thức đấu tranh",
-      "Tùy hoàn cảnh có thể kết hợp các hình thức đấu tranh, lấy sức mạnh nhân dân làm gốc."
-    ],
-    [
-      "19",
-      "Mục tiêu cao nhất của chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
-      "Nâng cao đời sống vật chất và tinh thần của nhân dân, bảo đảm quyền làm chủ",
-      "Bảo đảm đặc quyền cho một nhóm người",
-      "Tăng cường áp bức bóc lột",
-      "Duy trì khoảng cách giàu nghèo",
-      "CNXH nhằm đem lại ấm no, tự do, hạnh phúc và quyền làm chủ cho nhân dân."
-    ],
-    [
-      "21",
-      "Trong thời kỳ quá độ, Hồ Chí Minh nhấn mạnh phải làm gì về kinh tế?",
-      "Xây dựng nền kinh tế công nghiệp và nông nghiệp hiện đại, nâng cao đời sống nhân dân",
-      "Giữ nguyên nền sản xuất nhỏ lạc hậu",
-      "Chỉ phát triển một ngành kinh tế",
-      "Không cần cải tạo quan hệ sản xuất cũ",
-      "Thời kỳ quá độ phải cải tạo nền kinh tế cũ, xây dựng kinh tế mới phát triển cao."
-    ],
-    [
-      "23",
-      "Hồ Chí Minh chủ trương con đường quá độ lên CNXH ở Việt Nam theo hình thức nào?",
-      "Quá độ gián tiếp, bỏ qua chế độ tư bản chủ nghĩa",
-      "Quá độ trực tiếp từ tư bản chủ nghĩa phát triển cao",
-      "Không cần quá độ",
-      "Quay lại chế độ phong kiến rồi mới CNXH",
-      "Đặc điểm Việt Nam là đi lên CNXH từ nông nghiệp lạc hậu, quá độ gián tiếp."
-    ],
-    [
-      "25",
-      "Về chính trị trong CNXH, Hồ Chí Minh yêu cầu nhà nước phải thế nào?",
-      "Của dân, do dân, vì dân, do Đảng Cộng sản lãnh đạo",
-      "Do một nhóm quân phiệt nắm giữ",
-      "Không cần sự tham gia của nhân dân",
-      "Tách khỏi lợi ích nhân dân",
-      "Nhà nước XHCN phải mang bản chất nhân dân, dân chủ, do Đảng lãnh đạo."
-    ],
-    [
-      "27",
-      "Về văn hóa, Hồ Chí Minh yêu cầu phải xây dựng con người như thế nào?",
-      "Có đạo đức, tri thức, sức khỏe, năng lực, phong cách sống lành mạnh",
-      "Chỉ có kiến thức sách vở",
-      "Chỉ có kỹ năng kiếm tiền",
-      "Chỉ biết nghe theo thụ động",
-      "Con người XHCN phát triển toàn diện về đức, trí, thể, mỹ."
-    ],
-    [
-      "29",
-      "Theo Hồ Chí Minh, động lực của CNXH gồm những yếu tố nào?",
-      "Động lực vật chất và tinh thần, nội lực và ngoại lực, trong đó nội lực dân tộc là quyết định",
-      "Chỉ có động lực tiền vốn",
-      "Chỉ có động lực từ nước ngoài",
-      "Chỉ có cưỡng chế hành chính",
-      "Người coi trọng sức mạnh nhân dân, lợi ích cá nhân đúng đắn gắn với lợi ích chung."
-    ],
-    [
-      "31",
-      "Mối quan hệ giữa độc lập dân tộc và CNXH thể hiện mục tiêu cách mạng Việt Nam như thế nào?",
-      "Là hai mục tiêu gắn bó, thống nhất trong một quá trình cách mạng",
-      "Là hai mục tiêu mâu thuẫn loại trừ nhau",
-      "Có thể chọn một và bỏ một",
-      "Chỉ là mục tiêu tạm thời",
-      "Tư tưởng Hồ Chí Minh xác định độc lập dân tộc gắn liền với CNXH là đường lối xuyên suốt."
-    ],
-    [
-      "33",
-      "Để bảo đảm độc lập dân tộc gắn với CNXH, phải giữ vững điều gì?",
-      "Độc lập tự chủ và vai trò lãnh đạo của Đảng Cộng sản",
-      "Sự phụ thuộc hoàn toàn vào bên ngoài",
-      "Chính sách đóng cửa tuyệt đối",
-      "Sự can thiệp của nước ngoài vào nội bộ",
-      "Phải kiên định nền tảng Mác - Lênin, tư tưởng Hồ Chí Minh và vai trò lãnh đạo của Đảng."
-    ],
-    [
-      "36",
-      "Theo Hồ Chí Minh, cải tạo xã hội cũ và xây dựng xã hội mới là quá trình như thế nào?",
-      "Khó khăn, lâu dài, phức tạp, phải kiên trì",
-      "Dễ dàng, nhanh chóng, tự động",
-      "Chỉ cần một quyết định hành chính",
-      "Không cần sự tham gia của nhân dân",
-      "Người nhấn mạnh tính lâu dài, gian khổ của sự nghiệp xây dựng CNXH."
-    ],
-    [
-      "37",
-      "Nhiệm vụ hàng đầu trong thời kỳ quá độ theo Hồ Chí Minh là gì?",
-      "Xây dựng nền tảng vật chất và kỹ thuật của CNXH, phát triển sản xuất",
-      "Giữ nguyên sản xuất nhỏ",
-      "Chỉ chú trọng nghi lễ",
-      "Ngừng phát triển kinh tế",
-      "Phải phát triển lực lượng sản xuất, xây dựng cơ sở vật chất kỹ thuật cho CNXH."
-    ],
-    [
-      "38",
-      "Hồ Chí Minh coi lợi ích cá nhân và lợi ích tập thể quan hệ thế nào?",
-      "Đúng đắn khi kết hợp hài hòa, lợi ích chung là trên hết nhưng không bỏ qua lợi ích cá nhân chính đáng",
-      "Lợi ích cá nhân luôn đối lập với lợi ích chung",
-      "Chỉ có lợi ích cá nhân",
-      "Chỉ có lợi ích tập thể, không có lợi ích cá nhân chính đáng",
-      "Người chủ trương hài hòa lợi ích cá nhân và tập thể, đặt lợi ích chung lên trên."
-    ],
-    [
-      "40",
-      "Một nguyên tắc xây dựng CNXH theo Hồ Chí Minh là gì?",
-      "Mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác - Lênin",
-      "Tùy tiện theo ý muốn cá nhân",
-      "Dựa trên mê tín dị đoan",
-      "Bỏ qua vai trò pháp luật",
-      "Xây dựng CNXH phải dựa trên nền tảng Mác - Lênin và tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "43",
-      "Đại đoàn kết dân tộc có vai trò gì trong sự nghiệp xây dựng CNXH?",
-      "Là động lực to lớn, tạo sức mạnh tổng hợp thực hiện mục tiêu CNXH",
-      "Làm chậm tiến trình CNXH",
-      "Không liên quan đến xây dựng CNXH",
-      "Chỉ cần trong kháng chiến",
-      "Đại đoàn kết là chiến lược, động lực quan trọng trong xây dựng và bảo vệ đất nước."
-    ],
-    [
-      "45",
-      "Theo Hồ Chí Minh, bảo vệ độc lập dân tộc ngày nay gắn với nhiệm vụ nào?",
-      "Xây dựng đất nước giàu mạnh, bảo vệ Tổ quốc XHCN",
-      "Từ bỏ hội nhập quốc tế",
-      "Chỉ dựa vào lực lượng nước ngoài",
-      "Không cần phát triển kinh tế",
-      "Độc lập dân tộc phải được củng cố bằng CNXH và sức mạnh tổng hợp của đất nước."
-    ],
-    [
-      "46",
-      "Điểm sáng tạo của Hồ Chí Minh về chủ nghĩa xã hội ở Việt Nam là gì?",
-      "Xác định con đường đi lên CNXH phù hợp với nước nông nghiệp lạc hậu",
-      "Đòi hỏi Việt Nam phải đi qua tư bản chủ nghĩa đầy đủ",
-      "Cho rằng Việt Nam không thể tiến lên CNXH",
-      "Chỉ áp dụng máy móc mô hình nước khác",
-      "Người chỉ rõ đặc điểm quá độ và con đường phù hợp với hoàn cảnh Việt Nam."
-    ],
-    [
-      "48",
-      "Theo Hồ Chí Minh, dân chủ trong CNXH có nghĩa là gì?",
-      "Dân là chủ và dân làm chủ; mọi quyền lực thuộc về nhân dân",
-      "Dân chỉ nghe theo mệnh lệnh",
-      "Chỉ một nhóm có quyền quyết định",
-      "Dân chủ chỉ là hình thức bầu cử",
-      "Dân chủ là bản chất của CNXH, bảo đảm quyền con người, quyền công dân."
-    ],
-    [
-      "49",
-      "Tính tất yếu của thời kỳ quá độ lên CNXH ở Việt Nam xuất phát từ đâu?",
-      "Từ sự khác biệt lớn giữa thực trạng lạc hậu và mục tiêu CNXH",
-      "Từ mong muốn chủ quan của cá nhân",
-      "Từ áp lực của các nước phong kiến",
-      "Từ việc bỏ qua phát triển sản xuất",
-      "Vì đất nước đi lên từ nông nghiệp lạc hậu nên cần thời kỳ quá độ lâu dài, khó khăn."
-    ],
-    [
-      "50",
-      "Để xây dựng CNXH, Hồ Chí Minh nhấn mạnh phải chống lại các thói xấu nào?",
-      "Tham ô, lãng phí, quan liêu, chủ nghĩa cá nhân",
-      "Tinh thần tiết kiệm",
-      "Tinh thần đoàn kết",
-      "Ý thức tự lực tự cường",
-      "Các thói xấu này cản trở sự nghiệp xây dựng CNXH và làm suy yếu bộ máy."
-    ],
-    [
-      "17",
-      "Trong đấu tranh giải phóng dân tộc, Hồ Chí Minh đánh giá cao yếu tố nào của quần chúng?",
-      "Sức mạnh đoàn kết toàn dân",
-      "Sự thờ ơ chính trị",
-      "Sự chia rẽ giai tầng",
-      "Sự lệ thuộc vào kẻ thù",
-      "Người coi cách mạng là sự nghiệp của quần chúng, cần tập hợp sức mạnh toàn dân."
-    ]
-  ]
-}
+{"mcq":[
+["~73","Theo Hồ Chí Minh, vấn đề độc lập dân tộc có ý nghĩa như thế nào?","Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc","Độc lập dân tộc chỉ là quyền của các nước lớn, giàu mạnh","Độc lập dân tộc chỉ cần tự chủ kinh tế, không cần quyền chính trị","Độc lập dân tộc là nhượng bộ có điều kiện của thực dân","Hồ Chí Minh khẳng định độc lập, tự do là quyền thiêng liêng của tất cả các dân tộc."],
+["~77","Theo Hồ Chí Minh, độc lập dân tộc thực sự phải gắn với điều gì?","Dân được tự do, có cơm ăn áo mặc, có học hành; dân là chủ","Chỉ cần có cờ, quốc ca và tên nước","Chỉ cần chính phủ riêng nhưng kinh tế phụ thuộc nước ngoài","Chỉ cần thay đổi người đứng đầu nhưng giữ nguyên chế độ cũ","Độc lập phải gắn với hạnh phúc, tự do của nhân dân; nếu dân đói rét thì độc lập chưa có ý nghĩa đầy đủ."],
+["~76","Quan điểm “Không có gì quý hơn độc lập, tự do” của Hồ Chí Minh khẳng định điều gì?","Giá trị tối thượng của độc lập, tự do dân tộc phải được bảo vệ bằng mọi giá","Độc lập chỉ quan trọng trong thời bình","Có thể đánh đổi độc lập để đổi lấy viện trợ","Độc lập chỉ là khẩu hiệu tạm thời của cách mạng","Câu nói thể hiện quyết tâm bảo vệ độc lập, tự do đến cùng của dân tộc Việt Nam."],
+["~80","Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường nào?","Con đường cách mạng vô sản","Con đường cải lương ôn hòa với thực dân","Con đường lập hiến phong kiến","Con đường lệ thuộc vào đế quốc khác","Hồ Chí Minh xác định cách mạng giải phóng dân tộc phải theo con đường cách mạng vô sản."],
+["~85","Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc là gì?","Toàn dân tộc, lấy liên minh công - nông làm nền tảng","Chỉ có giai cấp địa chủ phong kiến","Chỉ có tầng lớp tư sản mại bản","Chỉ có lực lượng quân đội chuyên nghiệp","Hồ Chí Minh chủ trương đoàn kết toàn dân, nòng cốt là liên minh công nhân - nông dân."],
+["~87","Theo Hồ Chí Minh, cách mạng giải phóng dân tộc cần được tiến hành như thế nào?","Chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc","Luôn phải chờ cách mạng ở chính quốc thắng lợi rồi mới bắt đầu","Chỉ dựa hoàn toàn vào viện trợ từ bên ngoài","Không cần chuẩn bị lực lượng trong nước","Hồ Chí Minh nêu luận điểm sáng tạo: cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc."],
+["~87","Hồ Chí Minh khẳng định mối quan hệ giữa cách mạng giải phóng dân tộc ở thuộc địa và cách mạng vô sản ở chính quốc như thế nào?","Có mối quan hệ khăng khít, bình đẳng, tác động lẫn nhau","Hoàn toàn tách rời, không liên quan","Cách mạng thuộc địa luôn phụ thuộc và phải phục tùng chính quốc","Cách mạng chính quốc không cần quan tâm thuộc địa","Hai bộ phận của cách mạng thế giới có quan hệ khăng khít, hỗ trợ nhau."],
+["~92","Theo Hồ Chí Minh, bạo lực cách mạng là gì?","Sử dụng sức mạnh tổng hợp của quần chúng, kết hợp đấu tranh chính trị và đấu tranh vũ trang","Chỉ dùng bạo lực quân sự, bỏ qua đấu tranh chính trị","Chỉ dùng đàm phán hòa bình trong mọi tình huống","Chỉ dựa vào khủng bố cá nhân","Hồ Chí Minh chủ trương bạo lực cách mạng của quần chúng, hình thức đấu tranh phù hợp hoàn cảnh, kết hợp chính trị và vũ trang."],
+["~108","Theo Hồ Chí Minh, tính chất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?","Là thời kỳ cải biến sâu sắc, phức tạp, lâu dài, khó khăn, gian khổ","Là giai đoạn ngắn, dễ dàng, có thể hoàn thành nhanh chóng","Là thời kỳ chỉ cần cải cách hành chính","Là thời kỳ quay lại chế độ phong kiến","Hồ Chí Minh chỉ rõ thời kỳ quá độ là quá trình cải biến sâu sắc nhất, lâu dài, khó khăn."],
+["~109","Đặc điểm lớn nhất của thời kỳ quá độ ở Việt Nam theo Hồ Chí Minh là gì?","Từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH, không trải qua giai đoạn phát triển tư bản chủ nghĩa","Từ một nước tư bản phát triển cao sang CNXH","Từ một nước công nghiệp hiện đại sang cộng sản nguyên thủy","Từ một nước thương nghiệp phát triển sang phong kiến","Đặc điểm lớn: Việt Nam đi lên CNXH từ nền nông nghiệp lạc hậu, bỏ qua chế độ TBCN."],
+["~101","Mục tiêu về chính trị trong chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh là gì?","Phải xây dựng được chế độ dân chủ, do nhân dân làm chủ","Tập trung mọi quyền lực vào một nhóm nhỏ","Duy trì chế độ chuyên chế phong kiến","Xóa bỏ vai trò quản lý của Nhà nước ngay lập tức","Hồ Chí Minh nhấn mạnh CNXH phải có chế độ dân chủ, nhân dân làm chủ."],
+["~98","Mục tiêu kinh tế của chủ nghĩa xã hội theo Hồ Chí Minh là gì?","Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ","Nền kinh tế tự cung tự cấp, đóng cửa","Nền kinh tế chỉ dựa vào nông nghiệp thủ công","Nền kinh tế phụ thuộc hoàn toàn vào nước ngoài","CNXH phải có nền kinh tế phát triển cao, công nghiệp hiện đại, nông nghiệp phát triển."],
+["~102","Về văn hóa trong CNXH, Hồ Chí Minh chủ trương gì?","Nền văn hóa dân tộc, khoa học, đại chúng, tiếp thu tinh hoa văn hóa nhân loại","Bài bỏ toàn bộ văn hóa truyền thống dân tộc","Sao chép nguyên xi văn hóa phương Tây","Chỉ giữ văn hóa cung đình phong kiến","Hồ Chí Minh chủ trương văn hóa tiên tiến, đậm đà bản sắc dân tộc; dân tộc, khoa học, đại chúng."],
+["~114","Quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh là gì?","Độc lập dân tộc là cơ sở, tiền đề để tiến lên CNXH; CNXH bảo đảm độc lập dân tộc vững chắc","Độc lập dân tộc và CNXH tách rời nhau","Chỉ cần CNXH, không cần độc lập dân tộc","Chỉ cần độc lập dân tộc, không cần CNXH","Hai mục tiêu gắn bó chặt chẽ: độc lập dân tộc là tiền đề, CNXH là điều kiện bảo đảm độc lập vững chắc."],
+["~117","Theo Hồ Chí Minh, điều kiện để bảo đảm độc lập dân tộc gắn liền với CNXH là gì?","Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản, củng cố khối đại đoàn kết, đoàn kết với cách mạng thế giới","Dựa vào viện trợ mà không cần nội lực","Xóa bỏ đoàn kết dân tộc","Từ bỏ vai trò lãnh đạo của Đảng Cộng sản","Hồ Chí Minh nêu các điều kiện: vai trò lãnh đạo của Đảng, đại đoàn kết dân tộc, đoàn kết quốc tế."],
+["~107","Theo Hồ Chí Minh, muốn xây dựng CNXH trước hết cần có gì?","Con người xã hội chủ nghĩa","Chỉ cần vốn đầu tư nước ngoài","Chỉ cần tài nguyên thiên nhiên","Chỉ cần máy móc hiện đại, không cần con người","Hồ Chí Minh coi con người là nhân tố quyết định: muốn xây dựng CNXH trước hết cần có con người xã hội chủ nghĩa."],
+["~116","Nguyên tắc phân phối trong CNXH theo Hồ Chí Minh là gì?","Làm theo năng lực, hưởng theo lao động; có tính đến hoàn cảnh đặc biệt","Chia đều bình quân, không cần lao động","Hưởng theo địa vị xã hội, không theo lao động","Chỉ phân phối theo vốn sở hữu","Hồ Chí Minh chủ trương làm theo năng lực, hưởng theo lao động, đồng thời có chế độ phúc lợi."],
+["~105","Động lực quan trọng của chủ nghĩa xã hội theo Hồ Chí Minh là gì?","Nội lực dân tộc, sức mạnh đoàn kết toàn dân và lợi ích của nhân dân","Chỉ dựa vào áp lực từ bên ngoài","Chỉ dựa vào mệnh lệnh hành chính","Chỉ dựa vào một cá nhân lãnh đạo","Động lực bao gồm nội lực dân dân: lợi ích dân dân, dân chủ, đoàn kết, con người mới; đồng thời tranh thủ ngoại lực."],
+["~118","Để vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc và CNXH, yêu cầu quan trọng là gì?","Kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, vận dụng sáng tạo phù hợp thực tiễn","Từ bỏ mục tiêu CNXH khi gặp khó khăn","Thay đổi mục tiêu độc lập dân tộc theo lợi ích nước ngoài","Chỉ giữ mục tiêu kinh tế, bỏ mục tiêu chính trị","Phải kiên định mục tiêu, con đường Hồ Chí Minh đã xác định và vận dụng sáng tạo trong điều kiện mới."],
+["~116","Vì sao Hồ Chí Minh cho rằng chủ nghĩa xã hội là điều kiện để bảo đảm độc lập dân tộc vững chắc?","Vì CNXH tạo cơ sở kinh tế, chính trị, văn hóa, quốc phòng vững mạnh để giữ độc lập","Vì CNXH làm giảm vai trò của nhân dân","Vì CNXH cắt đứt quan hệ quốc tế","Vì CNXH không cần phát triển kinh tế","CNXH xây dựng đất nước mạnh về mọi mặt nên bảo đảm nền độc lập dân tộc lâu dài, vững chắc."],
+["~82","Tư tưởng yêu nước truyền thống của dân tộc Việt Nam được Hồ Chí Minh kế thừa và phát triển thành gì?","Chủ nghĩa yêu nước chân chính gắn với chủ nghĩa quốc tế vô sản","Chủ nghĩa dân tộc hẹp hòi, bài ngoại cực đoan","Chủ nghĩa bành trướng lãnh thổ","Chủ nghĩa cô lập với thế giới","Hồ Chí Minh nâng tầm yêu nước truyền thống thành chủ nghĩa yêu nước cách mạng, kết hợp với quốc tế vô sản."],
+["~115","Cách mạng Tháng Tám 1945 đã chứng minh điều gì trong tư tưởng Hồ Chí Minh về độc lập dân tộc?","Khi có đường lối đúng, dân tộc thuộc địa có thể vùng lên giành độc lập","Dân tộc thuộc địa không thể tự giải phóng","Chỉ có thể giành độc lập khi chính quốc cho phép","Độc lập chỉ có ý nghĩa hình thức","Thắng lợi Cách mạng Tháng Tám khẳng định đường lối giành độc lập dân tộc của Hồ Chí Minh là đúng đắn."],
+["~76","Theo Hồ Chí Minh, một dân tộc không tự do thì sao?","Không có gì đáng quý hơn; phải đấu tranh để giành độc lập","Nên chờ đợi sự ban phát từ bên ngoài","Có thể đổi tự do lấy kinh tế","Chỉ cần cải cách văn hóa","Hồ Chí Minh khẳng định không có gì quý hơn độc lập, tự do."],
+["~83","Trong Chánh cương vắn tắt (1930), Hồ Chí Minh nêu nhiệm vụ nào liên quan đến ruộng đất?","Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo","Trao ruộng đất cho thực dân quản lý","Duy trì chế độ chiếm hữu ruộng đất phong kiến","Cấm nông dân sở hữu ruộng đất","Chánh cương vắn tắt nêu rõ nhiệm vụ tịch thu ruộng đất đế quốc chia cho dân cày nghèo."],
+["~76","Khi nói “thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ”, Hồ Chí Minh thể hiện điều gì?","Ý chí quyết tâm bảo vệ độc lập dân tộc đến cùng","Sự thỏa hiệp với thực dân","Quan điểm trung lập chính trị","Tư tưởng bi quan trước kẻ thù","Câu nói thể hiện ý chí sắt đá bảo vệ độc lập, tự do của dân tộc."],
+["~78","Theo Hồ Chí Minh, độc lập dân tộc phải gắn với chủ nghĩa xã hội vì sao?","Vì chỉ CNXH mới bảo đảm quyền làm chủ thực sự, lâu dài cho nhân dân","Vì CNXH làm mất độc lập dân tộc","Vì CNXH không cần dân chủ","Vì CNXH chỉ phục vụ lợi ích một nhóm","Độc lập nếu không gắn CNXH thì chưa bảo đảm hạnh phúc bền vững cho nhân dân."],
+["~100","Hồ Chí Minh chỉ ra con đường giải phóng dân tộc cho Việt Nam dựa trên cơ sở nào?","Vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện thuộc địa","Sao chép hoàn toàn cách mạng tư sản Mỹ","Áp dụng mô hình phong kiến Nhật Bản","Dựa vào kinh nghiệm cải lương","Người vận dụng sáng tạo Mác - Lênin vào điều kiện cụ thể Việt Nam và thuộc địa."],
+["~84","Vai trò lãnh đạo của Đảng Cộng sản trong cách mạng giải phóng dân tộc là gì?","Tổ chức, lãnh đạo quần chúng đấu tranh giành và giữ độc lập","Đứng ngoài phong trào quần chúng","Chỉ làm công tác tuyên truyền","Thay thế hoàn toàn quần chúng","Đảng là lực lượng lãnh đạo cách mạng, tổ chức và đưa quần chúng đến thắng lợi."],
+["~80","Theo Hồ Chí Minh, muốn cách mạng thắng lợi phải có gì?","Có Đảng lãnh đạo, có đường lối đúng, có lực lượng đoàn kết rộng rãi","Chỉ có vũ khí hiện đại","Chỉ có lãnh tụ cá nhân","Chỉ có sự giúp đỡ bên ngoài","Cách mạng cần đường lối đúng, tổ chức lãnh đạo và sức mạnh quần chúng."],
+["~88","Luận điểm “cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc” thể hiện điều gì?","Tính sáng tạo của Hồ Chí Minh trong vận dụng Mác - Lênin","Sự phủ nhận vai trò cách mạng ở chính quốc","Sự tách rời cách mạng thuộc địa khỏi thế giới","Quan điểm thụ động chờ đợi","Đây là luận điểm sáng tạo, khẳng định vai trò chủ động của cách mạng thuộc địa."],
+["~92","Hồ Chí Minh chủ trương kết hợp đấu tranh chính trị với đấu tranh vũ trang nhằm gì?","Dùng sức mạnh tổng hợp của quần chúng để giành và giữ chính quyền","Chỉ dùng bạo lực vũ trang","Chỉ dùng đấu tranh nghị trường","Từ bỏ mọi hình thức đấu tranh","Tùy hoàn cảnh có thể kết hợp các hình thức đấu tranh, lấy sức mạnh nhân dân làm gốc."],
+["~117","Mục tiêu cao nhất của chủ nghĩa xã hội theo Hồ Chí Minh là gì?","Nâng cao đời sống vật chất và tinh thần của nhân dân, bảo đảm quyền làm chủ","Bảo đảm đặc quyền cho một nhóm người","Tăng cường áp bức bóc lột","Duy trì khoảng cách giàu nghèo","CNXH nhằm đem lại ấm no, tự do, hạnh phúc và quyền làm chủ cho nhân dân."],
+["~110","Trong thời kỳ quá độ, Hồ Chí Minh nhấn mạnh phải làm gì về kinh tế?","Xây dựng nền kinh tế công nghiệp và nông nghiệp hiện đại, nâng cao đời sống nhân dân","Giữ nguyên nền sản xuất nhỏ lạc hậu","Chỉ phát triển một ngành kinh tế","Không cần cải tạo quan hệ sản xuất cũ","Thời kỳ quá độ phải cải tạo nền kinh tế cũ, xây dựng kinh tế mới phát triển cao."],
+["~109","Hồ Chí Minh chủ trương con đường quá độ lên CNXH ở Việt Nam theo hình thức nào?","Quá độ gián tiếp, bỏ qua chế độ tư bản chủ nghĩa","Quá độ trực tiếp từ tư bản chủ nghĩa phát triển cao","Không cần quá độ","Quay lại chế độ phong kiến rồi mới CNXH","Đặc điểm Việt Nam là đi lên CNXH từ nông nghiệp lạc hậu, quá độ gián tiếp."],
+["~97","Về chính trị trong CNXH, Hồ Chí Minh yêu cầu nhà nước phải thế nào?","Của dân, do dân, vì dân, do Đảng Cộng sản lãnh đạo","Do một nhóm quân phiệt nắm giữ","Không cần sự tham gia của nhân dân","Tách khỏi lợi ích nhân dân","Nhà nước XHCN phải mang bản chất nhân dân, dân chủ, do Đảng lãnh đạo."],
+["~110","Về văn hóa, Hồ Chí Minh yêu cầu phải xây dựng con người như thế nào?","Có đạo đức, tri thức, sức khỏe, năng lực, phong cách sống lành mạnh","Chỉ có kiến thức sách vở","Chỉ có kỹ năng kiếm tiền","Chỉ biết nghe theo thụ động","Con người XHCN phát triển toàn diện về đức, trí, thể, mỹ."],
+["~104","Theo Hồ Chí Minh, động lực của CNXH gồm những yếu tố nào?","Động lực vật chất và tinh thần, nội lực và ngoại lực, trong đó nội lực dân tộc là quyết định","Chỉ có động lực tiền vốn","Chỉ có động lực từ nước ngoài","Chỉ có cưỡng chế hành chính","Người coi trọng sức mạnh nhân dân, lợi ích cá nhân đúng đắn gắn với lợi ích chung."],
+["~118","Mối quan hệ giữa độc lập dân tộc và CNXH thể hiện mục tiêu cách mạng Việt Nam như thế nào?","Là hai mục tiêu gắn bó, thống nhất trong một quá trình cách mạng","Là hai mục tiêu mâu thuẫn loại trừ nhau","Có thể chọn một và bỏ một","Chỉ là mục tiêu tạm thời","Tư tưởng Hồ Chí Minh xác định độc lập dân tộc gắn liền với CNXH là đường lối xuyên suốt."],
+["~117","Để bảo đảm độc lập dân tộc gắn với CNXH, phải giữ vững điều gì?","Độc lập tự chủ và vai trò lãnh đạo của Đảng Cộng sản","Sự phụ thuộc hoàn toàn vào bên ngoài","Chính sách đóng cửa tuyệt đối","Sự can thiệp của nước ngoài vào nội bộ","Phải kiên định nền tảng Mác - Lênin, tư tưởng Hồ Chí Minh và vai trò lãnh đạo của Đảng."],
+["~111","Theo Hồ Chí Minh, cải tạo xã hội cũ và xây dựng xã hội mới là quá trình như thế nào?","Khó khăn, lâu dài, phức tạp, phải kiên trì","Dễ dàng, nhanh chóng, tự động","Chỉ cần một quyết định hành chính","Không cần sự tham gia của nhân dân","Người nhấn mạnh tính lâu dài, gian khổ của sự nghiệp xây dựng CNXH."],
+["~110","Nhiệm vụ hàng đầu trong thời kỳ quá độ theo Hồ Chí Minh là gì?","Xây dựng nền tảng vật chất và kỹ thuật của CNXH, phát triển sản xuất","Giữ nguyên sản xuất nhỏ","Chỉ chú trọng nghi lễ","Ngừng phát triển kinh tế","Phải phát triển lực lượng sản xuất, xây dựng cơ sở vật chất kỹ thuật cho CNXH."],
+["~104","Hồ Chí Minh coi lợi ích cá nhân và lợi ích tập thể quan hệ thế nào?","Đúng đắn khi kết hợp hài hòa, lợi ích chung là trên hết nhưng không bỏ qua lợi ích cá nhân chính đáng","Lợi ích cá nhân luôn đối lập với lợi ích chung","Chỉ có lợi ích cá nhân","Chỉ có lợi ích tập thể, không có lợi ích cá nhân chính đáng","Người chủ trương hài hòa lợi ích cá nhân và tập thể, đặt lợi ích chung lên trên."],
+["~111","Một nguyên tắc xây dựng CNXH theo Hồ Chí Minh là gì?","Mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác - Lênin","Tùy tiện theo ý muốn cá nhân","Dựa trên mê tín dị đoan","Bỏ qua vai trò pháp luật","Xây dựng CNXH phải dựa trên nền tảng Mác - Lênin và tư tưởng Hồ Chí Minh."],
+["~118","Đại đoàn kết dân tộc có vai trò gì trong sự nghiệp xây dựng CNXH?","Là động lực to lớn, tạo sức mạnh tổng hợp thực hiện mục tiêu CNXH","Làm chậm tiến trình CNXH","Không liên quan đến xây dựng CNXH","Chỉ cần trong kháng chiến","Đại đoàn kết là chiến lược, động lực quan trọng trong xây dựng và bảo vệ đất nước."],
+["~118","Theo Hồ Chí Minh, bảo vệ độc lập dân tộc ngày nay gắn với nhiệm vụ nào?","Xây dựng đất nước giàu mạnh, bảo vệ Tổ quốc XHCN","Từ bỏ hội nhập quốc tế","Chỉ dựa vào lực lượng nước ngoài","Không cần phát triển kinh tế","Độc lập dân tộc phải được củng cố bằng CNXH và sức mạnh tổng hợp của đất nước."],
+["~109","Điểm sáng tạo của Hồ Chí Minh về chủ nghĩa xã hội ở Việt Nam là gì?","Xác định con đường đi lên CNXH phù hợp với nước nông nghiệp lạc hậu","Đòi hỏi Việt Nam phải đi qua tư bản chủ nghĩa đầy đủ","Cho rằng Việt Nam không thể tiến lên CNXH","Chỉ áp dụng máy móc mô hình nước khác","Người chỉ rõ đặc điểm quá độ và con đường phù hợp với hoàn cảnh Việt Nam."],
+["~97","Theo Hồ Chí Minh, dân chủ trong CNXH có nghĩa là gì?","Dân là chủ và dân làm chủ; mọi quyền lực thuộc về nhân dân","Dân chỉ nghe theo mệnh lệnh","Chỉ một nhóm có quyền quyết định","Dân chủ chỉ là hình thức bầu cử","Dân chủ là bản chất của CNXH, bảo đảm quyền con người, quyền công dân."],
+["~108","Tính tất yếu của thời kỳ quá độ lên CNXH ở Việt Nam xuất phát từ đâu?","Từ sự khác biệt lớn giữa thực trạng lạc hậu và mục tiêu CNXH","Từ mong muốn chủ quan của cá nhân","Từ áp lực của các nước phong kiến","Từ việc bỏ qua phát triển sản xuất","Vì đất nước đi lên từ nông nghiệp lạc hậu nên cần thời kỳ quá độ lâu dài, khó khăn."],
+["~107","Để xây dựng CNXH, Hồ Chí Minh nhấn mạnh phải chống lại các thói xấu nào?","Tham ô, lãng phí, quan liêu, chủ nghĩa cá nhân","Tinh thần tiết kiệm","Tinh thần đoàn kết","Ý thức tự lực tự cường","Các thói xấu này cản trở sự nghiệp xây dựng CNXH và làm suy yếu bộ máy."],
+["~85","Trong đấu tranh giải phóng dân tộc, Hồ Chí Minh đánh giá cao yếu tố nào của quần chúng?","Sức mạnh đoàn kết toàn dân","Sự thờ ơ chính trị","Sự chia rẽ giai tầng","Sự lệ thuộc vào kẻ thù","Người coi cách mạng là sự nghiệp của quần chúng, cần tập hợp sức mạnh toàn dân."]
+]}

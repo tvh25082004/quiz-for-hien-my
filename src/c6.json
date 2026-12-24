@@ -1,454 +1,52 @@
-{
-  "mcq": [
-    [
-      "2-5",
-      "Theo Hồ Chí Minh, văn hóa được hiểu ở nghĩa rộng là gì?",
-      "Tổng hợp mọi phương thức sinh hoạt của con người",
-      "Chỉ là nghệ thuật sân khấu và hội họa",
-      "Chỉ là hệ thống trường học",
-      "Chỉ là phong tục cổ truyền",
-      "Hồ Chí Minh hiểu văn hóa theo nghĩa rộng: tổng hợp các phương thức sinh hoạt cùng sản phẩm vật chất và tinh thần."
-    ],
-    [
-      "5-7",
-      "Theo Hồ Chí Minh, văn hóa có vị trí như thế nào trong đời sống xã hội?",
-      "Văn hóa là một trong bốn mặt trận: kinh tế, chính trị, văn hóa, xã hội",
-      "Văn hóa chỉ là hoạt động phụ sau kinh tế",
-      "Văn hóa tách rời chính trị và kinh tế",
-      "Văn hóa chỉ quan trọng trong thời phong kiến",
-      "Hồ Chí Minh coi văn hóa là mặt trận, ngang hàng với kinh tế, chính trị, xã hội."
-    ],
-    [
-      "7-9",
-      "Quan điểm “văn hóa soi đường cho quốc dân đi” nói lên điều gì?",
-      "Văn hóa định hướng lý tưởng, giá trị, lối sống cho sự phát triển xã hội",
-      "Văn hóa chỉ để giải trí",
-      "Văn hóa làm con người xa rời thực tiễn",
-      "Văn hóa chỉ phục vụ giới cầm quyền",
-      "Hồ Chí Minh nhấn mạnh vai trò soi đường của văn hóa đối với quốc dân."
-    ],
-    [
-      "9-11",
-      "Theo Hồ Chí Minh, vai trò của văn hóa đối với các lĩnh vực khác là gì?",
-      "Văn hóa thấm vào mọi lĩnh vực kinh tế, chính trị, xã hội, quốc phòng...",
-      "Văn hóa đứng ngoài mọi hoạt động xã hội",
-      "Văn hóa chỉ ảnh hưởng đến nghệ thuật",
-      "Văn hóa không liên quan đến xây dựng con người",
-      "Văn hóa vừa là mục tiêu vừa là động lực, thấm nhuần trong mọi lĩnh vực đời sống."
-    ],
-    [
-      "11-13",
-      "Nội dung xây dựng văn hóa theo Hồ Chí Minh gồm các trụ cột nào?",
-      "Đức dục, trí dục, mỹ dục, thể dục",
-      "Chỉ có trí dục",
-      "Chỉ có thể dục và quân sự",
-      "Chỉ có mỹ dục",
-      "Hồ Chí Minh nêu xây dựng con người toàn diện về đức, trí, thể, mỹ."
-    ],
-    [
-      "13-15",
-      "Theo Hồ Chí Minh, nền văn hóa mới phải có tính chất gì?",
-      "Dân tộc, khoa học, đại chúng",
-      "Khép kín, thần bí, phi khoa học",
-      "Sao chép hoàn toàn văn hóa ngoại lai",
-      "Chỉ phục vụ tầng lớp quý tộc",
-      "Hồ Chí Minh chủ trương xây dựng nền văn hóa dân tộc, khoa học, đại chúng."
-    ],
-    [
-      "15-17",
-      "Trong xây dựng văn hóa, Hồ Chí Minh chủ trương thái độ nào với di sản văn hóa dân tộc?",
-      "Kế thừa những giá trị tốt đẹp, loại bỏ cái lạc hậu hủ tục",
-      "Giữ nguyên mọi hủ tục cũ",
-      "Xóa bỏ toàn bộ truyền thống",
-      "Chỉ giữ phong tục, bỏ đạo lý",
-      "Phải kế thừa, phát huy cái hay, sửa cái dở, chống hủ tục lạc hậu."
-    ],
-    [
-      "17-19",
-      "Theo Hồ Chí Minh, đạo đức có vai trò như thế nào đối với người cách mạng?",
-      "Đạo đức là gốc, là nền tảng tinh thần của người cách mạng",
-      "Đạo đức chỉ là thứ yếu so với tài năng",
-      "Có tài năng thì không cần đạo đức",
-      "Đạo đức chỉ cần trong sinh hoạt cá nhân",
-      "Hồ Chí Minh nói: người cách mạng phải có đạo đức cách mạng làm gốc."
-    ],
-    [
-      "19-21",
-      "Chuẩn mực đạo đức cách mạng hàng đầu theo Hồ Chí Minh là gì?",
-      "Trung với nước, hiếu với dân",
-      "Trung với vua, hiếu với cha mẹ theo nghĩa phong kiến hẹp",
-      "Ưu tiên lợi ích cá nhân trước hết",
-      "Chỉ lo danh tiếng bản thân",
-      "Hồ Chí Minh nêu phẩm chất cốt lõi là trung với nước, hiếu với dân."
-    ],
-    [
-      "21-23",
-      "Phẩm chất “cần, kiệm, liêm, chính, chí công vô tư” theo Hồ Chí Minh thuộc lĩnh vực nào?",
-      "Đạo đức cách mạng",
-      "Nghệ thuật quân sự",
-      "Kỹ thuật sản xuất",
-      "Thể dục thể thao",
-      "Đây là các chuẩn mực đạo đức cách mạng cơ bản mà Hồ Chí Minh nêu ra."
-    ],
-    [
-      "23-25",
-      "Theo Hồ Chí Minh, “cần” có nghĩa là gì?",
-      "Siêng năng, chăm chỉ, cố gắng dẻo dai",
-      "Làm việc khi hứng thú",
-      "Chỉ làm việc nặng nhọc về thể chất",
-      "Làm nhiều nhưng không cần kế hoạch",
-      "Cần là lao động siêng năng, có kế hoạch, sáng tạo, có hiệu quả."
-    ],
-    [
-      "25-27",
-      "Theo Hồ Chí Minh, “kiệm” không đồng nghĩa với điều gì?",
-      "Không phải là bủn xỉn, keo kiệt, “sửa lưng cơm đổ vãi cơm”",
-      "Không phải tiết kiệm sức lao động",
-      "Không phải tiết kiệm thời gian",
-      "Không phải tiết kiệm của cải",
-      "Hồ Chí Minh giải thích kiệm là tiết kiệm không xa xỉ, không hoang phí, không bủn xỉn."
-    ],
-    [
-      "27-29",
-      "Mối quan hệ giữa cần, kiệm, liêm, chính theo Hồ Chí Minh là gì?",
-      "Các phẩm chất liên hệ mật thiết với nhau, bổ sung cho nhau",
-      "Mỗi phẩm chất tồn tại riêng biệt, không liên quan",
-      "Chỉ cần liêm là đủ, các phẩm chất khác không cần",
-      "Cần và kiệm đối lập với liêm và chính",
-      "Hồ Chí Minh coi cần, kiệm, liêm, chính, chí công vô tư là phẩm chất gắn bó, làm nền tảng cho nhau."
-    ],
-    [
-      "29-31",
-      "Theo Hồ Chí Minh, con người có vị trí như thế nào trong chiến lược cách mạng?",
-      "Con người là vốn quý nhất, là nhân tố quyết định",
-      "Con người chỉ là công cụ lao động",
-      "Con người đứng sau tài nguyên và máy móc",
-      "Chỉ cần lãnh đạo, không cần quần chúng",
-      "Hồ Chí Minh khẳng định “muốn xây dựng chủ nghĩa xã hội, trước hết cần có con người xã hội chủ nghĩa”."
-    ],
-    [
-      "31-33",
-      "Quan điểm Hồ Chí Minh về xây dựng con người nhấn mạnh điều gì?",
-      "Vừa “hồng” vừa “chuyên”, toàn diện đức - trí - thể - mỹ",
-      "Chỉ cần chuyên môn, không cần đạo đức",
-      "Chỉ cần đạo đức, không cần học vấn",
-      "Chỉ cần sức khỏe thể chất",
-      "Hồ Chí Minh yêu cầu con người phát triển toàn diện cả đức, trí, thể, mỹ."
-    ],
-    [
-      "33-35",
-      "Theo Hồ Chí Minh, nguyên tắc xây dựng đạo đức cách mạng là gì?",
-      "Nói đi đôi với làm, nêu gương; xây đi đôi với chống; tu dưỡng suốt đời",
-      "Chỉ cần nói tốt là đủ",
-      "Đạo đức là bẩm sinh, không cần rèn luyện",
-      "Chỉ rèn luyện khi còn trẻ",
-      "Hồ Chí Minh nhấn mạnh nói đi đôi với làm, xây đi đôi với chống, tu dưỡng đạo đức suốt đời."
-    ],
-    [
-      "35-37",
-      "Theo Hồ Chí Minh, “chí công vô tư” nghĩa là gì?",
-      "Lo việc nước, việc dân trước việc nhà; đặt lợi ích chung lên trên lợi ích riêng",
-      "Không quan tâm đến lợi ích chính đáng của bản thân và gia đình",
-      "Chỉ làm việc công không nhận lương",
-      "Không cần trách nhiệm với gia đình",
-      "Chí công vô tư là công tâm, đặt lợi ích của Đảng, của dân, của nước lên trên hết."
-    ],
-    [
-      "37-39",
-      "Hồ Chí Minh coi trọng vai trò của nhân dân trong xây dựng văn hóa, đạo đức vì sao?",
-      "Vì nhân dân là chủ thể sáng tạo, thụ hưởng và bảo vệ các giá trị văn hóa, đạo đức",
-      "Vì chỉ nhân dân mới có trình độ chuyên môn",
-      "Vì cán bộ không cần tham gia xây dựng văn hóa",
-      "Vì văn hóa chỉ hình thành tự phát",
-      "Nhân dân là người làm ra và hưởng thụ văn hóa, đạo đức; phải phát huy vai trò chủ thể của nhân dân."
-    ],
-    [
-      "39-41",
-      "Theo Hồ Chí Minh, xây dựng con người mới xã hội chủ nghĩa gắn với nhiệm vụ gì?",
-      "Chống chủ nghĩa cá nhân, chống lạc hậu, xây dựng đạo đức cách mạng",
-      "Khuyến khích chủ nghĩa cá nhân ích kỷ",
-      "Bỏ qua giáo dục và nêu gương",
-      "Chỉ chú trọng lợi ích vật chất tức thời",
-      "Phải chống cái xấu, cái cũ, xây cái mới, cái tốt trong con người."
-    ],
-    [
-      "41-43",
-      "Vận dụng tư tưởng Hồ Chí Minh về đạo đức hiện nay đòi hỏi điều gì?",
-      "Nêu gương đạo đức của cán bộ, đảng viên; gắn liền học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh",
-      "Chỉ tuyên truyền đạo đức mà không cần làm gương",
-      "Chỉ yêu cầu quần chúng tu dưỡng đạo đức",
-      "Đạo đức chỉ cần trong lĩnh vực tư tưởng, không liên quan hành động",
-      "Phải nêu gương, xây dựng đạo đức trong Đảng và xã hội, gắn với thực hành."
-    ],
-    [
-      "44-47",
-      "Theo Hồ Chí Minh, xây dựng đạo đức cách mạng phải bắt đầu từ đâu?",
-      "Từ việc tu dưỡng của mỗi người, bắt đầu từ những việc nhỏ hằng ngày",
-      "Chỉ từ các văn bản nghị quyết",
-      "Chỉ từ hình phạt nghiêm khắc",
-      "Chỉ từ khi giữ chức vụ cao",
-      "Hồ Chí Minh nhấn mạnh tu dưỡng đạo đức là quá trình lâu dài, bắt đầu từ việc nhỏ."
-    ],
-    [
-      "47-50",
-      "Mối quan hệ giữa văn hóa, đạo đức và con người theo Hồ Chí Minh là gì?",
-      "Gắn bó chặt chẽ, cùng hướng tới xây dựng con người Việt Nam phát triển toàn diện",
-      "Tách rời nhau, không liên hệ",
-      "Chỉ văn hóa quan trọng, đạo đức không cần",
-      "Chỉ con người quan trọng, không cần văn hóa",
-      "Văn hóa, đạo đức, con người là ba nội dung gắn bó trong tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "50-54",
-      "“Xây dựng con người” theo Hồ Chí Minh phải chú trọng điều gì?",
-      "Giáo dục đạo đức, lối sống, tri thức, sức khỏe và năng lực thực hành",
-      "Chỉ chú trọng đào tạo nghề hẹp",
-      "Chỉ chú trọng ngoại hình",
-      "Chỉ chú trọng hưởng thụ vật chất",
-      "Trồng người phải giáo dục toàn diện, kết hợp đức, trí, thể, mỹ."
-    ],
-    [
-      "54-58",
-      "Theo Hồ Chí Minh, phong trào thi đua yêu nước có ý nghĩa gì trong xây dựng con người mới?",
-      "Động viên nhân dân phát huy năng lực sáng tạo, xây dựng đạo đức và lối sống mới",
-      "Chỉ để tạo hình thức bề ngoài",
-      "Chỉ dành cho cán bộ lãnh đạo",
-      "Làm tăng sự ganh đua gây chia rẽ",
-      "Thi đua là biện pháp quan trọng để xây dựng con người mới, phát huy tính tích cực xã hội."
-    ],
-    [
-      "58-61",
-      "Trong xây dựng văn hóa hiện nay, vận dụng tư tưởng Hồ Chí Minh cần chú trọng gì?",
-      "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; con người Việt Nam phát triển toàn diện",
-      "Chỉ bảo tồn cổ vật, không phát triển sáng tạo",
-      "Chỉ tiếp thu văn hóa nước ngoài",
-      "Tách văn hóa khỏi phát triển kinh tế, chính trị",
-      "Phải kết hợp truyền thống và hiện đại, bản sắc dân tộc và hội nhập."
-    ],
-    [
-      "61-64",
-      "Vì sao học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh có ý nghĩa quan trọng?",
-      "Góp phần xây dựng Đảng trong sạch, vững mạnh và con người Việt Nam phát triển toàn diện",
-      "Chỉ là hoạt động phong trào tạm thời",
-      "Chỉ áp dụng cho ngành giáo dục",
-      "Không liên quan đến phòng chống tham nhũng",
-      "Học tập và làm theo Bác giúp củng cố đạo đức, lối sống, nâng cao năng lực và trách nhiệm phục vụ nhân dân."
-    ],
-    [
-      "2",
-      "Hồ Chí Minh định nghĩa văn hóa theo nghĩa rộng gắn với điều gì?",
-      "Sinh hoạt vật chất và tinh thần của xã hội",
-      "Chỉ các công trình nghệ thuật",
-      "Chỉ hoạt động giải trí",
-      "Chỉ giáo dục nhà trường",
-      "Văn hóa là tổng hợp mọi phương thức sinh hoạt của con người."
-    ],
-    [
-      "3",
-      "Theo Hồ Chí Minh, văn hóa thuộc lĩnh vực nào trong cấu trúc xã hội?",
-      "Kiến trúc thượng tầng",
-      "Cơ sở hạ tầng thuần túy",
-      "Lực lượng sản xuất tự nhiên",
-      "Quan hệ địa lý",
-      "Văn hóa thuộc kiến trúc thượng tầng nhưng quan hệ mật thiết với kinh tế, chính trị."
-    ],
-    [
-      "4",
-      "Vì sao Hồ Chí Minh coi văn hóa là mục tiêu của cách mạng?",
-      "Vì cách mạng nhằm xây dựng đời sống mới tốt đẹp, tự do, hạnh phúc cho nhân dân",
-      "Vì văn hóa tách rời đời sống nhân dân",
-      "Vì văn hóa chỉ để trang trí",
-      "Vì cách mạng chỉ quan tâm kinh tế",
-      "Văn hóa là mục tiêu: quyền sống, quyền sung sướng, quyền tự do, quyền mưu cầu hạnh phúc."
-    ],
-    [
-      "6",
-      "Văn hóa là động lực vì sao theo Hồ Chí Minh?",
-      "Vì văn hóa hướng dẫn, thúc đẩy các lĩnh vực phát triển",
-      "Vì văn hóa thay thế kinh tế",
-      "Vì văn hóa làm con người thụ động",
-      "Vì văn hóa chỉ là hình thức",
-      "Văn hóa soi đường cho quốc dân đi và thúc đẩy phát triển xã hội."
-    ],
-    [
-      "8",
-      "Quan hệ giữa văn hóa với chính trị theo Hồ Chí Minh là gì?",
-      "Văn hóa phải soi đường cho quốc dân đi, giúp thực hiện nhiệm vụ chính trị đúng đắn",
-      "Văn hóa hoàn toàn tách khỏi chính trị",
-      "Chính trị phải loại bỏ văn hóa",
-      "Văn hóa chỉ phục vụ giải trí cá nhân",
-      "Văn hóa góp phần nâng cao nhận thức, củng cố niềm tin và động viên nhân dân thực hiện mục tiêu chính trị."
-    ],
-    [
-      "10",
-      "Theo Hồ Chí Minh, văn hóa phải nằm trong đời sống kinh tế và chính trị, nghĩa là gì?",
-      "Văn hóa phải gắn với thực tiễn, phục vụ đời sống nhân dân và sự nghiệp cách mạng",
-      "Văn hóa đứng ngoài thực tiễn",
-      "Văn hóa chỉ dành cho bảo tàng",
-      "Văn hóa không cần phục vụ nhân dân",
-      "Văn hóa phải gắn liền với thực tiễn kinh tế, chính trị, phục vụ nhân dân."
-    ],
-    [
-      "12",
-      "Năm trụ cột xây dựng đời sống mới theo Hồ Chí Minh thường được nêu là gì?",
-      "Xây dựng tư tưởng, đạo đức; nếp sống; văn hóa; gia đình; con người mới",
-      "Chỉ xây dựng kinh tế",
-      "Chỉ xây dựng quân sự",
-      "Chỉ xây dựng hành chính",
-      "Hồ Chí Minh nêu nhiều nội dung xây dựng đời sống mới toàn diện."
-    ],
-    [
-      "14",
-      "Tính dân tộc của nền văn hóa mới thể hiện ở đâu?",
-      "Ở việc giữ gìn bản sắc, truyền thống tốt đẹp của dân tộc",
-      "Ở việc sao chép hoàn toàn văn hóa nước ngoài",
-      "Ở việc từ bỏ ngôn ngữ, phong tục dân tộc",
-      "Ở việc đóng cửa hoàn toàn",
-      "Dân tộc là cốt lõi, phải giữ bản sắc văn hóa dân tộc."
-    ],
-    [
-      "16",
-      "Tính đại chúng của văn hóa nghĩa là gì?",
-      "Văn hóa phục vụ nhân dân, do nhân dân xây dựng và thụ hưởng",
-      "Văn hóa chỉ cho giới tinh hoa",
-      "Văn hóa xa rời quần chúng",
-      "Văn hóa chỉ trong cung đình",
-      "Đại chúng là văn hóa của nhân dân, vì nhân dân."
-    ],
-    [
-      "18",
-      "Hồ Chí Minh coi đạo đức như gì đối với người cách mạng?",
-      "Như gốc của cây, như ngọn nguồn của sông",
-      "Như vật trang trí",
-      "Như thứ không cần thiết",
-      "Như yếu tố phụ sau danh vọng",
-      "Người ví đạo đức là gốc; có gốc vững cây mới tốt."
-    ],
-    [
-      "20",
-      "Chữ “Trung” trong “Trung với nước, hiếu với dân” theo Hồ Chí Minh nghĩa là gì?",
-      "Trung thành với sự nghiệp dựng nước và giữ nước, vì lợi ích Tổ quốc",
-      "Trung thành với lợi ích cá nhân",
-      "Trung thành với triều đình phong kiến",
-      "Trung thành với một nhóm nhỏ",
-      "Trung với nước là hết lòng vì nước, vì dân."
-    ],
-    [
-      "22",
-      "Theo Hồ Chí Minh, chữ “Liêm” có nghĩa là gì?",
-      "Trong sạch, không tham lam địa vị, tiền tài, danh tiếng",
-      "Chỉ là sống khắc khổ quá mức",
-      "Là không nhận bất kỳ sự giúp đỡ nào",
-      "Là chỉ lo việc riêng",
-      "Liêm là trong sạch, không tham lam của công, của dân."
-    ],
-    [
-      "24",
-      "“Chính” theo Hồ Chí Minh nghĩa là gì?",
-      "Thẳng thắn, đúng đắn, không tà, việc công đi trước việc tư",
-      "Luôn xu nịnh người trên",
-      "Giấu sai cho mình",
-      "Chỉ làm vừa lòng cấp trên",
-      "Chính là ngay thẳng, chính trực, công bằng."
-    ],
-    [
-      "26",
-      "Hồ Chí Minh xem chủ nghĩa cá nhân là gì?",
-      "Một thứ bệnh nguy hiểm, mẹ đẻ của nhiều tính xấu",
-      "Một phẩm chất cần phát triển",
-      "Động lực duy nhất của cách mạng",
-      "Biểu hiện của đạo đức cách mạng",
-      "Chủ nghĩa cá nhân dẫn đến tham ô, lãng phí, quan liêu, chia rẽ."
-    ],
-    [
-      "28",
-      "Nguyên tắc “nói đi đôi với làm” trong đạo đức Hồ Chí Minh có nghĩa là gì?",
-      "Lời nói phải gắn với hành động, lấy thực hành làm tiêu chuẩn",
-      "Nói nhiều là đủ",
-      "Làm mà không cần nói rõ quan điểm",
-      "Chỉ cần hứa hẹn",
-      "Đây là nguyên tắc quan trọng của tu dưỡng đạo đức."
-    ],
-    [
-      "30",
-      "Vì sao Hồ Chí Minh coi trọng nêu gương đạo đức?",
-      "Vì hành động thực tế của người nêu gương có sức thuyết phục lớn hơn lời nói",
-      "Vì nêu gương chỉ để khoe thành tích",
-      "Vì nêu gương không cần thiết",
-      "Vì chỉ quần chúng mới cần nêu gương",
-      "Nêu gương là phương pháp giáo dục đạo đức hiệu quả."
-    ],
-    [
-      "32",
-      "Con người trong tư tưởng Hồ Chí Minh vừa là gì?",
-      "Vừa là mục tiêu, vừa là động lực của cách mạng",
-      "Chỉ là mục tiêu",
-      "Chỉ là phương tiện",
-      "Không liên quan đến cách mạng",
-      "Con người là trung tâm của chiến lược cách mạng."
-    ],
-    [
-      "34",
-      "Hồ Chí Minh chủ trương xây dựng con người Việt Nam có những phẩm chất nào?",
-      "Có ý thức làm chủ, tinh thần tập thể xã hội chủ nghĩa, tư tưởng và đạo đức cách mạng",
-      "Chỉ có trình độ chuyên môn cao",
-      "Chỉ có sức khỏe thể chất",
-      "Chỉ có lòng vị kỷ",
-      "Con người mới phải toàn diện đức, trí, thể, mỹ."
-    ],
-    [
-      "36",
-      "Giáo dục trong tư tưởng Hồ Chí Minh có vai trò gì?",
-      "Quốc sách hàng đầu, công cụ xây dựng con người mới",
-      "Việc phụ, không quan trọng",
-      "Chỉ dành cho trẻ nhỏ",
-      "Chỉ để thi cử",
-      "Hồ Chí Minh coi giáo dục là quốc sách hàng đầu."
-    ],
-    [
-      "38",
-      "Theo Hồ Chí Minh, văn hóa giáo dục nhằm mục tiêu gì?",
-      "Nâng cao dân trí, đào tạo nhân tài, bồi dưỡng nhân lực cho cách mạng",
-      "Chỉ truyền đạt kiến thức sách vở",
-      "Chỉ tạo bằng cấp",
-      "Tách khỏi yêu cầu thực tiễn",
-      "Văn hóa giáo dục phục vụ xây dựng nước nhà và con người mới."
-    ],
-    [
-      "40",
-      "Xây dựng con người phải gắn với việc chống những gì?",
-      "Chống chủ nghĩa cá nhân, lạc hậu, hủ tục, thói hư tật xấu",
-      "Chống học tập",
-      "Chống đoàn kết",
-      "Chống lao động",
-      "Xây đi đôi với chống, xây cái mới, chống cái cũ xấu."
-    ],
-    [
-      "42",
-      "Hồ Chí Minh yêu cầu mỗi người phải rèn luyện đạo đức như thế nào?",
-      "Thường xuyên, suốt đời như rửa mặt hằng ngày",
-      "Chỉ khi còn đi học",
-      "Chỉ khi bị phê bình",
-      "Một lần là đủ",
-      "Tu dưỡng đạo đức là quá trình liên tục, lâu dài."
-    ],
-    [
-      "60",
-      "Thực hiện tư tưởng Hồ Chí Minh về văn hóa hiện nay cần chú trọng vấn đề gì?",
-      "Bài trừ tệ nạn xã hội, xây dựng môi trường văn hóa lành mạnh",
-      "Để mặc các tệ nạn xã hội",
-      "Chỉ chú trọng giải trí thương mại",
-      "Tách văn hóa khỏi quản lý xã hội",
-      "Xây dựng môi trường văn hóa lành mạnh, bài trừ mê tín, tệ nạn."
-    ],
-    [
-      "63",
-      "Vận dụng tư tưởng Hồ Chí Minh về đạo đức trong công tác cán bộ hiện nay cần gì?",
-      "Nêu gương của cán bộ, đảng viên, nhất là người đứng đầu",
-      "Chỉ yêu cầu quần chúng nêu gương",
-      "Không cần kiểm tra việc thực hiện",
-      "Nói nhiều hơn làm",
-      "Cán bộ, đảng viên phải gương mẫu nói đi đôi với làm."
-    ]
-  ]
-}
+{"mcq":[
+["~207","Theo Hồ Chí Minh, văn hóa được hiểu ở nghĩa rộng là gì?","Tổng hợp mọi phương thức sinh hoạt của con người","Chỉ là nghệ thuật sân khấu và hội họa","Chỉ là hệ thống trường học","Chỉ là phong tục cổ truyền","Hồ Chí Minh hiểu văn hóa theo nghĩa rộng: tổng hợp các phương thức sinh hoạt cùng sản phẩm vật chất và tinh thần."],
+["208","Theo Hồ Chí Minh, văn hóa có vị trí như thế nào trong đời sống xã hội?","Là một trong bốn vấn đề quan trọng ngang nhau: chính trị, kinh tế, văn hóa, xã hội","Là vấn đề phụ, chỉ cần quan tâm khi kinh tế đã phát triển","Đứng ngoài kinh tế và chính trị","Chỉ là hoạt động giải trí của một bộ phận trí thức","Bốn vấn đề này quan trọng ngang nhau và tác động qua lại lẫn nhau."],
+["~214","Quan điểm “văn hóa soi đường cho quốc dân đi” nói lên điều gì?","Văn hóa định hướng lý tưởng, giá trị, lối sống cho sự phát triển xã hội","Văn hóa chỉ để giải trí","Văn hóa làm con người xa rời thực tiễn","Văn hóa chỉ phục vụ giới cầm quyền","Hồ Chí Minh nhấn mạnh vai trò soi đường của văn hóa đối với quốc dân."],
+["~249","Theo Hồ Chí Minh, vai trò của văn hóa đối với các lĩnh vực khác là gì?","Văn hóa thấm vào mọi lĩnh vực kinh tế, chính trị, xã hội, quốc phòng...","Văn hóa đứng ngoài mọi hoạt động xã hội","Văn hóa chỉ ảnh hưởng đến nghệ thuật","Văn hóa không liên quan đến xây dựng con người","Văn hóa vừa là mục tiêu vừa là động lực, thấm nhuần trong mọi lĩnh vực đời sống."],
+["~246","Nội dung xây dựng văn hóa theo Hồ Chí Minh gồm các trụ cột nào?","Đức dục, trí dục, mỹ dục, thể dục","Chỉ có trí dục","Chỉ có thể dục và quân sự","Chỉ có mỹ dục","Hồ Chí Minh nêu xây dựng con người toàn diện về đức, trí, thể, mỹ."],
+["~218","Theo Hồ Chí Minh, nền văn hóa mới phải có tính chất gì?","Dân tộc, khoa học, đại chúng","Khép kín, thần bí, phi khoa học","Sao chép hoàn toàn văn hóa ngoại lai","Chỉ phục vụ tầng lớp quý tộc","Hồ Chí Minh chủ trương xây dựng nền văn hóa dân tộc, khoa học, đại chúng."],
+["~206","Trong xây dựng văn hóa, Hồ Chí Minh chủ trương thái độ nào với di sản văn hóa dân tộc?","Kế thừa những giá trị tốt đẹp, loại bỏ cái lạc hậu hủ tục","Giữ nguyên mọi hủ tục cũ","Xóa bỏ toàn bộ truyền thống","Chỉ giữ phong tục, bỏ đạo lý","Phải kế thừa, phát huy cái hay, sửa cái dở, chống hủ tục lạc hậu."],
+["~218","Theo Hồ Chí Minh, đạo đức có vai trò như thế nào đối với người cách mạng?","Đạo đức là gốc, là nền tảng tinh thần của người cách mạng","Đạo đức chỉ là thứ yếu so với tài năng","Có tài năng thì không cần đạo đức","Đạo đức chỉ cần trong sinh hoạt cá nhân","Hồ Chí Minh nói: người cách mạng phải có đạo đức cách mạng làm gốc."],
+["~223","Chuẩn mực đạo đức cách mạng hàng đầu theo Hồ Chí Minh là gì?","Trung với nước, hiếu với dân","Trung với vua, hiếu với cha mẹ theo nghĩa phong kiến hẹp","Ưu tiên lợi ích cá nhân trước hết","Chỉ lo danh tiếng bản thân","Hồ Chí Minh nêu phẩm chất cốt lõi là trung với nước, hiếu với dân."],
+["~236","Phẩm chất “cần, kiệm, liêm, chính, chí công vô tư” theo Hồ Chí Minh thuộc lĩnh vực nào?","Đạo đức cách mạng","Nghệ thuật quân sự","Kỹ thuật sản xuất","Thể dục thể thao","Đây là các chuẩn mực đạo đức cách mạng cơ bản mà Hồ Chí Minh nêu ra."],
+["~226","Theo Hồ Chí Minh, “cần” có nghĩa là gì?","Siêng năng, chăm chỉ, cố gắng dẻo dai","Làm việc khi hứng thú","Chỉ làm việc nặng nhọc về thể chất","Làm nhiều nhưng không cần kế hoạch","Cần là lao động siêng năng, có kế hoạch, sáng tạo, có hiệu quả."],
+["226","Theo Hồ Chí Minh, tiết kiệm không đồng nghĩa với điều gì?","Bủn xỉn","Không phô trương hình thức","Tiết kiệm thì giờ","Tiết kiệm sức lao động","“Tiết kiệm không phải là bủn xỉn”: việc đáng làm, có ích cho đồng bào, Tổ quốc thì tốn bao nhiêu cũng vui lòng."],
+["~225","Mối quan hệ giữa cần, kiệm, liêm, chính theo Hồ Chí Minh là gì?","Các phẩm chất liên hệ mật thiết với nhau, bổ sung cho nhau","Mỗi phẩm chất tồn tại riêng biệt, không liên quan","Chỉ cần liêm là đủ, các phẩm chất khác không cần","Cần và kiệm đối lập với liêm và chính","Hồ Chí Minh coi cần, kiệm, liêm, chính, chí công vô tư là phẩm chất gắn bó, làm nền tảng cho nhau."],
+["~246","Theo Hồ Chí Minh, con người có vị trí như thế nào trong chiến lược cách mạng?","Con người là vốn quý nhất, là nhân tố quyết định","Con người chỉ là công cụ lao động","Con người đứng sau tài nguyên và máy móc","Chỉ cần lãnh đạo, không cần quần chúng","Hồ Chí Minh khẳng định “muốn xây dựng chủ nghĩa xã hội, trước hết cần có con người xã hội chủ nghĩa”."],
+["~222","Quan điểm Hồ Chí Minh về xây dựng con người nhấn mạnh điều gì?","Vừa “hồng” vừa “chuyên”, toàn diện đức - trí - thể - mỹ","Chỉ cần chuyên môn, không cần đạo đức","Chỉ cần đạo đức, không cần học vấn","Chỉ cần sức khỏe thể chất","Hồ Chí Minh yêu cầu con người phát triển toàn diện cả đức, trí, thể, mỹ."],
+["~232","Theo Hồ Chí Minh, nguyên tắc xây dựng đạo đức cách mạng là gì?","Nói đi đôi với làm, nêu gương; xây đi đôi với chống; tu dưỡng suốt đời","Chỉ cần nói tốt là đủ","Đạo đức là bẩm sinh, không cần rèn luyện","Chỉ rèn luyện khi còn trẻ","Hồ Chí Minh nhấn mạnh nói đi đôi với làm, xây đi đôi với chống, tu dưỡng đạo đức suốt đời."],
+["~228","Theo Hồ Chí Minh, “chí công vô tư” nghĩa là gì?","Lo việc nước, việc dân trước việc nhà; đặt lợi ích chung lên trên lợi ích riêng","Không quan tâm đến lợi ích chính đáng của bản thân và gia đình","Chỉ làm việc công không nhận lương","Không cần trách nhiệm với gia đình","Chí công vô tư là công tâm, đặt lợi ích của Đảng, của dân, của nước lên trên hết."],
+["~249","Hồ Chí Minh coi trọng vai trò của nhân dân trong xây dựng văn hóa, đạo đức vì sao?","Vì nhân dân là chủ thể sáng tạo, thụ hưởng và bảo vệ các giá trị văn hóa, đạo đức","Vì chỉ nhân dân mới có trình độ chuyên môn","Vì cán bộ không cần tham gia xây dựng văn hóa","Vì văn hóa chỉ hình thành tự phát","Nhân dân là người làm ra và hưởng thụ văn hóa, đạo đức; phải phát huy vai trò chủ thể của nhân dân."],
+["~238","Theo Hồ Chí Minh, xây dựng con người mới xã hội chủ nghĩa gắn với nhiệm vụ gì?","Chống chủ nghĩa cá nhân, chống lạc hậu, xây dựng đạo đức cách mạng","Khuyến khích chủ nghĩa cá nhân ích kỷ","Bỏ qua giáo dục và nêu gương","Chỉ chú trọng lợi ích vật chất tức thời","Phải chống cái xấu, cái cũ, xây cái mới, cái tốt trong con người."],
+["~265","Vận dụng tư tưởng Hồ Chí Minh về đạo đức hiện nay đòi hỏi điều gì?","Nêu gương đạo đức của cán bộ, đảng viên; gắn liền học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh","Chỉ tuyên truyền đạo đức mà không cần làm gương","Chỉ yêu cầu quần chúng tu dưỡng đạo đức","Đạo đức chỉ cần trong lĩnh vực tư tưởng, không liên quan hành động","Phải nêu gương, xây dựng đạo đức trong Đảng và xã hội, gắn với thực hành."],
+["~256","Theo Hồ Chí Minh, xây dựng đạo đức cách mạng phải bắt đầu từ đâu?","Từ việc tu dưỡng của mỗi người, bắt đầu từ những việc nhỏ hằng ngày","Chỉ từ các văn bản nghị quyết","Chỉ từ hình phạt nghiêm khắc","Chỉ từ khi giữ chức vụ cao","Hồ Chí Minh nhấn mạnh tu dưỡng đạo đức là quá trình lâu dài, bắt đầu từ việc nhỏ."],
+["~254","Mối quan hệ giữa văn hóa, đạo đức và con người theo Hồ Chí Minh là gì?","Gắn bó chặt chẽ, cùng hướng tới xây dựng con người Việt Nam phát triển toàn diện","Tách rời nhau, không liên hệ","Chỉ văn hóa quan trọng, đạo đức không cần","Chỉ con người quan trọng, không cần văn hóa","Văn hóa, đạo đức, con người là ba nội dung gắn bó trong tư tưởng Hồ Chí Minh."],
+["~222","“Xây dựng con người” theo Hồ Chí Minh phải chú trọng điều gì?","Giáo dục đạo đức, lối sống, tri thức, sức khỏe và năng lực thực hành","Chỉ chú trọng đào tạo nghề hẹp","Chỉ chú trọng ngoại hình","Chỉ chú trọng hưởng thụ vật chất","Trồng người phải giáo dục toàn diện, kết hợp đức, trí, thể, mỹ."],
+["~254","Theo Hồ Chí Minh, phong trào thi đua yêu nước có ý nghĩa gì trong xây dựng con người mới?","Động viên nhân dân phát huy năng lực sáng tạo, xây dựng đạo đức và lối sống mới","Chỉ để tạo hình thức bề ngoài","Chỉ dành cho cán bộ lãnh đạo","Làm tăng sự ganh đua gây chia rẽ","Thi đua là biện pháp quan trọng để xây dựng con người mới, phát huy tính tích cực xã hội."],
+["~250","Trong xây dựng văn hóa hiện nay, vận dụng tư tưởng Hồ Chí Minh cần chú trọng gì?","Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; con người Việt Nam phát triển toàn diện","Chỉ bảo tồn cổ vật, không phát triển sáng tạo","Chỉ tiếp thu văn hóa nước ngoài","Tách văn hóa khỏi phát triển kinh tế, chính trị","Phải kết hợp truyền thống và hiện đại, bản sắc dân tộc và hội nhập."],
+["~257","Vì sao học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh có ý nghĩa quan trọng?","Góp phần xây dựng Đảng trong sạch, vững mạnh và con người Việt Nam phát triển toàn diện","Chỉ là hoạt động phong trào tạm thời","Chỉ áp dụng cho ngành giáo dục","Không liên quan đến phòng chống tham nhũng","Học tập và làm theo Bác giúp củng cố đạo đức, lối sống, nâng cao năng lực và trách nhiệm phục vụ nhân dân."],
+["~207","Hồ Chí Minh định nghĩa văn hóa theo nghĩa rộng gắn với điều gì?","Sinh hoạt vật chất và tinh thần của xã hội","Chỉ các công trình nghệ thuật","Chỉ hoạt động giải trí","Chỉ giáo dục nhà trường","Văn hóa là tổng hợp mọi phương thức sinh hoạt của con người."],
+["~209","Theo Hồ Chí Minh, văn hóa thuộc lĩnh vực nào trong cấu trúc xã hội?","Kiến trúc thượng tầng","Cơ sở hạ tầng thuần túy","Lực lượng sản xuất tự nhiên","Quan hệ địa lý","Văn hóa thuộc kiến trúc thượng tầng nhưng quan hệ mật thiết với kinh tế, chính trị."],
+["~213","Vì sao Hồ Chí Minh coi văn hóa là mục tiêu của cách mạng?","Vì cách mạng nhằm xây dựng đời sống mới tốt đẹp, tự do, hạnh phúc cho nhân dân","Vì văn hóa tách rời đời sống nhân dân","Vì văn hóa chỉ để trang trí","Vì cách mạng chỉ quan tâm kinh tế","Văn hóa là mục tiêu: quyền sống, quyền sung sướng, quyền tự do, quyền mưu cầu hạnh phúc."],
+["~214","Văn hóa là động lực vì sao theo Hồ Chí Minh?","Vì văn hóa hướng dẫn, thúc đẩy các lĩnh vực phát triển","Vì văn hóa thay thế kinh tế","Vì văn hóa làm con người thụ động","Vì văn hóa chỉ là hình thức","Văn hóa soi đường cho quốc dân đi và thúc đẩy phát triển xã hội."],
+["~214","Quan hệ giữa văn hóa với chính trị theo Hồ Chí Minh là gì?","Văn hóa phải soi đường cho quốc dân đi, giúp thực hiện nhiệm vụ chính trị đúng đắn","Văn hóa hoàn toàn tách khỏi chính trị","Chính trị phải loại bỏ văn hóa","Văn hóa chỉ phục vụ giải trí cá nhân","Văn hóa góp phần nâng cao nhận thức, củng cố niềm tin và động viên nhân dân thực hiện mục tiêu chính trị."],
+["~215","Theo Hồ Chí Minh, văn hóa phải nằm trong đời sống kinh tế và chính trị, nghĩa là gì?","Văn hóa phải gắn với thực tiễn, phục vụ đời sống nhân dân và sự nghiệp cách mạng","Văn hóa đứng ngoài thực tiễn","Văn hóa chỉ dành cho bảo tàng","Văn hóa không cần phục vụ nhân dân","Văn hóa phải gắn liền với thực tiễn kinh tế, chính trị, phục vụ nhân dân."],
+["217","Tháng 8/1943, Hồ Chí Minh nêu việc xây dựng nền văn hóa dân tộc gồm năm nội dung nào?","Xây dựng tâm lý, luân lý, xã hội, chính trị và kinh tế","Xây dựng tư tưởng, lối sống, gia đình, nhà trường và xã hội","Xây dựng đức dục, trí dục, thể dục, mỹ dục và lao động","Xây dựng pháp luật, quân sự, ngoại giao, giáo dục và y tế","Năm nội dung: tâm lý (độc lập tự cường), luân lý, xã hội, chính trị (dân quyền) và kinh tế."],
+["~210","Tính dân tộc của nền văn hóa mới thể hiện ở đâu?","Ở việc giữ gìn bản sắc, truyền thống tốt đẹp của dân tộc","Ở việc sao chép hoàn toàn văn hóa nước ngoài","Ở việc từ bỏ ngôn ngữ, phong tục dân tộc","Ở việc đóng cửa hoàn toàn","Dân tộc là cốt lõi, phải giữ bản sắc văn hóa dân tộc."],
+["~216","Tính đại chúng của văn hóa nghĩa là gì?","Văn hóa phục vụ nhân dân, do nhân dân xây dựng và thụ hưởng","Văn hóa chỉ cho giới tinh hoa","Văn hóa xa rời quần chúng","Văn hóa chỉ trong cung đình","Đại chúng là văn hóa của nhân dân, vì nhân dân."],
+["~218","Hồ Chí Minh coi đạo đức như gì đối với người cách mạng?","Như gốc của cây, như ngọn nguồn của sông","Như vật trang trí","Như thứ không cần thiết","Như yếu tố phụ sau danh vọng","Người ví đạo đức là gốc; có gốc vững cây mới tốt."],
+["~224","Chữ “Trung” trong “Trung với nước, hiếu với dân” theo Hồ Chí Minh nghĩa là gì?","Trung thành với sự nghiệp dựng nước và giữ nước, vì lợi ích Tổ quốc","Trung thành với lợi ích cá nhân","Trung thành với triều đình phong kiến","Trung thành với một nhóm nhỏ","Trung với nước là hết lòng vì nước, vì dân."],
+["~227","Theo Hồ Chí Minh, chữ “Liêm” có nghĩa là gì?","Trong sạch, không tham lam địa vị, tiền tài, danh tiếng","Chỉ là sống khắc khổ quá mức","Là không nhận bất kỳ sự giúp đỡ nào","Là chỉ lo việc riêng","Liêm là trong sạch, không tham lam của công, của dân."],
+["~227","“Chính” theo Hồ Chí Minh nghĩa là gì?","Thẳng thắn, đúng đắn, không tà, việc công đi trước việc tư","Luôn xu nịnh người trên","Giấu sai cho mình","Chỉ làm vừa lòng cấp trên","Chính là ngay thẳng, chính trực, công bằng."],
+["~238","Hồ Chí Minh xem chủ nghĩa cá nhân là gì?","Một thứ bệnh nguy hiểm, mẹ đẻ của nhiều tính xấu","Một phẩm chất cần phát triển","Động lực duy nhất của cách mạng","Biểu hiện của đạo đức cách mạng","Chủ nghĩa cá nhân dẫn đến tham ô, lãng phí, quan liêu, chia rẽ."],
+["~232","Nguyên tắc “nói đi đôi với làm” trong đạo đức Hồ Chí Minh có nghĩa là gì?","Lời nói phải gắn với hành động, lấy thực hành làm tiêu chuẩn","Nói nhiều là đủ","Làm mà không cần nói rõ quan điểm","Chỉ cần hứa hẹn","Đây là nguyên tắc quan trọng của tu dưỡng đạo đức."],
+["~234","Vì sao Hồ Chí Minh coi trọng nêu gương đạo đức?","Vì hành động thực tế của người nêu gương có sức thuyết phục lớn hơn lời nói","Vì nêu gương chỉ để khoe thành tích","Vì nêu gương không cần thiết","Vì chỉ quần chúng mới cần nêu gương","Nêu gương là phương pháp giáo dục đạo đức hiệu quả."],
+["~253","Con người trong tư tưởng Hồ Chí Minh vừa là gì?","Vừa là mục tiêu, vừa là động lực của cách mạng","Chỉ là mục tiêu","Chỉ là phương tiện","Không liên quan đến cách mạng","Con người là trung tâm của chiến lược cách mạng."],
+["~247","Hồ Chí Minh chủ trương xây dựng con người Việt Nam có những phẩm chất nào?","Có ý thức làm chủ, tinh thần tập thể xã hội chủ nghĩa, tư tưởng và đạo đức cách mạng","Chỉ có trình độ chuyên môn cao","Chỉ có sức khỏe thể chất","Chỉ có lòng vị kỷ","Con người mới phải toàn diện đức, trí, thể, mỹ."],
+["223","Hồ Chí Minh dùng hình ảnh nào để so sánh đạo đức cũ với đạo đức mới?","Đạo đức cũ như người đầu ngược xuống đất, đạo đức mới như người đứng vững, đầu ngửng lên trời","Đạo đức cũ như cây không rễ, đạo đức mới như cây cổ thụ","Đạo đức cũ như sông cạn, đạo đức mới như biển lớn","Đạo đức cũ như đêm tối, đạo đức mới như ánh sáng mặt trời","Đạo đức mới như người hai chân đứng vững được dưới đất, đầu ngửng lên trời."],
+["~206","Theo Hồ Chí Minh, văn hóa giáo dục nhằm mục tiêu gì?","Nâng cao dân trí, đào tạo nhân tài, bồi dưỡng nhân lực cho cách mạng","Chỉ truyền đạt kiến thức sách vở","Chỉ tạo bằng cấp","Tách khỏi yêu cầu thực tiễn","Văn hóa giáo dục phục vụ xây dựng nước nhà và con người mới."],
+["~236","Xây dựng con người phải gắn với việc chống những gì?","Chống chủ nghĩa cá nhân, lạc hậu, hủ tục, thói hư tật xấu","Chống học tập","Chống đoàn kết","Chống lao động","Xây đi đôi với chống, xây cái mới, chống cái cũ xấu."],
+["240","Theo Hồ Chí Minh, đạo đức cách mạng phát triển và củng cố bằng cách nào?","Đấu tranh, rèn luyện bền bỉ hằng ngày, như ngọc càng mài càng sáng, vàng càng luyện càng trong","Có sẵn do bẩm sinh, không cần rèn luyện","Chỉ cần học tập lý thuyết trong một thời gian ngắn","Chỉ rèn luyện khi giữ chức vụ lãnh đạo","“Đạo đức cách mạng không phải trên trời sa xuống…”."],
+["~254","Thực hiện tư tưởng Hồ Chí Minh về văn hóa hiện nay cần chú trọng vấn đề gì?","Bài trừ tệ nạn xã hội, xây dựng môi trường văn hóa lành mạnh","Để mặc các tệ nạn xã hội","Chỉ chú trọng giải trí thương mại","Tách văn hóa khỏi quản lý xã hội","Xây dựng môi trường văn hóa lành mạnh, bài trừ mê tín, tệ nạn."],
+["~234","Vận dụng tư tưởng Hồ Chí Minh về đạo đức trong công tác cán bộ hiện nay cần gì?","Nêu gương của cán bộ, đảng viên, nhất là người đứng đầu","Chỉ yêu cầu quần chúng nêu gương","Không cần kiểm tra việc thực hiện","Nói nhiều hơn làm","Cán bộ, đảng viên phải gương mẫu nói đi đôi với làm."]
+]}

@@ -164,14 +164,19 @@ const TOPICS = {
  6:"Chương 6 – Tư tưởng Hồ Chí Minh về văn hóa, đạo đức, con người"
 };
 const PARTS = {
- theory:{name:"Ôn tập theo chương",desc:"Trắc nghiệm A–D theo từng chương, bám nội dung giáo trình Tư tưởng Hồ Chí Minh"}
+ theory:{name:"Part 1 – Câu hỏi theo chương",desc:"Trắc nghiệm A–D lý thuyết của 6 chương"},
+ history:{name:"Part 2 – Mốc thời gian & Nhân vật",desc:"Trắc nghiệm A–D về ngày, năm, đại hội và nhân vật lịch sử trong giáo trình"}
 };
+const GROUPS={time:"Mốc thời gian",person:"Nhân vật lịch sử"};
+const keyOf=q=>q.g||String(q.t);
+const tagOf=q=>`<span class="tag pg">Chương ${q.t}</span>${q.g?`<span class="tag pg">${GROUPS[q.g]}</span>`:''}${q.p?`<span class="tag pg">Trang ${esc(q.p)}</span>`:''}`;
+const pageOf=q=>q.p?` · trang ${esc(q.p)}`:'';
 const app = document.getElementById('app');
 const homeBtn = document.getElementById('homeBtn');
 const KEY = 'tthcm_quiz_history_v1';
 let S = null; // session state (luyện tập)
 let X = null, timer = null; // thi thử
-let cfg = {part:'theory', topics:new Set(), count:'all', order:'random', ex:{seed:'1', n:40, min:60}};
+let cfg = {part:'theory', topics:new Set(), count:'all', order:'random', ex:{seed:'1', n:40, min:60, scope:'both'}};
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -199,13 +204,13 @@ function modelHtml(q,ticks){
 function bindRubric(ticks,after){
   app.querySelectorAll('[data-r]').forEach(c=>c.onchange=()=>{ticks[+c.dataset.r]=c.checked;document.getElementById('pts').textContent=num(points(ticks));after()});
 }
-function topicsOf(part){const m={};pool(part).forEach(q=>m[q.t]=(m[q.t]||0)+1);return m}
+function topicsOf(part){const m={};pool(part).forEach(q=>m[keyOf(q)]=(m[keyOf(q)]||0)+1);return m}
 
 function home(){
   S=null;X=null;clearInterval(timer);homeBtn.style.display='none';showHero(true);
   const tp=topicsOf(cfg.part);
-  if(!cfg.topics.size||![...cfg.topics].every(t=>tp[t]))cfg.topics=new Set(Object.keys(tp).map(Number));
-  const total=pool(cfg.part).filter(q=>cfg.topics.has(q.t)).length;
+  if(![...cfg.topics].every(t=>tp[t])||cfg.fresh!==false){cfg.topics=new Set(Object.keys(tp));cfg.fresh=false}
+  const total=pool(cfg.part).filter(q=>cfg.topics.has(keyOf(q))).length;
   const h=hist();
   const E=cfg.ex,opt=(arr,cur,f)=>arr.map(v=>`<option value="${v}" ${String(cur)===String(v)?'selected':''}>${f?f(v):v}</option>`).join('');
   app.innerHTML=`
@@ -214,6 +219,7 @@ function home(){
     <p style="margin:0 0 8px"><b>Thang 10:</b> toàn bộ là câu trắc nghiệm A–D, máy chấm tự động sau khi nộp bài.</p>
     <p class="hint" style="margin-top:0">Làm như một bài thi thật: <b>không hiện đáp án khi đang làm</b>, có đồng hồ đếm ngược, được đổi đáp án và đánh dấu câu cần xem lại. Bấm <b>Nộp bài</b> (hoặc hết giờ) mới chấm điểm và xem giải thích. Câu hỏi lấy cân đối theo từng chương; mỗi "Đề số" luôn giống nhau mỗi lần mở.</p>
     <div class="row">
+      <label>Phạm vi: <select id="exScope">${opt(['both','theory','history'],E.scope,v=>({both:'Part 1 + Part 2',theory:'Chỉ Part 1',history:'Chỉ Part 2'})[v])}</select></label>
       <label>Đề: <select id="exSeed">${opt(['1','2','3','4','5','0'],E.seed,v=>v==='0'?'Ngẫu nhiên':'Đề số '+v)}</select></label>
       <label>Số câu: <select id="exN">${opt([20,30,40,50,60],E.n)}</select> câu</label>
       <label>Thời gian: <select id="exMin">${opt([20,30,45,60,75,90],E.min)}</select> phút</label>
@@ -221,10 +227,13 @@ function home(){
     <div class="row" style="margin-top:12px"><button class="btn" id="exStart">Bắt đầu thi thử</button></div>
   </div>
   <div class="card">
-    <h3 style="margin-top:0">Luyện tập theo chương</h3>
-    <p class="hint" style="margin-top:0">Chọn chương muốn ôn (có thể chọn nhiều chương). Toàn bộ câu hỏi là <b>trắc nghiệm A–D</b>.</p>
+    <h3 style="margin-top:0">Luyện tập – 1. Chọn phần</h3>
+    <div class="parts">
+      ${Object.keys(PARTS).map(k=>`<button class="part ${cfg.part===k?'sel':''}" data-part="${k}"><b>${PARTS[k].name}</b><span>${PARTS[k].desc}<br><b>${pool(k).length} câu</b></span></button>`).join('')}
+    </div>
+    <h3>2. ${cfg.part==='theory'?'Chọn chương':'Chọn nhóm câu hỏi'}</h3>
     <div class="topics">
-      ${Object.keys(tp).map(t=>`<label><input type="checkbox" data-topic="${t}" ${cfg.topics.has(+t)?'checked':''}><span>${esc(TOPICS[t])} <span class="hint">(${tp[t]} câu)</span></span></label>`).join('')}
+      ${Object.keys(tp).map(t=>`<label><input type="checkbox" data-topic="${t}" ${cfg.topics.has(t)?'checked':''}><span>${esc(GROUPS[t]||TOPICS[t])} <span class="hint">(${tp[t]} câu)</span></span></label>`).join('')}
       <div style="margin-top:6px"><button class="link" id="allT">Chọn tất cả</button> · <button class="link" id="noT">Bỏ chọn</button></div>
     </div>
     <h3>Tuỳ chọn</h3>
@@ -237,8 +246,10 @@ function home(){
   </div>
   ${h.length?`<div class="card"><h3 style="margin-top:0">Kết quả gần đây (trên máy này)</h3>${h.map(r=>`<div class="hist">${esc(r.date)} · ${esc(r.part)} · <b>${r.score}/${r.total}</b> (${Math.round(r.score*100/r.total)}%)</div>`).join('')}</div>`:''}
   `;
-  app.querySelectorAll('[data-topic]').forEach(c=>c.onchange=()=>{c.checked?cfg.topics.add(+c.dataset.topic):cfg.topics.delete(+c.dataset.topic);home()});
-  document.getElementById('allT').onclick=()=>{cfg.topics=new Set(Object.keys(tp).map(Number));home()};
+  app.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>{cfg.part=b.dataset.part;cfg.fresh=true;home()});
+  app.querySelectorAll('[data-topic]').forEach(c=>c.onchange=()=>{c.checked?cfg.topics.add(c.dataset.topic):cfg.topics.delete(c.dataset.topic);home()});
+  document.getElementById('allT').onclick=()=>{cfg.topics=new Set(Object.keys(tp));home()};
+  document.getElementById('exScope').onchange=e=>cfg.ex.scope=e.target.value;
   document.getElementById('noT').onclick=()=>{cfg.topics=new Set();home()};
   document.getElementById('exSeed').onchange=e=>cfg.ex.seed=e.target.value;
   document.getElementById('exN').onchange=e=>cfg.ex.n=+e.target.value;
@@ -250,7 +261,7 @@ function home(){
 }
 
 function start(){
-  let list=pool(cfg.part).filter(q=>cfg.topics.has(q.t));
+  let list=pool(cfg.part).filter(q=>cfg.topics.has(keyOf(q)));
   if(cfg.order==='random')list=shuffle(list);
   if(cfg.count!=='all')list=list.slice(0,+cfg.count);
   begin(list,PARTS[cfg.part].name);
@@ -311,7 +322,7 @@ function render(){
   const L=letters(it);
   app.innerHTML=`
   <div class="card">
-    <div class="meta"><span class="tag">${esc(S.label)}</span><span class="tag pg">Chương ${it.q.t}</span><span class="tag pg">Trang ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${S.i+1}/${n} · Đúng: ${S.score}</span></div>
+    <div class="meta"><span class="tag">${esc(S.label)}</span>${tagOf(it.q)}<span style="margin-left:auto">Câu ${S.i+1}/${n} · Đúng: ${S.score}</span></div>
     <div class="bar"><i style="width:${(S.i+(done?1:0))*100/n}%"></i></div>
     <div class="q">${esc(it.q.q)}</div>
     <div class="opts ${it.q.v!==undefined?'tf':''}">
@@ -368,7 +379,7 @@ function result(){
     ${wrong.map(({it,i})=>`<details><summary>${esc(it.q.q)}</summary>
       <p><b>Bạn chọn:</b> ${esc(it.opts[S.ans[i]])}</p>
       <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
-      <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chương ${it.q.t} · trang ${esc(it.q.p)}</p></details>`).join('')}
+      <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chương ${it.q.t}${pageOf(it.q)}</p></details>`).join('')}
   </div>`:''}`;
   const r=document.getElementById('redo');
   if(r)r.onclick=()=>begin(shuffle(wrong.map(x=>x.it.q)),S.label+' (làm lại câu sai)');
@@ -392,9 +403,10 @@ function stratified(pl,n,r){
 }
 function startExam(){
   const e=cfg.ex,seed=e.seed==='0'?Math.floor(Math.random()*2147483647):+e.seed,r=rng(seed*7919+13);
-  const l1=stratified(DATA.theory,e.n,r);
-  const mk=q=>Object.assign(prep(q,a=>shufR(a,r)),{part:1});
-  const list=l1.map(mk);
+  // Cả hai phần: khoảng 70% Part 1, 30% Part 2
+  const n1=e.scope==='both'?Math.round(e.n*0.7):e.scope==='theory'?e.n:0;
+  const mk=part=>q=>Object.assign(prep(q,a=>shufR(a,r)),{part});
+  const list=[...stratified(DATA.theory,n1,r).map(mk(1)),...stratified(DATA.history,e.n-n1,r).map(mk(2))];
   S=null;showHero(false);
   X={list,ans:list.map(()=>null),cur:0,flag:new Set(),start:Date.now(),end:Date.now()+e.min*60000,min:e.min,done:false,
      label:'Đề thi tổng – '+(e.seed==='0'?'đề ngẫu nhiên':'Đề số '+e.seed)};
@@ -423,7 +435,7 @@ function renderExam(){
     <div class="hint">Ô xanh = đã chọn · viền vàng = đã đánh dấu xem lại · viền xanh đậm bên ngoài = câu đang xem</div>
   </div>
   <div class="card">
-    <div class="meta"><span class="tag">Chương ${it.q.t}</span><span class="tag pg">Trang ${esc(it.q.p)}</span><span style="margin-left:auto">Câu ${X.cur+1}/${n}</span></div>
+    <div class="meta"><span class="tag">Part ${it.part}</span>${tagOf(it.q)}<span style="margin-left:auto">Câu ${X.cur+1}/${n}</span></div>
     <div class="q">${esc(it.q.q)}</div>
     <div class="opts">${it.opts.map((o,k)=>`<button class="opt ${X.ans[X.cur]===k?'sel':''}" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
     <div class="nav"><button class="btn sec" id="prev" ${X.cur===0?'disabled':''}>← Câu trước</button>
@@ -458,10 +470,10 @@ function resultExam(){
   saveHist({date:new Date().toLocaleString('vi-VN'),part:X.label,score:Math.round(obj*100)/100,total:10});
   const msg=obj>=8.5?'Xuất sắc! 🎉':obj>=7?'Khá tốt 👍':obj>=5?'Đạt, nhưng cần ôn lại các phần sai 📖':'Chưa đạt – xem lại giáo trình và thử lại 💪';
   const det=({it,i})=>`<details><summary>Câu ${i+1} (Chương ${it.q.t}) – ${esc(it.q.q.length>110?it.q.q.slice(0,110)+'…':it.q.q)}</summary>
-    <p style="white-space:pre-line"><b>Đề:</b> ${esc(it.q.q)}</p>
+    <p style="white-space:pre-line"><b>Đề (Part ${it.part}):</b> ${esc(it.q.q)}</p>
     <p><b>Bạn chọn:</b> ${X.ans[i]===null?'<i>(không trả lời)</i>':esc(it.opts[X.ans[i]])}</p>
     <p><b>Đáp án đúng:</b> ${esc(it.opts[it.correct])}</p>
-    <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chương ${it.q.t} · trang ${esc(it.q.p)}</p></details>`;
+    <div style="white-space:pre-line">${explain(it.q)}</div><p class="hint">Chương ${it.q.t}${pageOf(it.q)}</p></details>`;
   app.innerHTML=`
   <div class="card" style="text-align:center">
     <div class="hint">${esc(X.label)} · thời gian làm: ${fmt(X.used)} / ${X.min}:00</div>

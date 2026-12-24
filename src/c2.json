@@ -1,454 +1,52 @@
-{
-  "mcq": [
-    [
-      "2-6",
-      "Cơ sở thực tiễn nào trong nước tác động trực tiếp đến sự hình thành tư tưởng Hồ Chí Minh?",
-      "Thực tiễn Việt Nam cuối thế kỷ XIX đầu thế kỷ XX và thực tiễn cách mạng Việt Nam",
-      "Sự phát triển của phong trào công nghiệp hóa ở Bắc Mỹ giữa thế kỷ XIX",
-      "Cuộc cách mạng công nghiệp lần thứ tư ở châu Âu",
-      "Phong trào cải cách tôn giáo ở Tây Âu thế kỷ XVI",
-      "Chương 2 nêu cơ sở thực tiễn gồm thực tiễn Việt Nam cuối XIX đầu XX và thực tiễn cách mạng Việt Nam."
-    ],
-    [
-      "3-5",
-      "Bối cảnh xã hội Việt Nam cuối thế kỷ XIX đầu thế kỷ XX được mô tả như thế nào?",
-      "Xã hội thuộc địa nửa phong kiến, phong trào cứu nước theo hệ tư tưởng cũ thất bại",
-      "Xã hội tư bản chủ nghĩa phát triển ở trình độ cao, dân chủ đầy đủ",
-      "Xã hội phong kiến ổn định, không có xâm lược từ bên ngoài",
-      "Xã hội xã hội chủ nghĩa đã hình thành hoàn chỉnh",
-      "Giáo trình nêu Việt Nam trở thành thuộc địa nửa phong kiến; các phong trào cứu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại."
-    ],
-    [
-      "7-9",
-      "Tiền đề tư tưởng - lý luận quan trọng nhất quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh là gì?",
-      "Chủ nghĩa Mác - Lênin",
-      "Chủ nghĩa Tam dân",
-      "Tư tưởng Khổng Tử",
-      "Chủ nghĩa vô chính phủ",
-      "Chương 2 khẳng định chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất, quyết định bản chất tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "8-9",
-      "Giá trị truyền thống tốt đẹp nào của dân tộc Việt Nam ảnh hưởng sâu sắc đến tư tưởng Hồ Chí Minh?",
-      "Chủ nghĩa yêu nước và truyền thống đoàn kết, nhân nghĩa, cần cù, hiếu học",
-      "Truyền thống bành trướng lãnh thổ và hiếu chiến",
-      "Truyền thống biệt lập, khép kín với các dân tộc khác",
-      "Truyền thống trọng thương mại hơn trọng đạo lý",
-      "Giáo trình nêu truyền thống yêu nước là giá trị hàng đầu; cùng với đó là đoàn kết, nhân ái, cần cù, hiếu học..."
-    ],
-    [
-      "9-11",
-      "Tinh hoa văn hóa phương Đông nào có ảnh hưởng đến Hồ Chí Minh?",
-      "Nho giáo, Phật giáo, Lão giáo và các tư tưởng tiến bộ phương Đông",
-      "Chỉ có tư tưởng pháp trị của La Mã cổ đại",
-      "Chỉ có chủ nghĩa kinh nghiệm của Anh",
-      "Chỉ có chủ nghĩa hiện sinh của Pháp",
-      "Hồ Chí Minh tiếp thu tinh hoa văn hóa phương Đông như Nho giáo (tu thân, hành đạo), Phật giáo (từ bi, cứu khổ), Lão giáo (sống hòa hợp) và tư tưởng tiến bộ khác."
-    ],
-    [
-      "11-12",
-      "Yếu tố nào thuộc nhân tố chủ quan giúp Nguyễn Ái Quốc hình thành tư tưởng Hồ Chí Minh?",
-      "Phẩm chất cá nhân, năng lực tư duy và hoạt động thực tiễn phong phú",
-      "Nguồn tài nguyên thiên nhiên phong phú của quê hương",
-      "Sự ủng hộ của chính quyền thực dân Pháp",
-      "Địa vị quý tộc trong triều đình nhà Nguyễn",
-      "Nhân tố chủ quan gồm phẩm chất đạo đức, ý chí, năng lực trí tuệ, cùng hoạt động thực tiễn, học tập ở trong và ngoài nước."
-    ],
-    [
-      "13-14",
-      "Mốc năm 1911 gắn với sự kiện nào trong cuộc đời Nguyễn Ái Quốc?",
-      "Nguyễn Tất Thành ra đi tìm đường cứu nước tại bến Nhà Rồng",
-      "Nguyễn Ái Quốc tham gia sáng lập Đảng Cộng sản Pháp",
-      "Nguyễn Ái Quốc đọc Sơ thảo luận cương của Lênin",
-      "Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng",
-      "Ngày 5/6/1911, Nguyễn Tất Thành rời bến Nhà Rồng ra đi tìm đường cứu nước."
-    ],
-    [
-      "15-16",
-      "Sự kiện nào đánh dấu bước ngoặt Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác - Lênin (1920)?",
-      "Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin",
-      "Tham gia phong trào Đông Du cùng Phan Bội Châu",
-      "Viết bản Yêu sách của nhân dân An Nam gửi Hội nghị Véc-xai",
-      "Sáng lập Hội Việt Nam Cách mạng Thanh niên",
-      "Tháng 7/1920, Nguyễn Ái Quốc đọc Sơ thảo luận cương của Lênin và tìm thấy con đường cứu nước: con đường cách mạng vô sản."
-    ],
-    [
-      "16-18",
-      "Giai đoạn 1920-1930 có ý nghĩa gì trong quá trình hình thành tư tưởng Hồ Chí Minh?",
-      "Hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam",
-      "Chỉ khảo sát thực tiễn các nước tư bản phương Tây",
-      "Hoàn thiện đường lối đổi mới kinh tế thị trường",
-      "Chủ yếu hoạt động văn học nghệ thuật tại Paris",
-      "Giai đoạn 1920-1930, Nguyễn Ái Quốc truyền bá chủ nghĩa Mác - Lênin, chuẩn bị về chính trị, tư tưởng, tổ chức cho sự ra đời của Đảng."
-    ],
-    [
-      "17-18",
-      "Tác phẩm nào của Nguyễn Ái Quốc năm 1927 đã phê phán chủ nghĩa đế quốc và chuẩn bị tư tưởng cho cách mạng Việt Nam?",
-      "Đường Kách mệnh",
-      "Bản án chế độ thực dân Pháp",
-      "Nhật ký trong tù",
-      "Tuyên ngôn Độc lập",
-      "Đường Kách mệnh (1927) hệ thống quan điểm cách mạng, khẳng định con đường cách mạng vô sản và vai trò của Đảng."
-    ],
-    [
-      "18-19",
-      "Sự kiện ngày 3/2/1930 có ý nghĩa gì?",
-      "Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam",
-      "Khởi nghĩa Yên Thế bùng nổ",
-      "Cách mạng Tháng Tám thành công",
-      "Đại hội VII quốc tế Cộng sản khai mạc",
-      "Ngày 3/2/1930, Nguyễn Ái Quốc chủ trì hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam."
-    ],
-    [
-      "20-21",
-      "Trong giai đoạn 1930-1941, Hồ Chí Minh đã làm gì để bảo vệ quan điểm đúng đắn của mình?",
-      "Kiên trì giữ vững quan điểm cách mạng đúng đắn, vượt qua thử thách và khuynh hướng tả khuynh",
-      "Từ bỏ chủ nghĩa Mác - Lênin để theo chủ nghĩa cải lương",
-      "Chấp nhận đường lối chỉ đấu tranh giai cấp, bỏ qua vấn đề dân tộc",
-      "Ngừng hoạt động cách mạng và ở lại Liên Xô",
-      "Giai đoạn này Hồ Chí Minh vượt qua thử thách, kiên trì lập trường cách mạng, giữ vững đường lối độc lập dân tộc gắn với cách mạng vô sản."
-    ],
-    [
-      "22-24",
-      "Hội nghị Trung ương VIII (5/1941) do Nguyễn Ái Quốc chủ trì có quyết định quan trọng nào?",
-      "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Việt Minh",
-      "Quyết định tiến hành cải cách ruộng đất ngay lập tức",
-      "Xác định công nghiệp nặng là nhiệm vụ trung tâm",
-      "Thông qua Hiến pháp năm 1946",
-      "Hội nghị Trung ương VIII (5/1941) nêu rõ giải phóng dân tộc là nhiệm vụ bức thiết nhất, chủ trương thành lập Mặt trận Việt Minh."
-    ],
-    [
-      "24-26",
-      "Giai đoạn 1941-1969 được đánh giá là gì trong sự phát triển tư tưởng Hồ Chí Minh?",
-      "Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho cách mạng Việt Nam đi tới thắng lợi",
-      "Giai đoạn tư tưởng Hồ Chí Minh ngừng phát triển",
-      "Giai đoạn chỉ tập trung viết văn học",
-      "Giai đoạn Hồ Chí Minh rút khỏi hoạt động chính trị",
-      "Từ 1941 đến 1969, tư tưởng Hồ Chí Minh tiếp tục phát triển và soi đường cho Cách mạng Tháng Tám, kháng chiến và xây dựng CNXH ở miền Bắc."
-    ],
-    [
-      "27-28",
-      "Giá trị của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam là gì?",
-      "Là nền tảng tư tưởng và kim chỉ nam cho hành động của cách mạng Việt Nam",
-      "Chỉ là tài liệu tham khảo cho nghiên cứu lịch sử",
-      "Chỉ có giá trị trong lĩnh vực văn hóa",
-      "Chỉ áp dụng cho phong trào thanh niên một thời kỳ",
-      "Tư tưởng Hồ Chí Minh soi đường cho thắng lợi của cách mạng Việt Nam, là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng."
-    ],
-    [
-      "28-30",
-      "Giá trị của tư tưởng Hồ Chí Minh đối với sự phát triển tiến bộ của nhân loại thể hiện ở điểm nào?",
-      "Góp phần mở ra con đường giải phóng dân tộc, chống chủ nghĩa thực dân và vì hòa bình, hữu nghị, tiến bộ",
-      "Khuyến khích chiến tranh xâm lược giữa các dân tộc",
-      "Đề cao chủ nghĩa biệt lập dân tộc cực đoan",
-      "Ủng hộ chế độ phân biệt chủng tộc",
-      "Tư tưởng Hồ Chí Minh góp phần vào cuộc đấu tranh chung của nhân loại vì độc lập dân tộc, dân chủ, hòa bình và tiến bộ xã hội."
-    ],
-    [
-      "12-13",
-      "Nội dung nào thể hiện nhân tố chủ quan Hồ Chí Minh về phẩm chất cá nhân?",
-      "Lý tưởng yêu nước, thương dân; ý chí kiên cường; bản lĩnh tư duy độc lập, tự chủ, sáng tạo",
-      "Sự thừa hưởng ngai vàng và quyền lực phong kiến",
-      "Sự giàu có về tài sản cá nhân",
-      "Lợi thế quân sự từ một cường quốc bảo hộ",
-      "Hồ Chí Minh có lý tưởng yêu nước, thương dân, ý chí kiên định, tư duy độc lập sáng tạo, ham học hỏi, khiêm tốn."
-    ],
-    [
-      "7-8",
-      "Tại sao chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất của tư tưởng Hồ Chí Minh?",
-      "Vì nó trang bị thế giới quan, phương pháp luận khoa học và con đường giải phóng cho giai cấp công nhân, nhân dân lao động",
-      "Vì nó chủ trương duy trì chế độ thuộc địa",
-      "Vì nó phủ nhận vai trò của cách mạng",
-      "Vì nó tách rời lý luận khỏi thực tiễn đấu tranh",
-      "Mác - Lênin cung cấp thế giới quan, phương pháp luận cách mạng khoa học, giúp Hồ Chí Minh tìm ra con đường cứu nước đúng đắn."
-    ],
-    [
-      "23-24",
-      "Cách mạng Tháng Tám năm 1945 thành công gắn với vai trò nào của tư tưởng Hồ Chí Minh?",
-      "Soi đường cho đường lối khởi nghĩa giành chính quyền đúng đắn, kịp thời",
-      "Làm trì hoãn việc giành chính quyền độc lập",
-      "Chủ trương thỏa hiệp với thực dân Pháp",
-      "Chỉ tập trung vào cải cách văn hóa, không quan tâm chính quyền",
-      "Tư tưởng Hồ Chí Minh về giải phóng dân tộc, đại đoàn kết, khởi nghĩa giành chính quyền đã soi đường cho thắng lợi Cách mạng Tháng Tám 1945."
-    ],
-    [
-      "10-11",
-      "Tinh hoa văn hóa phương Tây nào ảnh hưởng tới Hồ Chí Minh?",
-      "Các giá trị Tự do - Bình đẳng - Bác ái và tư tưởng dân chủ tiến bộ",
-      "Tư tưởng duy trì chế độ nô lệ",
-      "Chủ nghĩa phân biệt chủng tộc",
-      "Học thuyết bảo thủ phản dân chủ",
-      "Hồ Chí Minh tiếp thu tinh hoa văn hóa phương Tây, đặc biệt các giá trị tự do, bình đẳng, bác ái và tư tưởng dân chủ tiến bộ."
-    ],
-    [
-      "31-33",
-      "Theo Hồ Chí Minh, phẩm chất đạo đức nào là nền tảng cho người cách mạng trong mọi hoàn cảnh?",
-      "Cần, kiệm, liêm, chính, chí công vô tư",
-      "Chỉ cần thông minh, không cần đạo đức",
-      "Chỉ cần lòng dũng cảm nhất thời",
-      "Chỉ cần kỹ năng giao tiếp",
-      "Các phẩm chất cần, kiệm, liêm, chính, chí công vô tư là nền tảng đạo đức cho người cách mạng."
-    ],
-    [
-      "33-36",
-      "Một bài học lớn từ quá trình hình thành tư tưởng Hồ Chí Minh là gì?",
-      "Phải biết kết hợp sức mạnh dân tộc với sức mạnh thời đại",
-      "Chỉ dựa vào sức mạnh bên ngoài",
-      "Chỉ dựa vào truyền thống mà không cần học cái mới",
-      "Tách cách mạng Việt Nam khỏi cách mạng thế giới",
-      "Hồ Chí Minh luôn kết hợp sức mạnh dân tộc với sức mạnh thời đại, nội lực với ngoại lực."
-    ],
-    [
-      "36-39",
-      "Giá trị tư tưởng Hồ Chí Minh được khẳng định trong thực tiễn cách mạng Việt Nam như thế nào?",
-      "Dẫn đường cho thắng lợi của Cách mạng Tháng Tám, kháng chiến và công cuộc đổi mới",
-      "Chỉ có giá trị trong một giai đoạn lịch sử ngắn",
-      "Không còn phù hợp với công cuộc đổi mới",
-      "Chỉ có ý nghĩa trong lĩnh vực quân sự",
-      "Thực tiễn cho thấy tư tưởng Hồ Chí Minh soi đường cho nhiều thắng lợi lịch sử của dân tộc."
-    ],
-    [
-      "39-41",
-      "Nội dung nào thể hiện việc vận dụng tư tưởng Hồ Chí Minh trong giai đoạn hiện nay?",
-      "Kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, đồng thời phát triển sáng tạo phù hợp bối cảnh mới",
-      "Ngừng đổi mới để giữ nguyên mọi phương thức cũ",
-      "Từ bỏ mục tiêu xã hội chủ nghĩa",
-      "Chỉ tập trung phát triển kinh tế, bỏ qua định hướng chính trị",
-      "Vận dụng tư tưởng Hồ Chí Minh là kiên định mục tiêu, sáng tạo trong phương thức thực hiện."
-    ],
-    [
-      "2-4",
-      "Bối cảnh thế giới cuối thế kỷ XIX đầu thế kỷ XX tác động đến hình thành tư tưởng Hồ Chí Minh như thế nào?",
-      "Chủ nghĩa tư bản chuyển sang đế quốc chủ nghĩa, phong trào giải phóng dân tộc và phong trào công nhân phát triển",
-      "Thế giới bước vào thời kỳ hòa bình bền vững, không có mâu thuẫn",
-      "Các nước thuộc địa đều đã giành độc lập hoàn toàn",
-      "Chủ nghĩa Mác - Lênin đã chấm dứt ảnh hưởng",
-      "Bối cảnh thời đại có chủ nghĩa đế quốc, Cách mạng Tháng Mười Nga, Quốc tế Cộng sản và phong trào giải phóng dân tộc."
-    ],
-    [
-      "5-6",
-      "Một nguyên nhân sâu xa khiến các phong trào yêu nước ở Việt Nam trước Hồ Chí Minh thất bại là gì?",
-      "Thiếu đường lối cách mạng đúng đắn và chưa có lực lượng lãnh đạo tiên phong phù hợp",
-      "Do nhân dân Việt Nam thiếu tinh thần yêu nước",
-      "Do Việt Nam không có truyền thống đấu tranh",
-      "Do điều kiện địa lý không thuận lợi",
-      "Các phong trào Cần Vương, Đông Du, Đông Kinh nghĩa thục... thất bại do chưa tìm ra con đường cứu nước đúng."
-    ],
-    [
-      "6-7",
-      "Nguyễn Ái Quốc nhận thấy hạn chế của các cuộc cách mạng tư sản phương Tây là gì?",
-      "Cách mạng thành công nhưng quyền lợi vẫn thuộc về giai cấp tư sản, nhân dân lao động vẫn bị áp bức",
-      "Cách mạng tư sản đã giải phóng hoàn toàn cho thuộc địa",
-      "Cách mạng tư sản xóa bỏ mọi áp bức bóc lột",
-      "Cách mạng tư sản bảo vệ đầy đủ quyền lợi thuộc địa",
-      "Người nhận xét các cách mạng tư sản chưa đem lại tự do thật cho nhân dân lao động và thuộc địa."
-    ],
-    [
-      "7-8",
-      "Giá trị của chủ nghĩa Mác - Lênin đối với Hồ Chí Minh là gì?",
-      "Cung cấp thế giới quan, phương pháp luận khoa học để nhận ra con đường giải phóng dân tộc",
-      "Cung cấp kế hoạch chi tiết cho mọi tình huống cụ thể ở Việt Nam",
-      "Thay thế hoàn toàn truyền thống văn hóa dân tộc",
-      "Chỉ cung cấp kinh nghiệm kinh tế nông nghiệp",
-      "Mác - Lênin giúp Hồ Chí Minh tìm thấy phương hướng và con đường cứu nước đúng đắn."
-    ],
-    [
-      "9-10",
-      "Hồ Chí Minh tiếp thu tinh hoa văn hóa nhân loại trên cơ sở nào?",
-      "Có chọn lọc, kế thừa cái hay, cái tích cực, phê phán cái tiêu cực",
-      "Tiếp thu nguyên xi mọi yếu tố văn hóa",
-      "Chỉ tiếp thu văn hóa phương Đông",
-      "Từ bỏ hoàn toàn văn hóa dân tộc",
-      "Người tiếp thu tinh hoa văn hóa Đông - Tây trên lập trường khoa học, cách mạng, có chọn lọc."
-    ],
-    [
-      "10-11",
-      "Phẩm chất nào trong nhân tố chủ quan giúp Hồ Chí Minh vượt qua thử thách khi hoạt động cách mạng?",
-      "Ý chí kiên cường, lý tưởng cao đẹp, bản lĩnh độc lập, tự chủ",
-      "Sự do dự và phụ thuộc",
-      "Tính bảo thủ, ngại thay đổi",
-      "Thái độ thỏa hiệp với thực dân",
-      "Hồ Chí Minh có bản lĩnh, ý chí kiên định, lòng yêu nước sâu sắc, niềm tin vào nhân dân."
-    ],
-    [
-      "12-14",
-      "Trong thời kỳ 1911-1920, Nguyễn Ái Quốc đã làm gì để tìm đường cứu nước?",
-      "Lao động, học tập, khảo sát thực tiễn ở nhiều nước và tham gia phong trào cách mạng",
-      "Chỉ học lý thuyết tại thư viện",
-      "Ở một nơi cố định và chờ cơ hội",
-      "Trở về nước lãnh đạo khởi nghĩa ngay",
-      "Người đi qua nhiều châu lục, vừa lao động vừa nghiên cứu thực tiễn và tham gia đấu tranh."
-    ],
-    [
-      "16",
-      "Tác phẩm “Bản án chế độ thực dân Pháp” (1925) có giá trị gì?",
-      "Tố cáo tội ác của chủ nghĩa thực dân, thức tỉnh các dân tộc thuộc địa",
-      "Ca ngợi chính sách cai trị của thực dân",
-      "Chỉ nghiên cứu lịch sử tự nhiên",
-      "Kêu gọi hợp tác với chủ nghĩa đế quốc",
-      "Tác phẩm vạch trần bản chất áp bức, bóc lột của thực dân Pháp và kêu gọi đấu tranh."
-    ],
-    [
-      "17",
-      "Hội Việt Nam Cách mạng Thanh niên (1925) do Nguyễn Ái Quốc thành lập nhằm mục đích gì?",
-      "Tổ chức và truyền bá chủ nghĩa Mác - Lênin vào phong trào cách mạng Việt Nam",
-      "Thành lập một tổ chức kinh doanh",
-      "Hoạt động từ thiện xã hội đơn thuần",
-      "Tập hợp địa chủ chống Pháp",
-      "Hội được lập để truyền bá lý luận cách mạng, đào tạo cán bộ cho cách mạng Việt Nam."
-    ],
-    [
-      "19",
-      "Cương lĩnh chính trị đầu tiên của Đảng (1930) xác định nhiệm vụ chiến lược nào?",
-      "Đánh đổ đế quốc Pháp và phong kiến, làm cho nước Nam hoàn toàn độc lập",
-      "Duy trì chế độ thuộc địa nửa phong kiến",
-      "Ưu tiên phát triển tư bản thương nghiệp",
-      "Liên minh với thực dân để chống phong kiến",
-      "Cương lĩnh xác định nhiệm vụ đánh đổ đế quốc, phong kiến, giành độc lập và ruộng đất cho dân cày."
-    ],
-    [
-      "20",
-      "Trong giai đoạn 1930-1941, thử thách lớn đối với Hồ Chí Minh là gì?",
-      "Quan điểm đúng của Người từng bị hiểu sai, bị chỉ trích trong bối cảnh khuynh hướng tả khuynh",
-      "Người không gặp khó khăn nào",
-      "Cách mạng Việt Nam đã thắng lợi hoàn toàn",
-      "Người được toàn bộ quốc tế ủng hộ ngay lập tức",
-      "Giai đoạn này Hồ Chí Minh bị hiểu lầm, phải vượt qua thử thách nhưng vẫn kiên trì con đường đúng."
-    ],
-    [
-      "21",
-      "Hồ Chí Minh về nước năm 1941 nhằm mục đích gì?",
-      "Trực tiếp lãnh đạo cách mạng Việt Nam, chuẩn bị khởi nghĩa giành chính quyền",
-      "Nghỉ ngơi sau thời gian hoạt động ở nước ngoài",
-      "Chỉ làm công tác nghiên cứu học thuật",
-      "Thành lập chính phủ lưu vong",
-      "Sau 30 năm hoạt động ở nước ngoài, Người về nước để trực tiếp lãnh đạo cách mạng."
-    ],
-    [
-      "22",
-      "Mặt trận Việt Minh được thành lập năm 1941 nhằm mục đích gì?",
-      "Đoàn kết toàn dân tộc để chống phát xít Nhật và thực dân Pháp, giành độc lập",
-      "Tổ chức phong trào văn hóa",
-      "Lập nhóm kinh tế hợp tác",
-      "Chỉ tập hợp công nhân nhà máy",
-      "Việt Minh là mặt trận dân tộc thống nhất nhằm tập hợp rộng rãi lực lượng cứu nước."
-    ],
-    [
-      "23",
-      "Tư tưởng Hồ Chí Minh trong Cách mạng Tháng Tám 1945 thể hiện rõ nhất ở điểm nào?",
-      "Chớp thời cơ, lãnh đạo toàn dân nổi dậy giành chính quyền",
-      "Trì hoãn đấu tranh chờ viện trợ",
-      "Chỉ đấu tranh nghị trường",
-      "Từ bỏ đấu tranh vũ trang và chính trị",
-      "Người nhấn mạnh thời cơ ngàn năm có một, lãnh đạo nhân dân tổng khởi nghĩa giành chính quyền."
-    ],
-    [
-      "25",
-      "Sau năm 1945, Hồ Chí Minh lãnh đạo nhiệm vụ gì ở miền Bắc?",
-      "Xây dựng chủ nghĩa xã hội ở miền Bắc làm hậu phương cho cách mạng cả nước",
-      "Khôi phục chế độ phong kiến",
-      "Từ bỏ kháng chiến chống Mỹ",
-      "Giải tán hệ thống chính quyền cách mạng",
-      "Từ 1954, miền Bắc quá độ lên CNXH, trở thành hậu phương cho miền Nam."
-    ],
-    [
-      "26",
-      "Tư tưởng Hồ Chí Minh trong kháng chiến chống Mỹ thể hiện quyết tâm nào?",
-      "Kiên quyết đánh thắng giặc Mỹ xâm lược, không có gì quý hơn độc lập tự do",
-      "Chấp nhận chia cắt đất nước vĩnh viễn",
-      "Nhượng bộ mọi yêu sách của đế quốc",
-      "Từ bỏ mục tiêu thống nhất đất nước",
-      "Người khẳng định quyết tâm chiến đấu đến thắng lợi hoàn toàn, giải phóng miền Nam, thống nhất Tổ quốc."
-    ],
-    [
-      "27",
-      "Một giá trị của tư tưởng Hồ Chí Minh đối với xây dựng Đảng hiện nay là gì?",
-      "Định hướng xây dựng Đảng trong sạch, vững mạnh, gắn với nhân dân",
-      "Cho phép Đảng đứng trên nhân dân",
-      "Làm giảm vai trò đạo đức trong Đảng",
-      "Xem nhẹ công tác cán bộ",
-      "Tư tưởng Hồ Chí Minh chỉ rõ Đảng phải trong sạch, vững mạnh, là đạo đức, là văn minh."
-    ],
-    [
-      "29",
-      "Tư tưởng Hồ Chí Minh góp phần phát triển chủ nghĩa Mác - Lênin ở điểm nào?",
-      "Bổ sung, phát triển lý luận về cách mạng giải phóng dân tộc trong thời đại mới",
-      "Phủ nhận chủ nghĩa Mác - Lênin",
-      "Đưa cách mạng thuộc địa trở lại con đường phong kiến",
-      "Tách cách mạng thuộc địa khỏi cách mạng vô sản",
-      "Hồ Chí Minh sáng tạo khi vận dụng Mác - Lênin vào điều kiện thuộc địa như Việt Nam."
-    ],
-    [
-      "30",
-      "Vì sao tư tưởng Hồ Chí Minh có sức sống lâu bền?",
-      "Vì nó xuất phát từ thực tiễn, đáp ứng yêu cầu của dân tộc và thời đại, được thực tiễn kiểm nghiệm",
-      "Vì nó chỉ phù hợp một giai đoạn",
-      "Vì nó không cần vận dụng vào thực tiễn",
-      "Vì nó tách rời lợi ích nhân dân",
-      "Tư tưởng Hồ Chí Minh gắn với thực tiễn cách mạng Việt Nam và được thực tiễn chứng minh là đúng đắn."
-    ],
-    [
-      "11",
-      "Khả năng tư duy độc lập, tự chủ, sáng tạo của Hồ Chí Minh thể hiện như thế nào?",
-      "Biết tiếp thu tinh hoa nhân loại nhưng không giáo điều, vận dụng sáng tạo vào Việt Nam",
-      "Sao chép máy móc mọi học thuyết",
-      "Phủ nhận mọi kinh nghiệm nhân loại",
-      "Chỉ dựa vào cảm tính",
-      "Hồ Chí Minh tiếp thu có chọn lọc và vận dụng sáng tạo, không rập khuôn."
-    ],
-    [
-      "4",
-      "Thực tiễn Việt Nam cuối XIX đầu XX đặt ra yêu cầu cấp bách gì?",
-      "Phải tìm ra con đường cứu nước mới giải phóng dân tộc",
-      "Phải duy trì nguyên trạng xã hội cũ",
-      "Phải củng cố chế độ thực dân",
-      "Phải từ bỏ tinh thần yêu nước",
-      "Khi các con đường cũ thất bại, cần con đường cứu nước mới có khả năng giải phóng dân tộc."
-    ],
-    [
-      "18",
-      "Phong trào “Vô sản hóa” (1928) do Hội Việt Nam Cách mạng Thanh niên phát động có tác dụng gì?",
-      "Đưa cán bộ cách mạng vào nhà máy, hầm mỏ, đồn điền để tuyên truyền và tổ chức công nhân",
-      "Đưa công nhân ra nước ngoài du học",
-      "Chấm dứt phong trào công nhân",
-      "Tách cán bộ cách mạng khỏi thực tiễn",
-      "Vô sản hóa giúp gắn lý luận cách mạng với phong trào công nhân."
-    ],
-    [
-      "24",
-      "Nội dung cốt lõi của Tuyên ngôn Độc lập 1945 là gì?",
-      "Khẳng định quyền độc lập, tự do của dân tộc Việt Nam và khai sinh nước Việt Nam Dân chủ Cộng hòa",
-      "Tuyên bố tiếp tục lệ thuộc Pháp",
-      "Chỉ nói về cải cách thuế",
-      "Chỉ tuyên bố thành lập một đảng mới",
-      "Tuyên ngôn Độc lập khẳng định quyền độc lập của dân tộc và quyền tự do của nhân dân."
-    ],
-    [
-      "23",
-      "Trong kháng chiến chống Pháp, tư tưởng Hồ Chí Minh về kháng chiến được thể hiện qua khẩu hiệu nào?",
-      "Toàn dân, toàn diện, lâu dài, tự lực cánh sinh",
-      "Nhanh thắng nhanh thua",
-      "Chỉ dựa vào viện trợ",
-      "Đầu hàng để giữ lực lượng",
-      "Đường lối kháng chiến toàn dân, toàn diện, lâu dài, tự lực cánh sinh dựa trên tư tưởng của Người."
-    ],
-    [
-      "28",
-      "Giá trị tư tưởng Hồ Chí Minh đối với văn hóa, đạo đức hiện nay là gì?",
-      "Định hướng xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc và đạo đức cách mạng",
-      "Xem nhẹ vai trò đạo đức",
-      "Bỏ qua bản sắc dân tộc",
-      "Tách văn hóa khỏi đời sống xã hội",
-      "Tư tưởng Hồ Chí Minh là nền tảng cho xây dựng văn hóa, đạo đức, con người Việt Nam hiện nay."
-    ],
-    [
-      "14",
-      "Hoạt động của Nguyễn Ái Quốc tại Pháp (1919) có ý nghĩa gì?",
-      "Gửi Yêu sách của nhân dân An Nam, bước đầu đấu tranh cho quyền dân tộc bằng hình thức mới",
-      "Kêu gọi đầu hàng thực dân",
-      "Thành lập chính quyền ở hải ngoại",
-      "Chỉ hoạt động văn hóa nghệ thuật",
-      "Việc gửi Yêu sách là bước chuyển từ đấu tranh tự phát sang hình thức đấu tranh mới có tiếng nói quốc tế."
-    ]
-  ]
-}
+{"mcq":[
+["~33","Cơ sở thực tiễn nào trong nước tác động trực tiếp đến sự hình thành tư tưởng Hồ Chí Minh?","Thực tiễn Việt Nam cuối thế kỷ XIX đầu thế kỷ XX và thực tiễn cách mạng Việt Nam","Sự phát triển của phong trào công nghiệp hóa ở Bắc Mỹ giữa thế kỷ XIX","Cuộc cách mạng công nghiệp lần thứ tư ở châu Âu","Phong trào cải cách tôn giáo ở Tây Âu thế kỷ XVI","Chương 2 nêu cơ sở thực tiễn gồm thực tiễn Việt Nam cuối XIX đầu XX và thực tiễn cách mạng Việt Nam."],
+["~33","Bối cảnh xã hội Việt Nam cuối thế kỷ XIX đầu thế kỷ XX được mô tả như thế nào?","Xã hội thuộc địa nửa phong kiến, phong trào cứu nước theo hệ tư tưởng cũ thất bại","Xã hội tư bản chủ nghĩa phát triển ở trình độ cao, dân chủ đầy đủ","Xã hội phong kiến ổn định, không có xâm lược từ bên ngoài","Xã hội xã hội chủ nghĩa đã hình thành hoàn chỉnh","Giáo trình nêu Việt Nam trở thành thuộc địa nửa phong kiến; các phong trào cứu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại."],
+["~45","Tiền đề tư tưởng - lý luận quan trọng nhất quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh là gì?","Chủ nghĩa Mác - Lênin","Chủ nghĩa Tam dân","Tư tưởng Khổng Tử","Chủ nghĩa vô chính phủ","Chương 2 khẳng định chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất, quyết định bản chất tư tưởng Hồ Chí Minh."],
+["~38","Giá trị truyền thống tốt đẹp nào của dân tộc Việt Nam ảnh hưởng sâu sắc đến tư tưởng Hồ Chí Minh?","Chủ nghĩa yêu nước và truyền thống đoàn kết, nhân nghĩa, cần cù, hiếu học","Truyền thống bành trướng lãnh thổ và hiếu chiến","Truyền thống biệt lập, khép kín với các dân tộc khác","Truyền thống trọng thương mại hơn trọng đạo lý","Giáo trình nêu truyền thống yêu nước là giá trị hàng đầu; cùng với đó là đoàn kết, nhân ái, cần cù, hiếu học..."],
+["~40","Tinh hoa văn hóa phương Đông nào có ảnh hưởng đến Hồ Chí Minh?","Nho giáo, Phật giáo, Lão giáo và các tư tưởng tiến bộ phương Đông","Chỉ có tư tưởng pháp trị của La Mã cổ đại","Chỉ có chủ nghĩa kinh nghiệm của Anh","Chỉ có chủ nghĩa hiện sinh của Pháp","Hồ Chí Minh tiếp thu tinh hoa văn hóa phương Đông như Nho giáo (tu thân, hành đạo), Phật giáo (từ bi, cứu khổ), Lão giáo (sống hòa hợp) và tư tưởng tiến bộ khác."],
+["~49","Yếu tố nào thuộc nhân tố chủ quan giúp Nguyễn Ái Quốc hình thành tư tưởng Hồ Chí Minh?","Phẩm chất cá nhân, năng lực tư duy và hoạt động thực tiễn phong phú","Nguồn tài nguyên thiên nhiên phong phú của quê hương","Sự ủng hộ của chính quyền thực dân Pháp","Địa vị quý tộc trong triều đình nhà Nguyễn","Nhân tố chủ quan gồm phẩm chất đạo đức, ý chí, năng lực trí tuệ, cùng hoạt động thực tiễn, học tập ở trong và ngoài nước."],
+["~52","Mốc năm 1911 gắn với sự kiện nào trong cuộc đời Nguyễn Ái Quốc?","Nguyễn Tất Thành ra đi tìm đường cứu nước tại bến Nhà Rồng","Nguyễn Ái Quốc tham gia sáng lập Đảng Cộng sản Pháp","Nguyễn Ái Quốc đọc Sơ thảo luận cương của Lênin","Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng","Ngày 5/6/1911, Nguyễn Tất Thành rời bến Nhà Rồng ra đi tìm đường cứu nước."],
+["~53","Sự kiện nào đánh dấu bước ngoặt Nguyễn Ái Quốc từ chủ nghĩa yêu nước đến chủ nghĩa Mác - Lênin (1920)?","Đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin","Tham gia phong trào Đông Du cùng Phan Bội Châu","Viết bản Yêu sách của nhân dân An Nam gửi Hội nghị Véc-xai","Sáng lập Hội Việt Nam Cách mạng Thanh niên","Tháng 7/1920, Nguyễn Ái Quốc đọc Sơ thảo luận cương của Lênin và tìm thấy con đường cứu nước: con đường cách mạng vô sản."],
+["~36","Giai đoạn 1920-1930 có ý nghĩa gì trong quá trình hình thành tư tưởng Hồ Chí Minh?","Hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam","Chỉ khảo sát thực tiễn các nước tư bản phương Tây","Hoàn thiện đường lối đổi mới kinh tế thị trường","Chủ yếu hoạt động văn học nghệ thuật tại Paris","Giai đoạn 1920-1930, Nguyễn Ái Quốc truyền bá chủ nghĩa Mác - Lênin, chuẩn bị về chính trị, tư tưởng, tổ chức cho sự ra đời của Đảng."],
+["~53","Tác phẩm nào của Nguyễn Ái Quốc năm 1927 đã phê phán chủ nghĩa đế quốc và chuẩn bị tư tưởng cho cách mạng Việt Nam?","Đường Kách mệnh","Bản án chế độ thực dân Pháp","Nhật ký trong tù","Tuyên ngôn Độc lập","Đường Kách mệnh (1927) hệ thống quan điểm cách mạng, khẳng định con đường cách mạng vô sản và vai trò của Đảng."],
+["~56","Sự kiện ngày 3/2/1930 có ý nghĩa gì?","Hội nghị hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam","Khởi nghĩa Yên Thế bùng nổ","Cách mạng Tháng Tám thành công","Đại hội VII quốc tế Cộng sản khai mạc","Ngày 3/2/1930, Nguyễn Ái Quốc chủ trì hợp nhất các tổ chức cộng sản, thành lập Đảng Cộng sản Việt Nam."],
+["~57","Trong giai đoạn 1930-1941, Hồ Chí Minh đã làm gì để bảo vệ quan điểm đúng đắn của mình?","Kiên trì giữ vững quan điểm cách mạng đúng đắn, vượt qua thử thách và khuynh hướng tả khuynh","Từ bỏ chủ nghĩa Mác - Lênin để theo chủ nghĩa cải lương","Chấp nhận đường lối chỉ đấu tranh giai cấp, bỏ qua vấn đề dân tộc","Ngừng hoạt động cách mạng và ở lại Liên Xô","Giai đoạn này Hồ Chí Minh vượt qua thử thách, kiên trì lập trường cách mạng, giữ vững đường lối độc lập dân tộc gắn với cách mạng vô sản."],
+["~59","Hội nghị Trung ương VIII (5/1941) do Nguyễn Ái Quốc chủ trì có quyết định quan trọng nào?","Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Việt Minh","Quyết định tiến hành cải cách ruộng đất ngay lập tức","Xác định công nghiệp nặng là nhiệm vụ trung tâm","Thông qua Hiến pháp năm 1946","Hội nghị Trung ương VIII (5/1941) nêu rõ giải phóng dân tộc là nhiệm vụ bức thiết nhất, chủ trương thành lập Mặt trận Việt Minh."],
+["~61","Giai đoạn 1941-1969 được đánh giá là gì trong sự phát triển tư tưởng Hồ Chí Minh?","Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho cách mạng Việt Nam đi tới thắng lợi","Giai đoạn tư tưởng Hồ Chí Minh ngừng phát triển","Giai đoạn chỉ tập trung viết văn học","Giai đoạn Hồ Chí Minh rút khỏi hoạt động chính trị","Từ 1941 đến 1969, tư tưởng Hồ Chí Minh tiếp tục phát triển và soi đường cho Cách mạng Tháng Tám, kháng chiến và xây dựng CNXH ở miền Bắc."],
+["~66","Giá trị của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam là gì?","Là nền tảng tư tưởng và kim chỉ nam cho hành động của cách mạng Việt Nam","Chỉ là tài liệu tham khảo cho nghiên cứu lịch sử","Chỉ có giá trị trong lĩnh vực văn hóa","Chỉ áp dụng cho phong trào thanh niên một thời kỳ","Tư tưởng Hồ Chí Minh soi đường cho thắng lợi của cách mạng Việt Nam, là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng."],
+["~67","Giá trị của tư tưởng Hồ Chí Minh đối với sự phát triển tiến bộ của nhân loại thể hiện ở điểm nào?","Góp phần mở ra con đường giải phóng dân tộc, chống chủ nghĩa thực dân và vì hòa bình, hữu nghị, tiến bộ","Khuyến khích chiến tranh xâm lược giữa các dân tộc","Đề cao chủ nghĩa biệt lập dân tộc cực đoan","Ủng hộ chế độ phân biệt chủng tộc","Tư tưởng Hồ Chí Minh góp phần vào cuộc đấu tranh chung của nhân loại vì độc lập dân tộc, dân chủ, hòa bình và tiến bộ xã hội."],
+["~47","Nội dung nào thể hiện nhân tố chủ quan Hồ Chí Minh về phẩm chất cá nhân?","Lý tưởng yêu nước, thương dân; ý chí kiên cường; bản lĩnh tư duy độc lập, tự chủ, sáng tạo","Sự thừa hưởng ngai vàng và quyền lực phong kiến","Sự giàu có về tài sản cá nhân","Lợi thế quân sự từ một cường quốc bảo hộ","Hồ Chí Minh có lý tưởng yêu nước, thương dân, ý chí kiên định, tư duy độc lập sáng tạo, ham học hỏi, khiêm tốn."],
+["~45","Tại sao chủ nghĩa Mác - Lênin là tiền đề lý luận quan trọng nhất của tư tưởng Hồ Chí Minh?","Vì nó trang bị thế giới quan, phương pháp luận khoa học và con đường giải phóng cho giai cấp công nhân, nhân dân lao động","Vì nó chủ trương duy trì chế độ thuộc địa","Vì nó phủ nhận vai trò của cách mạng","Vì nó tách rời lý luận khỏi thực tiễn đấu tranh","Mác - Lênin cung cấp thế giới quan, phương pháp luận cách mạng khoa học, giúp Hồ Chí Minh tìm ra con đường cứu nước đúng đắn."],
+["~61","Cách mạng Tháng Tám năm 1945 thành công gắn với vai trò nào của tư tưởng Hồ Chí Minh?","Soi đường cho đường lối khởi nghĩa giành chính quyền đúng đắn, kịp thời","Làm trì hoãn việc giành chính quyền độc lập","Chủ trương thỏa hiệp với thực dân Pháp","Chỉ tập trung vào cải cách văn hóa, không quan tâm chính quyền","Tư tưởng Hồ Chí Minh về giải phóng dân tộc, đại đoàn kết, khởi nghĩa giành chính quyền đã soi đường cho thắng lợi Cách mạng Tháng Tám 1945."],
+["~43","Tinh hoa văn hóa phương Tây nào ảnh hưởng tới Hồ Chí Minh?","Các giá trị Tự do - Bình đẳng - Bác ái và tư tưởng dân chủ tiến bộ","Tư tưởng duy trì chế độ nô lệ","Chủ nghĩa phân biệt chủng tộc","Học thuyết bảo thủ phản dân chủ","Hồ Chí Minh tiếp thu tinh hoa văn hóa phương Tây, đặc biệt các giá trị tự do, bình đẳng, bác ái và tư tưởng dân chủ tiến bộ."],
+["~42","Theo Hồ Chí Minh, phẩm chất đạo đức nào là nền tảng cho người cách mạng trong mọi hoàn cảnh?","Cần, kiệm, liêm, chính, chí công vô tư","Chỉ cần thông minh, không cần đạo đức","Chỉ cần lòng dũng cảm nhất thời","Chỉ cần kỹ năng giao tiếp","Các phẩm chất cần, kiệm, liêm, chính, chí công vô tư là nền tảng đạo đức cho người cách mạng."],
+["~70","Một bài học lớn từ quá trình hình thành tư tưởng Hồ Chí Minh là gì?","Phải biết kết hợp sức mạnh dân tộc với sức mạnh thời đại","Chỉ dựa vào sức mạnh bên ngoài","Chỉ dựa vào truyền thống mà không cần học cái mới","Tách cách mạng Việt Nam khỏi cách mạng thế giới","Hồ Chí Minh luôn kết hợp sức mạnh dân tộc với sức mạnh thời đại, nội lực với ngoại lực."],
+["~61","Giá trị tư tưởng Hồ Chí Minh được khẳng định trong thực tiễn cách mạng Việt Nam như thế nào?","Dẫn đường cho thắng lợi của Cách mạng Tháng Tám, kháng chiến và công cuộc đổi mới","Chỉ có giá trị trong một giai đoạn lịch sử ngắn","Không còn phù hợp với công cuộc đổi mới","Chỉ có ý nghĩa trong lĩnh vực quân sự","Thực tiễn cho thấy tư tưởng Hồ Chí Minh soi đường cho nhiều thắng lợi lịch sử của dân tộc."],
+["~67","Nội dung nào thể hiện việc vận dụng tư tưởng Hồ Chí Minh trong giai đoạn hiện nay?","Kiên định mục tiêu độc lập dân tộc gắn liền với CNXH, đồng thời phát triển sáng tạo phù hợp bối cảnh mới","Ngừng đổi mới để giữ nguyên mọi phương thức cũ","Từ bỏ mục tiêu xã hội chủ nghĩa","Chỉ tập trung phát triển kinh tế, bỏ qua định hướng chính trị","Vận dụng tư tưởng Hồ Chí Minh là kiên định mục tiêu, sáng tạo trong phương thức thực hiện."],
+["~37","Bối cảnh thế giới cuối thế kỷ XIX đầu thế kỷ XX tác động đến hình thành tư tưởng Hồ Chí Minh như thế nào?","Chủ nghĩa tư bản chuyển sang đế quốc chủ nghĩa, phong trào giải phóng dân tộc và phong trào công nhân phát triển","Thế giới bước vào thời kỳ hòa bình bền vững, không có mâu thuẫn","Các nước thuộc địa đều đã giành độc lập hoàn toàn","Chủ nghĩa Mác - Lênin đã chấm dứt ảnh hưởng","Bối cảnh thời đại có chủ nghĩa đế quốc, Cách mạng Tháng Mười Nga, Quốc tế Cộng sản và phong trào giải phóng dân tộc."],
+["~35","Một nguyên nhân sâu xa khiến các phong trào yêu nước ở Việt Nam trước Hồ Chí Minh thất bại là gì?","Thiếu đường lối cách mạng đúng đắn và chưa có lực lượng lãnh đạo tiên phong phù hợp","Do nhân dân Việt Nam thiếu tinh thần yêu nước","Do Việt Nam không có truyền thống đấu tranh","Do điều kiện địa lý không thuận lợi","Các phong trào Cần Vương, Đông Du, Đông Kinh nghĩa thục... thất bại do chưa tìm ra con đường cứu nước đúng."],
+["~43","Nguyễn Ái Quốc nhận thấy hạn chế của các cuộc cách mạng tư sản phương Tây là gì?","Cách mạng thành công nhưng quyền lợi vẫn thuộc về giai cấp tư sản, nhân dân lao động vẫn bị áp bức","Cách mạng tư sản đã giải phóng hoàn toàn cho thuộc địa","Cách mạng tư sản xóa bỏ mọi áp bức bóc lột","Cách mạng tư sản bảo vệ đầy đủ quyền lợi thuộc địa","Người nhận xét các cách mạng tư sản chưa đem lại tự do thật cho nhân dân lao động và thuộc địa."],
+["~45","Giá trị của chủ nghĩa Mác - Lênin đối với Hồ Chí Minh là gì?","Cung cấp thế giới quan, phương pháp luận khoa học để nhận ra con đường giải phóng dân tộc","Cung cấp kế hoạch chi tiết cho mọi tình huống cụ thể ở Việt Nam","Thay thế hoàn toàn truyền thống văn hóa dân tộc","Chỉ cung cấp kinh nghiệm kinh tế nông nghiệp","Mác - Lênin giúp Hồ Chí Minh tìm thấy phương hướng và con đường cứu nước đúng đắn."],
+["~40","Hồ Chí Minh tiếp thu tinh hoa văn hóa nhân loại trên cơ sở nào?","Có chọn lọc, kế thừa cái hay, cái tích cực, phê phán cái tiêu cực","Tiếp thu nguyên xi mọi yếu tố văn hóa","Chỉ tiếp thu văn hóa phương Đông","Từ bỏ hoàn toàn văn hóa dân tộc","Người tiếp thu tinh hoa văn hóa Đông - Tây trên lập trường khoa học, cách mạng, có chọn lọc."],
+["~47","Phẩm chất nào trong nhân tố chủ quan giúp Hồ Chí Minh vượt qua thử thách khi hoạt động cách mạng?","Ý chí kiên cường, lý tưởng cao đẹp, bản lĩnh độc lập, tự chủ","Sự do dự và phụ thuộc","Tính bảo thủ, ngại thay đổi","Thái độ thỏa hiệp với thực dân","Hồ Chí Minh có bản lĩnh, ý chí kiên định, lòng yêu nước sâu sắc, niềm tin vào nhân dân."],
+["~52","Trong thời kỳ 1911-1920, Nguyễn Ái Quốc đã làm gì để tìm đường cứu nước?","Lao động, học tập, khảo sát thực tiễn ở nhiều nước và tham gia phong trào cách mạng","Chỉ học lý thuyết tại thư viện","Ở một nơi cố định và chờ cơ hội","Trở về nước lãnh đạo khởi nghĩa ngay","Người đi qua nhiều châu lục, vừa lao động vừa nghiên cứu thực tiễn và tham gia đấu tranh."],
+["~55","Tác phẩm “Bản án chế độ thực dân Pháp” (1925) có giá trị gì?","Tố cáo tội ác của chủ nghĩa thực dân, thức tỉnh các dân tộc thuộc địa","Ca ngợi chính sách cai trị của thực dân","Chỉ nghiên cứu lịch sử tự nhiên","Kêu gọi hợp tác với chủ nghĩa đế quốc","Tác phẩm vạch trần bản chất áp bức, bóc lột của thực dân Pháp và kêu gọi đấu tranh."],
+["~55","Hội Việt Nam Cách mạng Thanh niên (1925) do Nguyễn Ái Quốc thành lập nhằm mục đích gì?","Tổ chức và truyền bá chủ nghĩa Mác - Lênin vào phong trào cách mạng Việt Nam","Thành lập một tổ chức kinh doanh","Hoạt động từ thiện xã hội đơn thuần","Tập hợp địa chủ chống Pháp","Hội được lập để truyền bá lý luận cách mạng, đào tạo cán bộ cho cách mạng Việt Nam."],
+["~56","Cương lĩnh chính trị đầu tiên của Đảng (1930) xác định nhiệm vụ chiến lược nào?","Đánh đổ đế quốc Pháp và phong kiến, làm cho nước Nam hoàn toàn độc lập","Duy trì chế độ thuộc địa nửa phong kiến","Ưu tiên phát triển tư bản thương nghiệp","Liên minh với thực dân để chống phong kiến","Cương lĩnh xác định nhiệm vụ đánh đổ đế quốc, phong kiến, giành độc lập và ruộng đất cho dân cày."],
+["~57","Trong giai đoạn 1930-1941, thử thách lớn đối với Hồ Chí Minh là gì?","Quan điểm đúng của Người từng bị hiểu sai, bị chỉ trích trong bối cảnh khuynh hướng tả khuynh","Người không gặp khó khăn nào","Cách mạng Việt Nam đã thắng lợi hoàn toàn","Người được toàn bộ quốc tế ủng hộ ngay lập tức","Giai đoạn này Hồ Chí Minh bị hiểu lầm, phải vượt qua thử thách nhưng vẫn kiên trì con đường đúng."],
+["~61","Hồ Chí Minh về nước năm 1941 nhằm mục đích gì?","Trực tiếp lãnh đạo cách mạng Việt Nam, chuẩn bị khởi nghĩa giành chính quyền","Nghỉ ngơi sau thời gian hoạt động ở nước ngoài","Chỉ làm công tác nghiên cứu học thuật","Thành lập chính phủ lưu vong","Sau 30 năm hoạt động ở nước ngoài, Người về nước để trực tiếp lãnh đạo cách mạng."],
+["~66","Mặt trận Việt Minh được thành lập năm 1941 nhằm mục đích gì?","Đoàn kết toàn dân tộc để chống phát xít Nhật và thực dân Pháp, giành độc lập","Tổ chức phong trào văn hóa","Lập nhóm kinh tế hợp tác","Chỉ tập hợp công nhân nhà máy","Việt Minh là mặt trận dân tộc thống nhất nhằm tập hợp rộng rãi lực lượng cứu nước."],
+["~61","Tư tưởng Hồ Chí Minh trong Cách mạng Tháng Tám 1945 thể hiện rõ nhất ở điểm nào?","Chớp thời cơ, lãnh đạo toàn dân nổi dậy giành chính quyền","Trì hoãn đấu tranh chờ viện trợ","Chỉ đấu tranh nghị trường","Từ bỏ đấu tranh vũ trang và chính trị","Người nhấn mạnh thời cơ ngàn năm có một, lãnh đạo nhân dân tổng khởi nghĩa giành chính quyền."],
+["~63","Sau năm 1945, Hồ Chí Minh lãnh đạo nhiệm vụ gì ở miền Bắc?","Xây dựng chủ nghĩa xã hội ở miền Bắc làm hậu phương cho cách mạng cả nước","Khôi phục chế độ phong kiến","Từ bỏ kháng chiến chống Mỹ","Giải tán hệ thống chính quyền cách mạng","Từ 1954, miền Bắc quá độ lên CNXH, trở thành hậu phương cho miền Nam."],
+["~64","Tư tưởng Hồ Chí Minh trong kháng chiến chống Mỹ thể hiện quyết tâm nào?","Kiên quyết đánh thắng giặc Mỹ xâm lược, không có gì quý hơn độc lập tự do","Chấp nhận chia cắt đất nước vĩnh viễn","Nhượng bộ mọi yêu sách của đế quốc","Từ bỏ mục tiêu thống nhất đất nước","Người khẳng định quyết tâm chiến đấu đến thắng lợi hoàn toàn, giải phóng miền Nam, thống nhất Tổ quốc."],
+["~66","Một giá trị của tư tưởng Hồ Chí Minh đối với xây dựng Đảng hiện nay là gì?","Định hướng xây dựng Đảng trong sạch, vững mạnh, gắn với nhân dân","Cho phép Đảng đứng trên nhân dân","Làm giảm vai trò đạo đức trong Đảng","Xem nhẹ công tác cán bộ","Tư tưởng Hồ Chí Minh chỉ rõ Đảng phải trong sạch, vững mạnh, là đạo đức, là văn minh."],
+["~68","Tư tưởng Hồ Chí Minh góp phần phát triển chủ nghĩa Mác - Lênin ở điểm nào?","Bổ sung, phát triển lý luận về cách mạng giải phóng dân tộc trong thời đại mới","Phủ nhận chủ nghĩa Mác - Lênin","Đưa cách mạng thuộc địa trở lại con đường phong kiến","Tách cách mạng thuộc địa khỏi cách mạng vô sản","Hồ Chí Minh sáng tạo khi vận dụng Mác - Lênin vào điều kiện thuộc địa như Việt Nam."],
+["~68","Vì sao tư tưởng Hồ Chí Minh có sức sống lâu bền?","Vì nó xuất phát từ thực tiễn, đáp ứng yêu cầu của dân tộc và thời đại, được thực tiễn kiểm nghiệm","Vì nó chỉ phù hợp một giai đoạn","Vì nó không cần vận dụng vào thực tiễn","Vì nó tách rời lợi ích nhân dân","Tư tưởng Hồ Chí Minh gắn với thực tiễn cách mạng Việt Nam và được thực tiễn chứng minh là đúng đắn."],
+["~47","Khả năng tư duy độc lập, tự chủ, sáng tạo của Hồ Chí Minh thể hiện như thế nào?","Biết tiếp thu tinh hoa nhân loại nhưng không giáo điều, vận dụng sáng tạo vào Việt Nam","Sao chép máy móc mọi học thuyết","Phủ nhận mọi kinh nghiệm nhân loại","Chỉ dựa vào cảm tính","Hồ Chí Minh tiếp thu có chọn lọc và vận dụng sáng tạo, không rập khuôn."],
+["~50","Thực tiễn Việt Nam cuối XIX đầu XX đặt ra yêu cầu cấp bách gì?","Phải tìm ra con đường cứu nước mới giải phóng dân tộc","Phải duy trì nguyên trạng xã hội cũ","Phải củng cố chế độ thực dân","Phải từ bỏ tinh thần yêu nước","Khi các con đường cũ thất bại, cần con đường cứu nước mới có khả năng giải phóng dân tộc."],
+["35","Theo giáo trình, nguyên nhân trực tiếp khiến các phong trào yêu nước theo khuynh hướng dân chủ tư sản đầu thế kỷ XX thất bại là gì?","Tổ chức và người lãnh đạo chưa có đường lối, phương pháp cách mạng đúng đắn","Nhân dân không còn tinh thần yêu nước","Giai cấp tư sản Việt Nam đã quá lớn mạnh","Không có sĩ phu yêu nước nào đứng ra lãnh đạo","Nguyên nhân sâu xa là giai cấp tư sản còn non yếu; nguyên nhân trực tiếp là thiếu đường lối và phương pháp đúng."],
+["~61","Nội dung cốt lõi của Tuyên ngôn Độc lập 1945 là gì?","Khẳng định quyền độc lập, tự do của dân tộc Việt Nam và khai sinh nước Việt Nam Dân chủ Cộng hòa","Tuyên bố tiếp tục lệ thuộc Pháp","Chỉ nói về cải cách thuế","Chỉ tuyên bố thành lập một đảng mới","Tuyên ngôn Độc lập khẳng định quyền độc lập của dân tộc và quyền tự do của nhân dân."],
+["~62","Trong kháng chiến chống Pháp, tư tưởng Hồ Chí Minh về kháng chiến được thể hiện qua khẩu hiệu nào?","Toàn dân, toàn diện, lâu dài, tự lực cánh sinh","Nhanh thắng nhanh thua","Chỉ dựa vào viện trợ","Đầu hàng để giữ lực lượng","Đường lối kháng chiến toàn dân, toàn diện, lâu dài, tự lực cánh sinh dựa trên tư tưởng của Người."],
+["~66","Giá trị tư tưởng Hồ Chí Minh đối với văn hóa, đạo đức hiện nay là gì?","Định hướng xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc và đạo đức cách mạng","Xem nhẹ vai trò đạo đức","Bỏ qua bản sắc dân tộc","Tách văn hóa khỏi đời sống xã hội","Tư tưởng Hồ Chí Minh là nền tảng cho xây dựng văn hóa, đạo đức, con người Việt Nam hiện nay."],
+["~53","Hoạt động của Nguyễn Ái Quốc tại Pháp (1919) có ý nghĩa gì?","Gửi Yêu sách của nhân dân An Nam, bước đầu đấu tranh cho quyền dân tộc bằng hình thức mới","Kêu gọi đầu hàng thực dân","Thành lập chính quyền ở hải ngoại","Chỉ hoạt động văn hóa nghệ thuật","Việc gửi Yêu sách là bước chuyển từ đấu tranh tự phát sang hình thức đấu tranh mới có tiếng nói quốc tế."]
+]}

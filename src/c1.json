@@ -1,454 +1,52 @@
-{
-  "mcq": [
-    [
-      "2-3",
-      "Theo Đại hội XI của Đảng (2011), tư tưởng Hồ Chí Minh là gì?",
-      "Một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam",
-      "Một hệ tư tưởng triết học tổng quát về quy luật phát triển của tự nhiên và xã hội",
-      "Một học thuyết kinh tế về con đường công nghiệp hóa, hiện đại hóa đất nước",
-      "Một cương lĩnh hành động trước mắt của Đảng Cộng sản Việt Nam trong giai đoạn mới",
-      "Đại hội XI nêu: tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam."
-    ],
-    [
-      "2-3",
-      "Giá trị cốt lõi được nêu trong nội hàm tư tưởng Hồ Chí Minh là gì?",
-      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-      "Phát triển kinh tế thị trường định hướng tư bản chủ nghĩa",
-      "Mở rộng hợp tác quốc tế thay cho mục tiêu độc lập dân tộc",
-      "Xây dựng nhà nước phong kiến tập quyền hiện đại",
-      "Tư tưởng Hồ Chí Minh xác định mục tiêu và con đường: độc lập dân tộc gắn liền với chủ nghĩa xã hội."
-    ],
-    [
-      "3",
-      "Theo khái niệm của Đại hội XI, cơ sở lý luận quan trọng nhất hình thành tư tưởng Hồ Chí Minh là gì?",
-      "Chủ nghĩa Mác - Lênin",
-      "Chủ nghĩa thực dụng phương Tây",
-      "Chủ nghĩa duy tâm khách quan",
-      "Học thuyết Tam dân của Tôn Trung Sơn",
-      "Khái niệm nêu rõ: cơ sở hình thành tư tưởng Hồ Chí Minh là chủ nghĩa Mác - Lênin, đồng thời kế thừa truyền thống dân tộc và tinh hoa văn hóa nhân loại."
-    ],
-    [
-      "3",
-      "Theo khái niệm tư tưởng Hồ Chí Minh, nguồn gốc nào sau đây cũng góp phần hình thành tư tưởng Hồ Chí Minh?",
-      "Các giá trị truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại",
-      "Chỉ truyền thống văn hóa phong kiến phương Đông",
-      "Chỉ kinh nghiệm cách mạng của các nước tư bản phát triển",
-      "Chỉ tư tưởng tôn giáo truyền thống của một vùng địa phương",
-      "Tư tưởng Hồ Chí Minh bắt nguồn từ chủ nghĩa Mác - Lênin, kế thừa truyền thống tốt đẹp của dân tộc và tiếp thu tinh hoa văn hóa nhân loại."
-    ],
-    [
-      "4",
-      "Văn kiện nào được coi là thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh ngay khi Đảng ra đời?",
-      "Cương lĩnh chính trị đầu tiên của Đảng",
-      "Hiến pháp năm 1946",
-      "Luận cương chính trị tháng 10/1930",
-      "Điều lệ Đảng năm 2011",
-      "Ngay khi ra đời, Đảng đã thông qua Cương lĩnh chính trị đầu tiên; văn kiện này thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "4-5",
-      "Đại hội nào của Đảng (2/1951) khẳng định: “Đường lối chính trị, nền nếp làm việc và đạo đức cách mạng của Đảng ta... là đường lối, tác phong và đạo đức Hồ Chủ tịch”?",
-      "Đại hội II của Đảng",
-      "Đại hội I của Đảng",
-      "Đại hội VI của Đảng",
-      "Đại hội VII của Đảng",
-      "Đại hội II (2/1951) nêu rõ toàn Đảng phải học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch."
-    ],
-    [
-      "5-6",
-      "Đại hội VII của Đảng (1991) có đóng góp nổi bật nào đối với việc khẳng định tư tưởng Hồ Chí Minh?",
-      "Khẳng định Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động",
-      "Lần đầu tiên nêu tên Đảng Cộng sản Việt Nam trong văn kiện chính thức",
-      "Quyết định đổi tên nước thành Cộng hòa xã hội chủ nghĩa Việt Nam",
-      "Thông qua Cương lĩnh chính trị đầu tiên của cách mạng Việt Nam",
-      "Đại hội VII (1991) khẳng định: Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động."
-    ],
-    [
-      "6-7",
-      "Văn bản pháp lý nào đã ghi nhận việc lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng?",
-      "Cương lĩnh 1991 (bổ sung, phát triển 2011) và Hiến pháp 1992 (sửa đổi, bổ sung 2013)",
-      "Chỉ thị Hồ Chí Minh năm 1948 và Sắc lệnh năm 1945",
-      "Hiệp định Genève năm 1954 và Hiến pháp năm 1959",
-      "Cương lĩnh chính trị đầu tiên năm 1930 và Luận cương tháng 10/1930",
-      "Đại hội VII cho biết việc này được ghi nhận trong Cương lĩnh 1991 (bổ sung 2011) và Hiến pháp 1992 (sửa đổi, bổ sung 2013)."
-    ],
-    [
-      "7",
-      "Đại hội IX của Đảng (2001) bổ sung nhận thức nào về tư tưởng Hồ Chí Minh?",
-      "Nêu rõ tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc... kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại",
-      "Khẳng định tư tưởng Hồ Chí Minh chỉ là kinh nghiệm thực tiễn, không phải hệ thống quan điểm",
-      "Chỉ nhấn mạnh yếu tố truyền thống dân tộc, bỏ qua chủ nghĩa Mác - Lênin",
-      "Khẳng định tư tưởng Hồ Chí Minh chỉ áp dụng cho giai đoạn kháng chiến",
-      "Đại hội IX (2001) nêu khái niệm đầy đủ hơn về tư tưởng Hồ Chí Minh, nhấn mạnh sự kế thừa truyền thống dân tộc và tinh hoa văn hóa nhân loại."
-    ],
-    [
-      "8",
-      "Đại hội XIII của Đảng (2021) nêu quan điểm chỉ đạo nào liên quan đến tư tưởng Hồ Chí Minh?",
-      "Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh",
-      "Thay thế chủ nghĩa Mác - Lênin bằng các học thuyết hiện đại khác",
-      "Chỉ học tập tư tưởng Hồ Chí Minh trong lĩnh vực văn hóa",
-      "Xem tư tưởng Hồ Chí Minh là tài liệu lịch sử, không còn giá trị chỉ đạo",
-      "Đại hội XIII khẳng định: “Kiên định và vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh”."
-    ],
-    [
-      "9",
-      "UNESCO ra Nghị quyết 24C/18.6.5 (1987) tôn vinh Hồ Chí Minh là gì?",
-      "Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam",
-      "Nhà kinh tế học xuất sắc của châu Á thế kỷ XX",
-      "Lãnh tụ quân sự của phong trào không liên kết thế giới",
-      "Nhà khoa học tự nhiên tiêu biểu của các nước thuộc địa",
-      "UNESCO ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam."
-    ],
-    [
-      "9-10",
-      "Đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh là gì?",
-      "Toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người và quá trình vận động, hiện thực hóa các quan điểm đó",
-      "Chỉ các sự kiện tiểu sử của Hồ Chí Minh trước năm 1930",
-      "Chỉ những bài thơ và tác phẩm văn học của Hồ Chí Minh",
-      "Chỉ lịch sử phong trào công nhân quốc tế thế kỷ XIX",
-      "Đối tượng nghiên cứu gồm hệ thống quan điểm của Hồ Chí Minh trong di sản của Người và quá trình hiện thực hóa hệ thống quan điểm đó trong thực tiễn."
-    ],
-    [
-      "10-11",
-      "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh là gì?",
-      "Thế giới quan và phương pháp luận của chủ nghĩa Mác - Lênin",
-      "Phương pháp quan sát thực nghiệm của khoa học tự nhiên",
-      "Phương pháp suy diễn thuần túy của triết học duy tâm",
-      "Phương pháp kinh nghiệm chủ nghĩa tách rời lý luận",
-      "Phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh dựa trên thế giới quan, phương pháp luận của chủ nghĩa Mác - Lênin."
-    ],
-    [
-      "11",
-      "Nguyên tắc “thống nhất tính đảng và tính khoa học” trong nghiên cứu tư tưởng Hồ Chí Minh có nghĩa là gì?",
-      "Đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin và quan điểm của Đảng, đồng thời bảo đảm tính khách quan, khoa học",
-      "Chỉ cần tính đảng mà không cần cơ sở khoa học",
-      "Chỉ cần thu thập sự kiện mà không cần quan điểm lập trường",
-      "Thay thế quan điểm Đảng bằng cảm tính cá nhân",
-      "Nguyên tắc này yêu cầu đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin, quan điểm của Đảng và bảo đảm tính khách quan, khoa học."
-    ],
-    [
-      "11-12",
-      "Nguyên tắc “thống nhất lý luận và thực tiễn” đòi hỏi điều gì?",
-      "Nghiên cứu tư tưởng Hồ Chí Minh phải gắn với thực tiễn cách mạng Việt Nam và thực tiễn học tập, rèn luyện",
-      "Chỉ học lý luận chung, không cần gắn với thực tiễn",
-      "Chỉ chú ý kinh nghiệm thực tiễn, bỏ qua lý luận",
-      "Chờ thực tiễn tự vận động, không cần lý luận chỉ đạo",
-      "Phải thống nhất lý luận và thực tiễn: gắn học tập tư tưởng Hồ Chí Minh với thực tiễn cách mạng và thực tiễn của bản thân."
-    ],
-    [
-      "13",
-      "Quan điểm “lịch sử - cụ thể” trong nghiên cứu tư tưởng Hồ Chí Minh yêu cầu gì?",
-      "Xem xét sự vật, hiện tượng trong bối cảnh lịch sử cụ thể, đúng hoàn cảnh, thời gian, không gian",
-      "Áp dụng một công thức chung cho mọi giai đoạn lịch sử",
-      "Chỉ đánh giá sự kiện theo cảm xúc của người nghiên cứu",
-      "Tách sự kiện khỏi hoàn cảnh lịch sử để so sánh tùy tiện",
-      "Quan điểm lịch sử - cụ thể đòi hỏi xem xét sự vật, hiện tượng gắn với điều kiện lịch sử, hoàn cảnh cụ thể."
-    ],
-    [
-      "13-14",
-      "Quan điểm “toàn diện và hệ thống” khi nghiên cứu tư tưởng Hồ Chí Minh nghĩa là gì?",
-      "Phải thấy sự gắn kết các quan điểm của Hồ Chí Minh quanh hạt nhân cốt lõi là độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-      "Chỉ cần nghiên cứu một vài câu nói nổi tiếng của Hồ Chí Minh",
-      "Chỉ nghiên cứu riêng lĩnh vực quân sự, bỏ qua các lĩnh vực khác",
-      "Tách từng quan điểm khỏi mối liên hệ chung của hệ thống",
-      "Tư tưởng Hồ Chí Minh là hệ thống toàn diện; nghiên cứu phải thấy mối liên hệ các yếu tố quanh hạt nhân độc lập dân tộc gắn với CNXH."
-    ],
-    [
-      "14-15",
-      "Quan điểm “kế thừa và phát triển” trong nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi gì?",
-      "Kế thừa, vận dụng và phát triển sáng tạo tư tưởng Hồ Chí Minh trong điều kiện lịch sử mới",
-      "Giữ nguyên mọi nhận định cụ thể mà không xét điều kiện mới",
-      "Phủ nhận toàn bộ giá trị của tư tưởng Hồ Chí Minh",
-      "Chỉ kế thừa hình thức, bỏ qua nội dung tư tưởng",
-      "Quan điểm kế thừa và phát triển yêu cầu vận dụng sáng tạo tư tưởng Hồ Chí Minh trong bối cảnh mới, không tuyệt đối hóa hay phủ nhận."
-    ],
-    [
-      "15-16",
-      "Một phương pháp cụ thể quan trọng khi nghiên cứu tư tưởng Hồ Chí Minh là gì?",
-      "Kết hợp phương pháp logic với phương pháp lịch sử",
-      "Chỉ dùng phương pháp thống kê định lượng",
-      "Chỉ dùng phương pháp so sánh văn học",
-      "Chỉ dùng phương pháp thực nghiệm phòng thí nghiệm",
-      "Giáo trình nêu phương pháp logic, phương pháp lịch sử và sự kết hợp hai phương pháp này trong nghiên cứu tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "16-17",
-      "Vì sao phải kết hợp nghiên cứu tác phẩm của Hồ Chí Minh với nghiên cứu hoạt động thực tiễn của Người?",
-      "Vì tư tưởng Hồ Chí Minh thể hiện cả trong văn bản và trong thực tiễn hoạt động cách mạng, đời sống hằng ngày của Người",
-      "Vì các tác phẩm của Hồ Chí Minh đều không có giá trị lý luận",
-      "Vì chỉ thực tiễn mới quan trọng, văn bản không cần nghiên cứu",
-      "Vì hoạt động thực tiễn của Người tách rời hoàn toàn với tư tưởng",
-      "Di sản của Hồ Chí Minh gồm cả tác phẩm và toàn bộ cuộc đời hoạt động; nhiều nội dung tư tưởng thể hiện trong thực tiễn chỉ đạo."
-    ],
-    [
-      "18-19",
-      "Một ý nghĩa của việc học tập môn Tư tưởng Hồ Chí Minh là gì?",
-      "Góp phần nâng cao năng lực tư duy lý luận về cách mạng Việt Nam",
-      "Thay thế hoàn toàn việc học các môn khoa học tự nhiên",
-      "Chỉ nhằm ghi nhớ niên biểu cuộc đời Hồ Chí Minh",
-      "Chỉ phục vụ việc nghiên cứu văn học nghệ thuật",
-      "Môn học góp phần trang bị tri thức khoa học về hệ thống quan điểm của Hồ Chí Minh, nâng cao năng lực tư duy lý luận."
-    ],
-    [
-      "19-20",
-      "Học tập môn Tư tưởng Hồ Chí Minh góp phần bồi dưỡng phẩm chất nào cho sinh viên?",
-      "Đạo đức cách mạng, tình yêu nước, niềm tin khoa học gắn với rèn luyện bản thân",
-      "Thói quen làm việc tách rời lợi ích tập thể",
-      "Quan điểm coi nhẹ trách nhiệm công dân",
-      "Thái độ thờ ơ với mục tiêu độc lập dân tộc và chủ nghĩa xã hội",
-      "Môn học giúp giáo dục đạo đức cách mạng, củng cố niềm tin khoa học, bồi dưỡng lòng yêu nước và trách nhiệm công dân."
-    ],
-    [
-      "20-21",
-      "Theo Hồ Chí Minh, phong cách tư duy, làm việc, ứng xử được môn học Tư tưởng Hồ Chí Minh gợi ý rèn luyện theo phương châm nào?",
-      "Dĩ bất biến, ứng vạn biến",
-      "Cố định mọi cách làm, không điều chỉnh trước hoàn cảnh",
-      "Tùy cơ ứng biến, bỏ qua nguyên tắc",
-      "Chỉ làm theo kinh nghiệm cá nhân, không cần học tập",
-      "Giáo trình nêu người học có thể vận dụng xây dựng phong cách phù hợp với phương châm của Hồ Chí Minh: Dĩ bất biến, ứng vạn biến."
-    ],
-    [
-      "21",
-      "Một trong những ý nghĩa thực tiễn của việc học tập môn Tư tưởng Hồ Chí Minh đối với sinh viên là gì?",
-      "Góp phần củng cố lập trường, quan điểm cách mạng và biết vận dụng vào giải quyết vấn đề trong cuộc sống",
-      "Chỉ giúp sinh viên thuộc lòng các khẩu hiệu",
-      "Chỉ dùng để đối phó với bài kiểm tra",
-      "Chỉ có ý nghĩa với người làm công tác lịch sử",
-      "Môn học giúp củng cố lập trường, quan điểm cách mạng, kiên định mục tiêu độc lập dân tộc và CNXH, vận dụng tư tưởng Hồ Chí Minh vào thực tiễn."
-    ],
-    [
-      "2",
-      "Đối tượng của môn học Tư tưởng Hồ Chí Minh không bao gồm nội dung nào sau đây?",
-      "Quy trình sản xuất công nghiệp vi mô trong doanh nghiệp",
-      "Hệ thống quan điểm toàn diện của Hồ Chí Minh về cách mạng Việt Nam",
-      "Quá trình vận động và phát triển tư tưởng Hồ Chí Minh trong thực tiễn",
-      "Sự hiện thực hóa hệ thống quan điểm của Hồ Chí Minh trong cách mạng Việt Nam",
-      "Đối tượng nghiên cứu là hệ thống quan điểm của Hồ Chí Minh và quá trình vận động, hiện thực hóa trong thực tiễn; không phải quản trị sản xuất vi mô."
-    ],
-    [
-      "3",
-      "Nội dung nào thể hiện đóng góp của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam?",
-      "Xác định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-      "Xác định mục tiêu thuộc địa hóa trở lại cho đất nước",
-      "Khẳng định con đường phát triển phong kiến là duy nhất",
-      "Đề cao sự lệ thuộc hoàn toàn vào các cường quốc",
-      "Tư tưởng Hồ Chí Minh xác định mục tiêu và con đường phát triển đúng đắn: độc lập dân tộc gắn liền với CNXH."
-    ],
-    [
-      "4",
-      "Theo giáo trình, Đại hội II của Đảng (2/1951) đã nêu điều gì về việc học tập Hồ Chí Minh?",
-      "Toàn Đảng hãy ra sức học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch",
-      "Toàn Đảng tạm dừng học tập lý luận để tập trung sản xuất",
-      "Chỉ cán bộ cao cấp mới cần học tập Hồ Chí Minh",
-      "Việc học tập tư tưởng Hồ Chí Minh chỉ tiến hành ở miền Nam",
-      "Đại hội II khẳng định việc học tập đường lối, tác phong, đạo đức Hồ Chủ tịch là điều kiện tiên quyết làm cho Đảng mạnh."
-    ],
-    [
-      "5",
-      "Ban Chấp hành Trung ương Đảng đã tôn vinh Hồ Chí Minh là gì?",
-      "Anh hùng dân tộc vĩ đại",
-      "Nhà cải cách kinh tế lỗi lạc",
-      "Nhà quân sự phong kiến tiêu biểu",
-      "Nhà thơ lãng mạn duy nhất của dân tộc",
-      "Sau khi Hồ Chí Minh qua đời (1969), Ban Chấp hành Trung ương Đảng tôn vinh Người là Anh hùng dân tộc vĩ đại."
-    ],
-    [
-      "6",
-      "Đại hội VI của Đảng (1986) nhấn mạnh điều gì liên quan đến tư tưởng Hồ Chí Minh?",
-      "Đảng phải kế thừa di sản quý báu về tư tưởng và lý luận cách mạng của Chủ tịch Hồ Chí Minh",
-      "Đảng phải tạm gác tư tưởng Hồ Chí Minh để đổi mới",
-      "Đảng chỉ kế thừa các tác phẩm văn học của Hồ Chí Minh",
-      "Đảng coi tư tưởng Hồ Chí Minh chỉ là di sản văn hóa",
-      "Đại hội VI nêu rõ phải nắm vững chủ nghĩa Mác - Lênin, kế thừa di sản quý báu về tư tưởng và lý luận cách mạng của Chủ tịch Hồ Chí Minh."
-    ],
-    [
-      "8",
-      "Đại hội đại biểu toàn quốc lần thứ IX của Đảng diễn ra vào thời gian nào?",
-      "Tháng 4/2001",
-      "Tháng 2/1930",
-      "Tháng 9/1945",
-      "Tháng 12/1986",
-      "Đại hội IX diễn ra tháng 4/2001 và nêu nhận thức đầy đủ hơn về tư tưởng Hồ Chí Minh."
-    ],
-    [
-      "8",
-      "Đại hội X của Đảng (2006) khẳng định tư tưởng Hồ Chí Minh có vai trò gì?",
-      "Mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam",
-      "Chỉ là tài liệu tham khảo cho công tác văn hóa",
-      "Chỉ có giá trị trong thời kỳ kháng chiến chống Pháp",
-      "Chỉ áp dụng cho công tác đối ngoại",
-      "Đại hội X khẳng định tư tưởng Hồ Chí Minh cùng với chủ nghĩa Mác - Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động."
-    ],
-    [
-      "9",
-      "Nghị quyết UNESCO vinh danh Hồ Chí Minh được thông qua tại khóa họp Đại Hội đồng lần thứ mấy?",
-      "Khóa 24 (năm 1987)",
-      "Khóa 10 (năm 1957)",
-      "Khóa 30 (năm 1999)",
-      "Khóa 40 (năm 2019)",
-      "UNESCO thông qua Nghị quyết 24C/18.6.5 tại khóa họp Đại Hội đồng lần thứ 24 (1987)."
-    ],
-    [
-      "10",
-      "Vì sao khi nghiên cứu tư tưởng Hồ Chí Minh cần gắn với bối cảnh lịch sử cụ thể?",
-      "Vì tư tưởng Hồ Chí Minh hình thành và phát triển gắn với những điều kiện lịch sử cụ thể của Việt Nam và thế giới",
-      "Vì tư tưởng Hồ Chí Minh không có tính hệ thống",
-      "Vì chỉ bối cảnh lịch sử mới quan trọng hơn nội dung tư tưởng",
-      "Vì có thể áp dụng máy móc mọi luận điểm vào mọi thời kỳ",
-      "Nguyên tắc lịch sử - cụ thể yêu cầu gắn tư tưởng với hoàn cảnh lịch sử để hiểu đúng và vận dụng đúng."
-    ],
-    [
-      "11",
-      "Nguyên tắc thống nhất tính đảng và tính khoa học yêu cầu người nghiên cứu điều gì?",
-      "Vừa đứng vững lập trường giai cấp công nhân, vừa bảo đảm khách quan khoa học",
-      "Phải lựa chọn tính đảng hoặc tính khoa học",
-      "Chỉ cần cảm tính chính trị",
-      "Chỉ cần dẫn chứng mà không cần quan điểm",
-      "Nghiên cứu tư tưởng Hồ Chí Minh phải kết hợp lập trường, quan điểm cách mạng với tính khách quan, khoa học."
-    ],
-    [
-      "12",
-      "Theo Hồ Chí Minh, lý luận có vai trò như thế nào?",
-      "Lý luận như cái kim chỉ nam, chỉ phương hướng cho thực tế",
-      "Lý luận chỉ để trang trí bài nói",
-      "Lý luận tách rời hoàn toàn thực tiễn",
-      "Lý luận thay thế hoàn toàn thực tiễn",
-      "Hồ Chí Minh nói không có lý luận thì lúng túng như nhắm mắt mà đi; lý luận soi đường cho thực hành."
-    ],
-    [
-      "12",
-      "Theo Hồ Chí Minh, bệnh “lý luận suông” là gì?",
-      "Có lý luận nhưng không đem ra thực hành, không gắn với thực tế",
-      "Có nhiều kinh nghiệm thực tế nhưng chưa học lý luận",
-      "Chỉ nghiên cứu lý luận trong sách giáo khoa",
-      "Chỉ vận dụng lý luận vào thực tiễn",
-      "Hồ Chí Minh phê phán người xem nhiều sách lý luận nhưng không thực hành, coi đó là lý luận suông."
-    ],
-    [
-      "13",
-      "Quan điểm lịch sử - cụ thể trong nghiên cứu tư tưởng Hồ Chí Minh gắn với phương pháp luận của ai?",
-      "V.I. Lênin",
-      "Adam Smith",
-      "Immanuel Kant",
-      "Hegel thuần túy duy tâm",
-      "Giáo trình nêu cần vận dụng quan điểm của V.I. Lênin khi xem xét sự vật, hiện tượng trong mối liên hệ lịch sử căn bản."
-    ],
-    [
-      "14",
-      "Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?",
-      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-      "Phát triển thương mại tự do",
-      "Mở rộng chiến tranh cách mạng",
-      "Xây dựng thể chế phong kiến",
-      "Quan điểm toàn diện và hệ thống chỉ rõ các quan điểm gắn kết quanh hạt nhân cốt lõi là độc lập dân tộc gắn liền với CNXH."
-    ],
-    [
-      "15",
-      "Quan điểm kế thừa và phát triển đòi hỏi người học tư tưởng Hồ Chí Minh phải làm gì?",
-      "Biết kế thừa, vận dụng và phát triển sáng tạo trong điều kiện mới",
-      "Tuyệt đối hóa mọi câu chữ trong mọi hoàn cảnh",
-      "Phủ nhận các giá trị cũ",
-      "Chỉ sao chép nguyên văn mà không vận dụng",
-      "Phải kế thừa và phát triển sáng tạo tư tưởng Hồ Chí Minh trong bối cảnh lịch sử mới."
-    ],
-    [
-      "16",
-      "Phương pháp chuyên ngành, liên ngành được sử dụng khi nghiên cứu tư tưởng Hồ Chí Minh vì sao?",
-      "Vì tư tưởng Hồ Chí Minh thể hiện trên nhiều lĩnh vực như chính trị, triết học, kinh tế, quân sự, văn hóa",
-      "Vì tư tưởng Hồ Chí Minh chỉ là vấn đề văn học",
-      "Vì chỉ một ngành khoa học đủ để giải thích mọi vấn đề",
-      "Vì Hồ Chí Minh chỉ hoạt động trong một lĩnh vực",
-      "Hồ Chí Minh để lại tư tưởng trên nhiều lĩnh vực, nên cần phương pháp chuyên ngành và liên ngành."
-    ],
-    [
-      "17",
-      "Một yêu cầu khi nghiên cứu tư tưởng Hồ Chí Minh là gì?",
-      "Đổi mới và hiện đại hóa các phương pháp nghiên cứu phù hợp với phát triển khoa học",
-      "Chỉ dùng một phương pháp duy nhất cho mọi nội dung",
-      "Loại bỏ phương pháp phân tích và tổng hợp",
-      "Không cần đối chiếu với thực tiễn",
-      "Giáo trình nhấn mạnh cần đổi mới, hiện đại hóa phương pháp nghiên cứu và sử dụng nhiều phương pháp phù hợp."
-    ],
-    [
-      "18",
-      "Học tập tư tưởng Hồ Chí Minh giúp sinh viên kiên định mục tiêu nào?",
-      "Độc lập dân tộc và chủ nghĩa xã hội",
-      "Lợi nhuận cá nhân tối đa",
-      "Chủ nghĩa biệt lập dân tộc",
-      "Phát triển theo mô hình phong kiến",
-      "Môn học góp phần củng cố lập trường, kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội."
-    ],
-    [
-      "20",
-      "Mục tiêu cuối cùng Hồ Chí Minh hướng tới trong Di chúc được nêu ở chương 1 là gì?",
-      "Xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh",
-      "Xây dựng một quốc gia phong kiến hùng mạnh",
-      "Mở rộng lãnh thổ bằng chiến tranh",
-      "Biến Việt Nam thành thuộc địa kiểu mới",
-      "Di chúc nêu mục tiêu xây dựng nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh."
-    ],
-    [
-      "20",
-      "Ý nghĩa tu dưỡng đạo đức khi học môn Tư tưởng Hồ Chí Minh thể hiện ở đâu?",
-      "Chống chủ nghĩa cá nhân, sống có ích cho xã hội, làm điều tốt và tránh điều xấu",
-      "Chỉ trau dồi kỹ năng kiếm tiền",
-      "Chỉ học thuộc các chuẩn mực mà không thực hành",
-      "Chỉ chú trọng lợi ích cá nhân",
-      "Môn học góp phần thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội."
-    ],
-    [
-      "21",
-      "Học tư tưởng Hồ Chí Minh giúp sinh viên xây dựng phong cách nào?",
-      "Phong cách tư duy, diễn đạt, làm việc, ứng xử, sinh hoạt phù hợp hoàn cảnh",
-      "Phong cách làm việc tùy tiện, thiếu nguyên tắc",
-      "Phong cách xa rời quần chúng",
-      "Phong cách nói nhiều làm ít",
-      "Giáo trình nêu ý nghĩa xây dựng phong cách tư duy, diễn đạt, làm việc, ứng xử, sinh hoạt."
-    ],
-    [
-      "10",
-      "Đối tượng nghiên cứu môn học bao gồm cả việc nghiên cứu các bài nói, bài viết, hoạt động cách mạng của Hồ Chí Minh nhằm mục đích gì?",
-      "Làm rõ hệ thống quan điểm toàn diện và sâu sắc của Người về cách mạng Việt Nam",
-      "Chỉ để sưu tầm hiện vật bảo tàng",
-      "Chỉ để đánh giá văn phong văn học",
-      "Chỉ để phục vụ du lịch",
-      "Các bài nói, bài viết, hoạt động của Người là nguồn phản ánh hệ thống quan điểm về cách mạng Việt Nam."
-    ],
-    [
-      "19",
-      "Môn học Tư tưởng Hồ Chí Minh góp phần hình thành cho sinh viên điều gì?",
-      "Năng lực, phương pháp làm việc, niềm tin và tình cảm cách mạng",
-      "Thái độ thờ ơ với các vấn đề xã hội",
-      "Kỹ năng đầu cơ tài chính",
-      "Thói quen học tủ, học đối phó",
-      "Môn học trang bị tri thức, hình thành năng lực, phương pháp làm việc, niềm tin, tình cảm cách mạng."
-    ],
-    [
-      "4",
-      "Vì sao Cương lĩnh chính trị đầu tiên (1930) có ý nghĩa quan trọng trong tư tưởng Hồ Chí Minh?",
-      "Vì nó thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh về cách mạng Việt Nam",
-      "Vì nó chỉ nói về vấn đề văn hóa",
-      "Vì nó thay thế hoàn toàn chủ nghĩa Mác - Lênin",
-      "Vì nó chỉ là văn bản hành chính nội bộ",
-      "Cương lĩnh đầu tiên do Nguyễn Ái Quốc soạn thảo đã nêu các nội dung cơ bản về con đường cách mạng Việt Nam."
-    ],
-    [
-      "5",
-      "Sự kiện nào năm 1969 làm nổi bật vị trí của Hồ Chí Minh trong lịch sử dân tộc?",
-      "Hồ Chí Minh qua đời và được Ban Chấp hành Trung ương Đảng tôn vinh là Anh hùng dân tộc vĩ đại",
-      "Hồ Chí Minh được bầu làm Tổng Bí thư",
-      "Hồ Chí Minh ra đi tìm đường cứu nước",
-      "Hồ Chí Minh sáng lập Mặt trận Việt Minh",
-      "Năm 1969, Chủ tịch Hồ Chí Minh qua đời; Điếu văn của Ban Chấp hành Trung ương Đảng tôn vinh Người là Anh hùng dân tộc vĩ đại."
-    ],
-    [
-      "6",
-      "Khái niệm tư tưởng Hồ Chí Minh được Đại hội nào nêu rõ với nội dung “hệ thống quan điểm toàn diện và sâu sắc…”?",
-      "Đại hội IX (2001) và được bổ sung hoàn thiện qua các Đại hội sau, trong đó Đại hội XI nêu rõ",
-      "Đại hội III (1960)",
-      "Đại hội I (1935)",
-      "Đại hội VI (1986) lần đầu dùng khái niệm này",
-      "Đại hội IX (2001) nêu khái niệm đầy đủ; Đại hội XI (2011) tiếp tục khẳng định và bổ sung hoàn thiện."
-    ]
-  ]
-}
+{"mcq":[
+["~12","Theo Đại hội XI của Đảng (2011), tư tưởng Hồ Chí Minh là gì?","Một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam","Một hệ tư tưởng triết học tổng quát về quy luật phát triển của tự nhiên và xã hội","Một học thuyết kinh tế về con đường công nghiệp hóa, hiện đại hóa đất nước","Một cương lĩnh hành động trước mắt của Đảng Cộng sản Việt Nam trong giai đoạn mới","Đại hội XI nêu: tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam."],
+["~13","Giá trị cốt lõi được nêu trong nội hàm tư tưởng Hồ Chí Minh là gì?","Độc lập dân tộc gắn liền với chủ nghĩa xã hội","Phát triển kinh tế thị trường định hướng tư bản chủ nghĩa","Mở rộng hợp tác quốc tế thay cho mục tiêu độc lập dân tộc","Xây dựng nhà nước phong kiến tập quyền hiện đại","Tư tưởng Hồ Chí Minh xác định mục tiêu và con đường: độc lập dân tộc gắn liền với chủ nghĩa xã hội."],
+["~13","Theo khái niệm của Đại hội XI, cơ sở lý luận quan trọng nhất hình thành tư tưởng Hồ Chí Minh là gì?","Chủ nghĩa Mác - Lênin","Chủ nghĩa thực dụng phương Tây","Chủ nghĩa duy tâm khách quan","Học thuyết Tam dân của Tôn Trung Sơn","Khái niệm nêu rõ: cơ sở hình thành tư tưởng Hồ Chí Minh là chủ nghĩa Mác - Lênin, đồng thời kế thừa truyền thống dân tộc và tinh hoa văn hóa nhân loại."],
+["~13","Theo khái niệm tư tưởng Hồ Chí Minh, nguồn gốc nào sau đây cũng góp phần hình thành tư tưởng Hồ Chí Minh?","Các giá trị truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại","Chỉ truyền thống văn hóa phong kiến phương Đông","Chỉ kinh nghiệm cách mạng của các nước tư bản phát triển","Chỉ tư tưởng tôn giáo truyền thống của một vùng địa phương","Tư tưởng Hồ Chí Minh bắt nguồn từ chủ nghĩa Mác - Lênin, kế thừa truyền thống tốt đẹp của dân tộc và tiếp thu tinh hoa văn hóa nhân loại."],
+["~14","Văn kiện nào được coi là thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh ngay khi Đảng ra đời?","Cương lĩnh chính trị đầu tiên của Đảng","Hiến pháp năm 1946","Luận cương chính trị tháng 10/1930","Điều lệ Đảng năm 2011","Ngay khi ra đời, Đảng đã thông qua Cương lĩnh chính trị đầu tiên; văn kiện này thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh."],
+["~14","Đại hội nào của Đảng (2/1951) khẳng định: “Đường lối chính trị, nền nếp làm việc và đạo đức cách mạng của Đảng ta... là đường lối, tác phong và đạo đức Hồ Chủ tịch”?","Đại hội II của Đảng","Đại hội I của Đảng","Đại hội VI của Đảng","Đại hội VII của Đảng","Đại hội II (2/1951) nêu rõ toàn Đảng phải học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch."],
+["~16","Đại hội VII của Đảng (1991) có đóng góp nổi bật nào đối với việc khẳng định tư tưởng Hồ Chí Minh?","Khẳng định Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động","Lần đầu tiên nêu tên Đảng Cộng sản Việt Nam trong văn kiện chính thức","Quyết định đổi tên nước thành Cộng hòa xã hội chủ nghĩa Việt Nam","Thông qua Cương lĩnh chính trị đầu tiên của cách mạng Việt Nam","Đại hội VII (1991) khẳng định: Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động."],
+["~17","Văn bản pháp lý nào đã ghi nhận việc lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng?","Cương lĩnh 1991 (bổ sung, phát triển 2011) và Hiến pháp 1992 (sửa đổi, bổ sung 2013)","Chỉ thị Hồ Chí Minh năm 1948 và Sắc lệnh năm 1945","Hiệp định Genève năm 1954 và Hiến pháp năm 1959","Cương lĩnh chính trị đầu tiên năm 1930 và Luận cương tháng 10/1930","Đại hội VII cho biết việc này được ghi nhận trong Cương lĩnh 1991 (bổ sung 2011) và Hiến pháp 1992 (sửa đổi, bổ sung 2013)."],
+["~17","Đại hội IX của Đảng (2001) bổ sung nhận thức nào về tư tưởng Hồ Chí Minh?","Nêu rõ tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc... kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại","Khẳng định tư tưởng Hồ Chí Minh chỉ là kinh nghiệm thực tiễn, không phải hệ thống quan điểm","Chỉ nhấn mạnh yếu tố truyền thống dân tộc, bỏ qua chủ nghĩa Mác - Lênin","Khẳng định tư tưởng Hồ Chí Minh chỉ áp dụng cho giai đoạn kháng chiến","Đại hội IX (2001) nêu khái niệm đầy đủ hơn về tư tưởng Hồ Chí Minh, nhấn mạnh sự kế thừa truyền thống dân tộc và tinh hoa văn hóa nhân loại."],
+["~18","Đại hội XIII của Đảng (2021) nêu quan điểm chỉ đạo nào liên quan đến tư tưởng Hồ Chí Minh?","Kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh","Thay thế chủ nghĩa Mác - Lênin bằng các học thuyết hiện đại khác","Chỉ học tập tư tưởng Hồ Chí Minh trong lĩnh vực văn hóa","Xem tư tưởng Hồ Chí Minh là tài liệu lịch sử, không còn giá trị chỉ đạo","Đại hội XIII khẳng định: “Kiên định và vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh”."],
+["~19","UNESCO ra Nghị quyết 24C/18.6.5 (1987) tôn vinh Hồ Chí Minh là gì?","Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam","Nhà kinh tế học xuất sắc của châu Á thế kỷ XX","Lãnh tụ quân sự của phong trào không liên kết thế giới","Nhà khoa học tự nhiên tiêu biểu của các nước thuộc địa","UNESCO ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam."],
+["~19","Đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh là gì?","Toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người và quá trình vận động, hiện thực hóa các quan điểm đó","Chỉ các sự kiện tiểu sử của Hồ Chí Minh trước năm 1930","Chỉ những bài thơ và tác phẩm văn học của Hồ Chí Minh","Chỉ lịch sử phong trào công nhân quốc tế thế kỷ XIX","Đối tượng nghiên cứu gồm hệ thống quan điểm của Hồ Chí Minh trong di sản của Người và quá trình hiện thực hóa hệ thống quan điểm đó trong thực tiễn."],
+["~20","Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh là gì?","Thế giới quan và phương pháp luận của chủ nghĩa Mác - Lênin","Phương pháp quan sát thực nghiệm của khoa học tự nhiên","Phương pháp suy diễn thuần túy của triết học duy tâm","Phương pháp kinh nghiệm chủ nghĩa tách rời lý luận","Phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh dựa trên thế giới quan, phương pháp luận của chủ nghĩa Mác - Lênin."],
+["~21","Nguyên tắc “thống nhất tính đảng và tính khoa học” trong nghiên cứu tư tưởng Hồ Chí Minh có nghĩa là gì?","Đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin và quan điểm của Đảng, đồng thời bảo đảm tính khách quan, khoa học","Chỉ cần tính đảng mà không cần cơ sở khoa học","Chỉ cần thu thập sự kiện mà không cần quan điểm lập trường","Thay thế quan điểm Đảng bằng cảm tính cá nhân","Nguyên tắc này yêu cầu đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin, quan điểm của Đảng và bảo đảm tính khách quan, khoa học."],
+["~21","Nguyên tắc “thống nhất lý luận và thực tiễn” đòi hỏi điều gì?","Nghiên cứu tư tưởng Hồ Chí Minh phải gắn với thực tiễn cách mạng Việt Nam và thực tiễn học tập, rèn luyện","Chỉ học lý luận chung, không cần gắn với thực tiễn","Chỉ chú ý kinh nghiệm thực tiễn, bỏ qua lý luận","Chờ thực tiễn tự vận động, không cần lý luận chỉ đạo","Phải thống nhất lý luận và thực tiễn: gắn học tập tư tưởng Hồ Chí Minh với thực tiễn cách mạng và thực tiễn của bản thân."],
+["~23","Quan điểm “lịch sử - cụ thể” trong nghiên cứu tư tưởng Hồ Chí Minh yêu cầu gì?","Xem xét sự vật, hiện tượng trong bối cảnh lịch sử cụ thể, đúng hoàn cảnh, thời gian, không gian","Áp dụng một công thức chung cho mọi giai đoạn lịch sử","Chỉ đánh giá sự kiện theo cảm xúc của người nghiên cứu","Tách sự kiện khỏi hoàn cảnh lịch sử để so sánh tùy tiện","Quan điểm lịch sử - cụ thể đòi hỏi xem xét sự vật, hiện tượng gắn với điều kiện lịch sử, hoàn cảnh cụ thể."],
+["~23","Quan điểm “toàn diện và hệ thống” khi nghiên cứu tư tưởng Hồ Chí Minh nghĩa là gì?","Phải thấy sự gắn kết các quan điểm của Hồ Chí Minh quanh hạt nhân cốt lõi là độc lập dân tộc gắn liền với chủ nghĩa xã hội","Chỉ cần nghiên cứu một vài câu nói nổi tiếng của Hồ Chí Minh","Chỉ nghiên cứu riêng lĩnh vực quân sự, bỏ qua các lĩnh vực khác","Tách từng quan điểm khỏi mối liên hệ chung của hệ thống","Tư tưởng Hồ Chí Minh là hệ thống toàn diện; nghiên cứu phải thấy mối liên hệ các yếu tố quanh hạt nhân độc lập dân tộc gắn với CNXH."],
+["~25","Quan điểm “kế thừa và phát triển” trong nghiên cứu tư tưởng Hồ Chí Minh đòi hỏi gì?","Kế thừa, vận dụng và phát triển sáng tạo tư tưởng Hồ Chí Minh trong điều kiện lịch sử mới","Giữ nguyên mọi nhận định cụ thể mà không xét điều kiện mới","Phủ nhận toàn bộ giá trị của tư tưởng Hồ Chí Minh","Chỉ kế thừa hình thức, bỏ qua nội dung tư tưởng","Quan điểm kế thừa và phát triển yêu cầu vận dụng sáng tạo tư tưởng Hồ Chí Minh trong bối cảnh mới, không tuyệt đối hóa hay phủ nhận."],
+["~25","Một phương pháp cụ thể quan trọng khi nghiên cứu tư tưởng Hồ Chí Minh là gì?","Kết hợp phương pháp logic với phương pháp lịch sử","Chỉ dùng phương pháp thống kê định lượng","Chỉ dùng phương pháp so sánh văn học","Chỉ dùng phương pháp thực nghiệm phòng thí nghiệm","Giáo trình nêu phương pháp logic, phương pháp lịch sử và sự kết hợp hai phương pháp này trong nghiên cứu tư tưởng Hồ Chí Minh."],
+["~26","Vì sao phải kết hợp nghiên cứu tác phẩm của Hồ Chí Minh với nghiên cứu hoạt động thực tiễn của Người?","Vì tư tưởng Hồ Chí Minh thể hiện cả trong văn bản và trong thực tiễn hoạt động cách mạng, đời sống hằng ngày của Người","Vì các tác phẩm của Hồ Chí Minh đều không có giá trị lý luận","Vì chỉ thực tiễn mới quan trọng, văn bản không cần nghiên cứu","Vì hoạt động thực tiễn của Người tách rời hoàn toàn với tư tưởng","Di sản của Hồ Chí Minh gồm cả tác phẩm và toàn bộ cuộc đời hoạt động; nhiều nội dung tư tưởng thể hiện trong thực tiễn chỉ đạo."],
+["~28","Một ý nghĩa của việc học tập môn Tư tưởng Hồ Chí Minh là gì?","Góp phần nâng cao năng lực tư duy lý luận về cách mạng Việt Nam","Thay thế hoàn toàn việc học các môn khoa học tự nhiên","Chỉ nhằm ghi nhớ niên biểu cuộc đời Hồ Chí Minh","Chỉ phục vụ việc nghiên cứu văn học nghệ thuật","Môn học góp phần trang bị tri thức khoa học về hệ thống quan điểm của Hồ Chí Minh, nâng cao năng lực tư duy lý luận."],
+["~29","Học tập môn Tư tưởng Hồ Chí Minh góp phần bồi dưỡng phẩm chất nào cho sinh viên?","Đạo đức cách mạng, tình yêu nước, niềm tin khoa học gắn với rèn luyện bản thân","Thói quen làm việc tách rời lợi ích tập thể","Quan điểm coi nhẹ trách nhiệm công dân","Thái độ thờ ơ với mục tiêu độc lập dân tộc và chủ nghĩa xã hội","Môn học giúp giáo dục đạo đức cách mạng, củng cố niềm tin khoa học, bồi dưỡng lòng yêu nước và trách nhiệm công dân."],
+["~31","Theo Hồ Chí Minh, phong cách tư duy, làm việc, ứng xử được môn học Tư tưởng Hồ Chí Minh gợi ý rèn luyện theo phương châm nào?","Dĩ bất biến, ứng vạn biến","Cố định mọi cách làm, không điều chỉnh trước hoàn cảnh","Tùy cơ ứng biến, bỏ qua nguyên tắc","Chỉ làm theo kinh nghiệm cá nhân, không cần học tập","Giáo trình nêu người học có thể vận dụng xây dựng phong cách phù hợp với phương châm của Hồ Chí Minh: Dĩ bất biến, ứng vạn biến."],
+["~28","Một trong những ý nghĩa thực tiễn của việc học tập môn Tư tưởng Hồ Chí Minh đối với sinh viên là gì?","Góp phần củng cố lập trường, quan điểm cách mạng và biết vận dụng vào giải quyết vấn đề trong cuộc sống","Chỉ giúp sinh viên thuộc lòng các khẩu hiệu","Chỉ dùng để đối phó với bài kiểm tra","Chỉ có ý nghĩa với người làm công tác lịch sử","Môn học giúp củng cố lập trường, quan điểm cách mạng, kiên định mục tiêu độc lập dân tộc và CNXH, vận dụng tư tưởng Hồ Chí Minh vào thực tiễn."],
+["~20","Đối tượng của môn học Tư tưởng Hồ Chí Minh không bao gồm nội dung nào sau đây?","Quy trình sản xuất công nghiệp vi mô trong doanh nghiệp","Hệ thống quan điểm toàn diện của Hồ Chí Minh về cách mạng Việt Nam","Quá trình vận động và phát triển tư tưởng Hồ Chí Minh trong thực tiễn","Sự hiện thực hóa hệ thống quan điểm của Hồ Chí Minh trong cách mạng Việt Nam","Đối tượng nghiên cứu là hệ thống quan điểm của Hồ Chí Minh và quá trình vận động, hiện thực hóa trong thực tiễn; không phải quản trị sản xuất vi mô."],
+["~13","Nội dung nào thể hiện đóng góp của tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam?","Xác định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội","Xác định mục tiêu thuộc địa hóa trở lại cho đất nước","Khẳng định con đường phát triển phong kiến là duy nhất","Đề cao sự lệ thuộc hoàn toàn vào các cường quốc","Tư tưởng Hồ Chí Minh xác định mục tiêu và con đường phát triển đúng đắn: độc lập dân tộc gắn liền với CNXH."],
+["~14","Theo giáo trình, Đại hội II của Đảng (2/1951) đã nêu điều gì về việc học tập Hồ Chí Minh?","Toàn Đảng hãy ra sức học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch","Toàn Đảng tạm dừng học tập lý luận để tập trung sản xuất","Chỉ cán bộ cao cấp mới cần học tập Hồ Chí Minh","Việc học tập tư tưởng Hồ Chí Minh chỉ tiến hành ở miền Nam","Đại hội II khẳng định việc học tập đường lối, tác phong, đạo đức Hồ Chủ tịch là điều kiện tiên quyết làm cho Đảng mạnh."],
+["~15","Ban Chấp hành Trung ương Đảng đã tôn vinh Hồ Chí Minh là gì?","Anh hùng dân tộc vĩ đại","Nhà cải cách kinh tế lỗi lạc","Nhà quân sự phong kiến tiêu biểu","Nhà thơ lãng mạn duy nhất của dân tộc","Sau khi Hồ Chí Minh qua đời (1969), Ban Chấp hành Trung ương Đảng tôn vinh Người là Anh hùng dân tộc vĩ đại."],
+["~16","Đại hội VI của Đảng (1986) nhấn mạnh điều gì liên quan đến tư tưởng Hồ Chí Minh?","Đảng phải kế thừa di sản quý báu về tư tưởng và lý luận cách mạng của Chủ tịch Hồ Chí Minh","Đảng phải tạm gác tư tưởng Hồ Chí Minh để đổi mới","Đảng chỉ kế thừa các tác phẩm văn học của Hồ Chí Minh","Đảng coi tư tưởng Hồ Chí Minh chỉ là di sản văn hóa","Đại hội VI nêu rõ phải nắm vững chủ nghĩa Mác - Lênin, kế thừa di sản quý báu về tư tưởng và lý luận cách mạng của Chủ tịch Hồ Chí Minh."],
+["~17","Đại hội đại biểu toàn quốc lần thứ IX của Đảng diễn ra vào thời gian nào?","Tháng 4/2001","Tháng 2/1930","Tháng 9/1945","Tháng 12/1986","Đại hội IX diễn ra tháng 4/2001 và nêu nhận thức đầy đủ hơn về tư tưởng Hồ Chí Minh."],
+["~13","Đại hội X của Đảng (2006) khẳng định tư tưởng Hồ Chí Minh có vai trò gì?","Mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam","Chỉ là tài liệu tham khảo cho công tác văn hóa","Chỉ có giá trị trong thời kỳ kháng chiến chống Pháp","Chỉ áp dụng cho công tác đối ngoại","Đại hội X khẳng định tư tưởng Hồ Chí Minh cùng với chủ nghĩa Mác - Lênin mãi mãi là nền tảng tư tưởng, kim chỉ nam cho hành động."],
+["~18","Nghị quyết UNESCO vinh danh Hồ Chí Minh được thông qua tại khóa họp Đại Hội đồng lần thứ mấy?","Khóa 24 (năm 1987)","Khóa 10 (năm 1957)","Khóa 30 (năm 1999)","Khóa 40 (năm 2019)","UNESCO thông qua Nghị quyết 24C/18.6.5 tại khóa họp Đại Hội đồng lần thứ 24 (1987)."],
+["~20","Vì sao khi nghiên cứu tư tưởng Hồ Chí Minh cần gắn với bối cảnh lịch sử cụ thể?","Vì tư tưởng Hồ Chí Minh hình thành và phát triển gắn với những điều kiện lịch sử cụ thể của Việt Nam và thế giới","Vì tư tưởng Hồ Chí Minh không có tính hệ thống","Vì chỉ bối cảnh lịch sử mới quan trọng hơn nội dung tư tưởng","Vì có thể áp dụng máy móc mọi luận điểm vào mọi thời kỳ","Nguyên tắc lịch sử - cụ thể yêu cầu gắn tư tưởng với hoàn cảnh lịch sử để hiểu đúng và vận dụng đúng."],
+["~21","Nguyên tắc thống nhất tính đảng và tính khoa học yêu cầu người nghiên cứu điều gì?","Vừa đứng vững lập trường giai cấp công nhân, vừa bảo đảm khách quan khoa học","Phải lựa chọn tính đảng hoặc tính khoa học","Chỉ cần cảm tính chính trị","Chỉ cần dẫn chứng mà không cần quan điểm","Nghiên cứu tư tưởng Hồ Chí Minh phải kết hợp lập trường, quan điểm cách mạng với tính khách quan, khoa học."],
+["~22","Theo Hồ Chí Minh, lý luận có vai trò như thế nào?","Lý luận như cái kim chỉ nam, chỉ phương hướng cho thực tế","Lý luận chỉ để trang trí bài nói","Lý luận tách rời hoàn toàn thực tiễn","Lý luận thay thế hoàn toàn thực tiễn","Hồ Chí Minh nói không có lý luận thì lúng túng như nhắm mắt mà đi; lý luận soi đường cho thực hành."],
+["~22","Theo Hồ Chí Minh, bệnh “lý luận suông” là gì?","Có lý luận nhưng không đem ra thực hành, không gắn với thực tế","Có nhiều kinh nghiệm thực tế nhưng chưa học lý luận","Chỉ nghiên cứu lý luận trong sách giáo khoa","Chỉ vận dụng lý luận vào thực tiễn","Hồ Chí Minh phê phán người xem nhiều sách lý luận nhưng không thực hành, coi đó là lý luận suông."],
+["~23","Quan điểm lịch sử - cụ thể trong nghiên cứu tư tưởng Hồ Chí Minh gắn với phương pháp luận của ai?","V.I. Lênin","Adam Smith","Immanuel Kant","Hegel thuần túy duy tâm","Giáo trình nêu cần vận dụng quan điểm của V.I. Lênin khi xem xét sự vật, hiện tượng trong mối liên hệ lịch sử căn bản."],
+["~24","Hạt nhân cốt lõi của tư tưởng Hồ Chí Minh là gì?","Độc lập dân tộc gắn liền với chủ nghĩa xã hội","Phát triển thương mại tự do","Mở rộng chiến tranh cách mạng","Xây dựng thể chế phong kiến","Quan điểm toàn diện và hệ thống chỉ rõ các quan điểm gắn kết quanh hạt nhân cốt lõi là độc lập dân tộc gắn liền với CNXH."],
+["~25","Quan điểm kế thừa và phát triển đòi hỏi người học tư tưởng Hồ Chí Minh phải làm gì?","Biết kế thừa, vận dụng và phát triển sáng tạo trong điều kiện mới","Tuyệt đối hóa mọi câu chữ trong mọi hoàn cảnh","Phủ nhận các giá trị cũ","Chỉ sao chép nguyên văn mà không vận dụng","Phải kế thừa và phát triển sáng tạo tư tưởng Hồ Chí Minh trong bối cảnh lịch sử mới."],
+["~27","Phương pháp chuyên ngành, liên ngành được sử dụng khi nghiên cứu tư tưởng Hồ Chí Minh vì sao?","Vì tư tưởng Hồ Chí Minh thể hiện trên nhiều lĩnh vực như chính trị, triết học, kinh tế, quân sự, văn hóa","Vì tư tưởng Hồ Chí Minh chỉ là vấn đề văn học","Vì chỉ một ngành khoa học đủ để giải thích mọi vấn đề","Vì Hồ Chí Minh chỉ hoạt động trong một lĩnh vực","Hồ Chí Minh để lại tư tưởng trên nhiều lĩnh vực, nên cần phương pháp chuyên ngành và liên ngành."],
+["~27","Một yêu cầu khi nghiên cứu tư tưởng Hồ Chí Minh là gì?","Đổi mới và hiện đại hóa các phương pháp nghiên cứu phù hợp với phát triển khoa học","Chỉ dùng một phương pháp duy nhất cho mọi nội dung","Loại bỏ phương pháp phân tích và tổng hợp","Không cần đối chiếu với thực tiễn","Giáo trình nhấn mạnh cần đổi mới, hiện đại hóa phương pháp nghiên cứu và sử dụng nhiều phương pháp phù hợp."],
+["~28","Học tập tư tưởng Hồ Chí Minh giúp sinh viên kiên định mục tiêu nào?","Độc lập dân tộc và chủ nghĩa xã hội","Lợi nhuận cá nhân tối đa","Chủ nghĩa biệt lập dân tộc","Phát triển theo mô hình phong kiến","Môn học góp phần củng cố lập trường, kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội."],
+["~29","Mục tiêu cuối cùng Hồ Chí Minh hướng tới trong Di chúc được nêu ở chương 1 là gì?","Xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh","Xây dựng một quốc gia phong kiến hùng mạnh","Mở rộng lãnh thổ bằng chiến tranh","Biến Việt Nam thành thuộc địa kiểu mới","Di chúc nêu mục tiêu xây dựng nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh."],
+["~30","Ý nghĩa tu dưỡng đạo đức khi học môn Tư tưởng Hồ Chí Minh thể hiện ở đâu?","Chống chủ nghĩa cá nhân, sống có ích cho xã hội, làm điều tốt và tránh điều xấu","Chỉ trau dồi kỹ năng kiếm tiền","Chỉ học thuộc các chuẩn mực mà không thực hành","Chỉ chú trọng lợi ích cá nhân","Môn học góp phần thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội."],
+["~31","Học tư tưởng Hồ Chí Minh giúp sinh viên xây dựng phong cách nào?","Phong cách tư duy, diễn đạt, làm việc, ứng xử, sinh hoạt phù hợp hoàn cảnh","Phong cách làm việc tùy tiện, thiếu nguyên tắc","Phong cách xa rời quần chúng","Phong cách nói nhiều làm ít","Giáo trình nêu ý nghĩa xây dựng phong cách tư duy, diễn đạt, làm việc, ứng xử, sinh hoạt."],
+["~19","Đối tượng nghiên cứu môn học bao gồm cả việc nghiên cứu các bài nói, bài viết, hoạt động cách mạng của Hồ Chí Minh nhằm mục đích gì?","Làm rõ hệ thống quan điểm toàn diện và sâu sắc của Người về cách mạng Việt Nam","Chỉ để sưu tầm hiện vật bảo tàng","Chỉ để đánh giá văn phong văn học","Chỉ để phục vụ du lịch","Các bài nói, bài viết, hoạt động của Người là nguồn phản ánh hệ thống quan điểm về cách mạng Việt Nam."],
+["~28","Môn học Tư tưởng Hồ Chí Minh góp phần hình thành cho sinh viên điều gì?","Năng lực, phương pháp làm việc, niềm tin và tình cảm cách mạng","Thái độ thờ ơ với các vấn đề xã hội","Kỹ năng đầu cơ tài chính","Thói quen học tủ, học đối phó","Môn học trang bị tri thức, hình thành năng lực, phương pháp làm việc, niềm tin, tình cảm cách mạng."],
+["~14","Vì sao Cương lĩnh chính trị đầu tiên (1930) có ý nghĩa quan trọng trong tư tưởng Hồ Chí Minh?","Vì nó thể hiện những nội dung rất cơ bản của tư tưởng Hồ Chí Minh về cách mạng Việt Nam","Vì nó chỉ nói về vấn đề văn hóa","Vì nó thay thế hoàn toàn chủ nghĩa Mác - Lênin","Vì nó chỉ là văn bản hành chính nội bộ","Cương lĩnh đầu tiên do Nguyễn Ái Quốc soạn thảo đã nêu các nội dung cơ bản về con đường cách mạng Việt Nam."],
+["~15","Sự kiện nào năm 1969 làm nổi bật vị trí của Hồ Chí Minh trong lịch sử dân tộc?","Hồ Chí Minh qua đời và được Ban Chấp hành Trung ương Đảng tôn vinh là Anh hùng dân tộc vĩ đại","Hồ Chí Minh được bầu làm Tổng Bí thư","Hồ Chí Minh ra đi tìm đường cứu nước","Hồ Chí Minh sáng lập Mặt trận Việt Minh","Năm 1969, Chủ tịch Hồ Chí Minh qua đời; Điếu văn của Ban Chấp hành Trung ương Đảng tôn vinh Người là Anh hùng dân tộc vĩ đại."],
+["17","Đại hội nào đánh dấu việc Đảng nhận thức về tư tưởng Hồ Chí Minh “một cách đầy đủ hơn”, coi đó là hệ thống quan điểm toàn diện và sâu sắc?","Đại hội IX (4/2001)","Đại hội VI (12/1986)","Đại hội VII (1991)","Đại hội X (4/2006)","Đại hội IX nhận thức đầy đủ hơn; khái niệm giáo trình dùng hiện nay được nêu tại Đại hội XI (2011)."]
+]}
